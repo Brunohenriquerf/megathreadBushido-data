@@ -1,0 +1,14 @@
+{
+  "category": "buzz",
+  "name": "Buzz",
+  "items": [
+    {
+      "title": "Whisper",
+      "url": "https://github.com/openai/whisper",
+      "category": "buzz",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

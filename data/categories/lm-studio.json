@@ -1,0 +1,38 @@
+{
+  "category": "lm-studio",
+  "name": "LM Studio",
+  "items": [
+    {
+      "title": "`gpt-oss`",
+      "url": "https://lmstudio.ai/models/gpt-oss",
+      "category": "lm-studio",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "`Qwen3`",
+      "url": "https://lmstudio.ai/models/qwen3",
+      "category": "lm-studio",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "`Gemma3`",
+      "url": "https://lmstudio.ai/models/gemma-3n",
+      "category": "lm-studio",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "`DeepSeek`",
+      "url": "https://lmstudio.ai/models/deepseek-r1",
+      "category": "lm-studio",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

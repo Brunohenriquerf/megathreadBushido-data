@@ -1,0 +1,541 @@
+{
+  "updated_at": "2026-12-22",
+  "total_categories": 89,
+  "total_items": 1104,
+  "categories": [
+    {
+      "category": "a-jellyfin-plugin",
+      "name": "A Jellyfin Plugin",
+      "file": "data/categories/a-jellyfin-plugin.json",
+      "count": 1
+    },
+    {
+      "category": "ai-job-search",
+      "name": "AI Job Search",
+      "file": "data/categories/ai-job-search.json",
+      "count": 2
+    },
+    {
+      "category": "art-book-next-es-de-version",
+      "name": "Art Book Next (ES-DE Version)",
+      "file": "data/categories/art-book-next-es-de-version.json",
+      "count": 2
+    },
+    {
+      "category": "arvio",
+      "name": "Arvio",
+      "file": "data/categories/arvio.json",
+      "count": 1
+    },
+    {
+      "category": "bloomeetunes",
+      "name": "BloomeeTunes",
+      "file": "data/categories/bloomeetunes.json",
+      "count": 1
+    },
+    {
+      "category": "buzz",
+      "name": "Buzz",
+      "file": "data/categories/buzz.json",
+      "count": 1
+    },
+    {
+      "category": "bypass-sites-de-download",
+      "name": "BYPASS SITES DE DOWNLOAD",
+      "file": "data/categories/bypass-sites-de-download.json",
+      "count": 4
+    },
+    {
+      "category": "citron",
+      "name": "Citron",
+      "file": "data/categories/citron.json",
+      "count": 2
+    },
+    {
+      "category": "cobalt",
+      "name": "cobalt",
+      "file": "data/categories/cobalt.json",
+      "count": 1
+    },
+    {
+      "category": "corsixth",
+      "name": "CorsixTH",
+      "file": "data/categories/corsixth.json",
+      "count": 1
+    },
+    {
+      "category": "cs-rin-ru-guide",
+      "name": "CS RIN RU GUIDE",
+      "file": "data/categories/cs-rin-ru-guide.json",
+      "count": 1
+    },
+    {
+      "category": "dbi",
+      "name": "DBI",
+      "file": "data/categories/dbi.json",
+      "count": 1
+    },
+    {
+      "category": "devilutionx",
+      "name": "DevilutionX",
+      "file": "data/categories/devilutionx.json",
+      "count": 1
+    },
+    {
+      "category": "dlss-swapper",
+      "name": "DLSS Swapper",
+      "file": "data/categories/dlss-swapper.json",
+      "count": 1
+    },
+    {
+      "category": "eartrumpet",
+      "name": "EarTrumpet",
+      "file": "data/categories/eartrumpet.json",
+      "count": 1
+    },
+    {
+      "category": "echo",
+      "name": "Echo",
+      "file": "data/categories/echo.json",
+      "count": 1
+    },
+    {
+      "category": "elgato-downloader",
+      "name": "Elgato Downloader",
+      "file": "data/categories/elgato-downloader.json",
+      "count": 2
+    },
+    {
+      "category": "emuready",
+      "name": "EmuReady",
+      "file": "data/categories/emuready.json",
+      "count": 2
+    },
+    {
+      "category": "ferramentas-de-imagem",
+      "name": "Ferramentas de Imagem",
+      "file": "data/categories/ferramentas-de-imagem.json",
+      "count": 1
+    },
+    {
+      "category": "gamehq",
+      "name": "GameHQ",
+      "file": "data/categories/gamehq.json",
+      "count": 1
+    },
+    {
+      "category": "gamehub",
+      "name": "GameHub",
+      "file": "data/categories/gamehub.json",
+      "count": 1
+    },
+    {
+      "category": "games",
+      "name": "GAMES",
+      "file": "data/categories/games.json",
+      "count": 88
+    },
+    {
+      "category": "gameyfin",
+      "name": "Gameyfin",
+      "file": "data/categories/gameyfin.json",
+      "count": 1
+    },
+    {
+      "category": "ghost-game-launcher",
+      "name": "Ghost Game Launcher",
+      "file": "data/categories/ghost-game-launcher.json",
+      "count": 1
+    },
+    {
+      "category": "google-translate-para-brave-e-operagx",
+      "name": "Google Translate para Brave e OperaGX",
+      "file": "data/categories/google-translate-para-brave-e-operagx.json",
+      "count": 2
+    },
+    {
+      "category": "heroic-games-launcher",
+      "name": "Heroic Games Launcher",
+      "file": "data/categories/heroic-games-launcher.json",
+      "count": 3
+    },
+    {
+      "category": "hyperx-cloud-flight-battery-tray",
+      "name": "HyperX Cloud Flight Battery Tray",
+      "file": "data/categories/hyperx-cloud-flight-battery-tray.json",
+      "count": 1
+    },
+    {
+      "category": "hyperx-cloud-flight-s-battery-monitor",
+      "name": "HyperX Cloud Flight S Battery Monitor",
+      "file": "data/categories/hyperx-cloud-flight-s-battery-monitor.json",
+      "count": 1
+    },
+    {
+      "category": "iptv-para-pc",
+      "name": "IPTV para PC",
+      "file": "data/categories/iptv-para-pc.json",
+      "count": 1
+    },
+    {
+      "category": "jellyfin",
+      "name": "Jellyfin",
+      "file": "data/categories/jellyfin.json",
+      "count": 1
+    },
+    {
+      "category": "kenshilib",
+      "name": "KenshiLib",
+      "file": "data/categories/kenshilib.json",
+      "count": 1
+    },
+    {
+      "category": "kservermod",
+      "name": "KServerMod",
+      "file": "data/categories/kservermod.json",
+      "count": 2
+    },
+    {
+      "category": "lancommander",
+      "name": "LANCommander",
+      "file": "data/categories/lancommander.json",
+      "count": 1
+    },
+    {
+      "category": "lm-studio",
+      "name": "LM Studio",
+      "file": "data/categories/lm-studio.json",
+      "count": 4
+    },
+    {
+      "category": "local-send",
+      "name": "Local Send",
+      "file": "data/categories/local-send.json",
+      "count": 1
+    },
+    {
+      "category": "lovely-simhub-dashboard",
+      "name": "Lovely SimHub Dashboard",
+      "file": "data/categories/lovely-simhub-dashboard.json",
+      "count": 1
+    },
+    {
+      "category": "ludusavi",
+      "name": "Ludusavi",
+      "file": "data/categories/ludusavi.json",
+      "count": 7
+    },
+    {
+      "category": "lysagxra-bunkrdownloader",
+      "name": "Lysagxra BunkrDownloader",
+      "file": "data/categories/lysagxra-bunkrdownloader.json",
+      "count": 1
+    },
+    {
+      "category": "metrolist",
+      "name": "Metrolist",
+      "file": "data/categories/metrolist.json",
+      "count": 1
+    },
+    {
+      "category": "modernflyouts",
+      "name": "ModernFlyouts",
+      "file": "data/categories/modernflyouts.json",
+      "count": 1
+    },
+    {
+      "category": "morphe",
+      "name": "Morphe",
+      "file": "data/categories/morphe.json",
+      "count": 1
+    },
+    {
+      "category": "mpc-be",
+      "name": "MPC-BE",
+      "file": "data/categories/mpc-be.json",
+      "count": 1
+    },
+    {
+      "category": "mpc-hc",
+      "name": "MPC-HC",
+      "file": "data/categories/mpc-hc.json",
+      "count": 1
+    },
+    {
+      "category": "myrient-downloader",
+      "name": "Myrient Downloader",
+      "file": "data/categories/myrient-downloader.json",
+      "count": 3
+    },
+    {
+      "category": "nexus-downloader",
+      "name": "Nexus Downloader",
+      "file": "data/categories/nexus-downloader.json",
+      "count": 1
+    },
+    {
+      "category": "ns-emu-mod-downloader",
+      "name": "ns-emu-mod-downloader",
+      "file": "data/categories/ns-emu-mod-downloader.json",
+      "count": 1
+    },
+    {
+      "category": "nvidia-profile-inspector",
+      "name": "Nvidia Profile Inspector",
+      "file": "data/categories/nvidia-profile-inspector.json",
+      "count": 1
+    },
+    {
+      "category": "nxfileviewer",
+      "name": "NxFileViewer",
+      "file": "data/categories/nxfileviewer.json",
+      "count": 1
+    },
+    {
+      "category": "openclaw",
+      "name": "OpenClaw",
+      "file": "data/categories/openclaw.json",
+      "count": 1
+    },
+    {
+      "category": "openrct2",
+      "name": "OpenRCT2",
+      "file": "data/categories/openrct2.json",
+      "count": 1
+    },
+    {
+      "category": "opentrack",
+      "name": "OpenTrack",
+      "file": "data/categories/opentrack.json",
+      "count": 1
+    },
+    {
+      "category": "openttd-jgr-s-patchpack",
+      "name": "OpenTTD JGR's Patchpack",
+      "file": "data/categories/openttd-jgr-s-patchpack.json",
+      "count": 2
+    },
+    {
+      "category": "optiscaler",
+      "name": "OptiScaler",
+      "file": "data/categories/optiscaler.json",
+      "count": 1
+    },
+    {
+      "category": "path-of-building-2-community",
+      "name": "Path of Building 2 Community",
+      "file": "data/categories/path-of-building-2-community.json",
+      "count": 1
+    },
+    {
+      "category": "pear-desktop",
+      "name": "Pear Desktop",
+      "file": "data/categories/pear-desktop.json",
+      "count": 1
+    },
+    {
+      "category": "pilotsdeck",
+      "name": "PilotsDeck",
+      "file": "data/categories/pilotsdeck.json",
+      "count": 1
+    },
+    {
+      "category": "pirataria",
+      "name": "Pirataria",
+      "file": "data/categories/pirataria.json",
+      "count": 1
+    },
+    {
+      "category": "pkhex",
+      "name": "PKHeX",
+      "file": "data/categories/pkhex.json",
+      "count": 3
+    },
+    {
+      "category": "playnite",
+      "name": "Playnite",
+      "file": "data/categories/playnite.json",
+      "count": 2
+    },
+    {
+      "category": "projectivy-launcher",
+      "name": "Projectivy Launcher",
+      "file": "data/categories/projectivy-launcher.json",
+      "count": 1
+    },
+    {
+      "category": "projetos-no-github",
+      "name": "Projetos no GitHub",
+      "file": "data/categories/projetos-no-github.json",
+      "count": 232
+    },
+    {
+      "category": "projetos-no-github-0eb9b869de5e83248a2a01ef86bc87fa",
+      "name": "Projetos no GitHub 0eb9b869de5e83248a2a01ef86bc87fa",
+      "file": "data/categories/projetos-no-github-0eb9b869de5e83248a2a01ef86bc87fa.json",
+      "count": 232
+    },
+    {
+      "category": "questarr",
+      "name": "Questarr",
+      "file": "data/categories/questarr.json",
+      "count": 1
+    },
+    {
+      "category": "qwen",
+      "name": "Qwen",
+      "file": "data/categories/qwen.json",
+      "count": 7
+    },
+    {
+      "category": "rivlet",
+      "name": "Rivlet",
+      "file": "data/categories/rivlet.json",
+      "count": 1
+    },
+    {
+      "category": "ryubing-ryujinx",
+      "name": "Ryubing - Ryujinx",
+      "file": "data/categories/ryubing-ryujinx.json",
+      "count": 1
+    },
+    {
+      "category": "seal",
+      "name": "Seal",
+      "file": "data/categories/seal.json",
+      "count": 1
+    },
+    {
+      "category": "sharex",
+      "name": "ShareX",
+      "file": "data/categories/sharex.json",
+      "count": 1
+    },
+    {
+      "category": "sidekick",
+      "name": "Sidekick",
+      "file": "data/categories/sidekick.json",
+      "count": 1
+    },
+    {
+      "category": "simhub-property-server-computed-properties",
+      "name": "SimHub Property Server & Computed Properties",
+      "file": "data/categories/simhub-property-server-computed-properties.json",
+      "count": 3
+    },
+    {
+      "category": "sites",
+      "name": "SITES",
+      "file": "data/categories/sites.json",
+      "count": 200
+    },
+    {
+      "category": "sites-3a29b869de5e821e938781a4be10a9a3",
+      "name": "SITES 3a29b869de5e821e938781a4be10a9a3",
+      "file": "data/categories/sites-3a29b869de5e821e938781a4be10a9a3.json",
+      "count": 199
+    },
+    {
+      "category": "spt-github",
+      "name": "SPT-Github",
+      "file": "data/categories/spt-github.json",
+      "count": 22
+    },
+    {
+      "category": "stream-deck-simhub-plugin",
+      "name": "Stream Deck SimHub Plugin",
+      "file": "data/categories/stream-deck-simhub-plugin.json",
+      "count": 4
+    },
+    {
+      "category": "streamdock-plugins",
+      "name": "StreamDock Plugins",
+      "file": "data/categories/streamdock-plugins.json",
+      "count": 1
+    },
+    {
+      "category": "streamdock-sdk",
+      "name": "StreamDock SDK",
+      "file": "data/categories/streamdock-sdk.json",
+      "count": 2
+    },
+    {
+      "category": "super-mario-world-widescreen",
+      "name": "Super Mario World Widescreen",
+      "file": "data/categories/super-mario-world-widescreen.json",
+      "count": 1
+    },
+    {
+      "category": "switch-ultrawide-mods",
+      "name": "Switch Ultrawide Mods",
+      "file": "data/categories/switch-ultrawide-mods.json",
+      "count": 1
+    },
+    {
+      "category": "twitch-now",
+      "name": "Twitch Now",
+      "file": "data/categories/twitch-now.json",
+      "count": 2
+    },
+    {
+      "category": "ublock-origin",
+      "name": "Ublock Origin",
+      "file": "data/categories/ublock-origin.json",
+      "count": 1
+    },
+    {
+      "category": "unigetui",
+      "name": "UniGetUI",
+      "file": "data/categories/unigetui.json",
+      "count": 8
+    },
+    {
+      "category": "unit3d",
+      "name": "UNIT3D",
+      "file": "data/categories/unit3d.json",
+      "count": 1
+    },
+    {
+      "category": "vdo-ninja",
+      "name": "VDO Ninja",
+      "file": "data/categories/vdo-ninja.json",
+      "count": 1
+    },
+    {
+      "category": "vitepress",
+      "name": "VitePress",
+      "file": "data/categories/vitepress.json",
+      "count": 2
+    },
+    {
+      "category": "voicebox",
+      "name": "Voicebox",
+      "file": "data/categories/voicebox.json",
+      "count": 1
+    },
+    {
+      "category": "voicemeeter",
+      "name": "Voicemeeter",
+      "file": "data/categories/voicemeeter.json",
+      "count": 1
+    },
+    {
+      "category": "wled",
+      "name": "WLED",
+      "file": "data/categories/wled.json",
+      "count": 1
+    },
+    {
+      "category": "youtube-music-desktop",
+      "name": "YouTube Music Desktop",
+      "file": "data/categories/youtube-music-desktop.json",
+      "count": 1
+    },
+    {
+      "category": "ytmdesktop",
+      "name": "YTMdesktop",
+      "file": "data/categories/ytmdesktop.json",
+      "count": 1
+    }
+  ]
+}

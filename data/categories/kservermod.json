@@ -1,0 +1,22 @@
+{
+  "category": "kservermod",
+  "name": "KServerMod",
+  "items": [
+    {
+      "title": "https://github.com/KenshiReclaimer/KenshiLib",
+      "url": "https://github.com/KenshiReclaimer/KenshiLib",
+      "category": "kservermod",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/codiren/KServerMod",
+      "url": "https://github.com/codiren/KServerMod",
+      "category": "kservermod",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

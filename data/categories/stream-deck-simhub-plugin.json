@@ -1,0 +1,38 @@
+{
+  "category": "stream-deck-simhub-plugin",
+  "name": "Stream Deck SimHub Plugin",
+  "items": [
+    {
+      "title": "SimHub",
+      "url": "https://www.simhubdash.com/",
+      "category": "stream-deck-simhub-plugin",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Plugin SimHub Property Server",
+      "url": "https://github.com/pre-martin/SimHubPropertyServer",
+      "category": "stream-deck-simhub-plugin",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.youtube.com/watch?v=st_pZHmmHxY",
+      "url": "https://www.youtube.com/watch?v=st_pZHmmHxY",
+      "category": "stream-deck-simhub-plugin",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/pre-martin/StreamDeckSimHubPlugin",
+      "url": "https://github.com/pre-martin/StreamDeckSimHubPlugin",
+      "category": "stream-deck-simhub-plugin",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

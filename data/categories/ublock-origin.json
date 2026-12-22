@@ -1,0 +1,14 @@
+{
+  "category": "ublock-origin",
+  "name": "Ublock Origin",
+  "items": [
+    {
+      "title": "https://github.com/gorhill/uBlock",
+      "url": "https://github.com/gorhill/uBlock",
+      "category": "ublock-origin",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

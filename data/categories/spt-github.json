@@ -1,0 +1,182 @@
+{
+  "category": "spt-github",
+  "name": "SPT-Github",
+  "items": [
+    {
+      "title": "Single Player Tarkov",
+      "url": "https://github.com/sp-tarkov",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/modulesSPT",
+      "url": "https://github.com/alazter/modulesSPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/launcherTarkov",
+      "url": "https://github.com/alazter/launcherTarkov",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/build-SPT",
+      "url": "https://github.com/alazter/build-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/forge-SPT",
+      "url": "https://github.com/alazter/forge-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/server-csharp-SPT",
+      "url": "https://github.com/alazter/server-csharp-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/server-mod-examplesSPT",
+      "url": "https://github.com/alazter/server-mod-examplesSPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/bento-SPT",
+      "url": "https://github.com/alazter/bento-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/serverSPT",
+      "url": "https://github.com/alazter/serverSPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/wiki-SPT",
+      "url": "https://github.com/alazter/wiki-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/patcher-SPT",
+      "url": "https://github.com/alazter/patcher-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/launcher-patchgen-SPT",
+      "url": "https://github.com/alazter/launcher-patchgen-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/mod-examples-SPT",
+      "url": "https://github.com/alazter/mod-examples-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/loot-dump-processor-SPT",
+      "url": "https://github.com/alazter/loot-dump-processor-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/db-website",
+      "url": "https://github.com/alazter/db-website",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/bot-generator-SPT",
+      "url": "https://github.com/alazter/bot-generator-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/sp-tarkov-website-SPT",
+      "url": "https://github.com/alazter/sp-tarkov-website-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/spt-item-finder-SPT",
+      "url": "https://github.com/alazter/spt-item-finder-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/PatcherPizza-SPT",
+      "url": "https://github.com/alazter/PatcherPizza-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/installer-SPT",
+      "url": "https://github.com/alazter/installer-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/assembly-tool-SPT",
+      "url": "https://github.com/alazter/assembly-tool-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/EftPatchHelper-SPT",
+      "url": "https://github.com/alazter/EftPatchHelper-SPT",
+      "category": "spt-github",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

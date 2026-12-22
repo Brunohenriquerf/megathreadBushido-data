@@ -1,0 +1,14 @@
+{
+  "category": "iptv-para-pc",
+  "name": "IPTV para PC",
+  "items": [
+    {
+      "title": "https://github.com/fredolx/open-tv",
+      "url": "https://github.com/fredolx/open-tv",
+      "category": "iptv-para-pc",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

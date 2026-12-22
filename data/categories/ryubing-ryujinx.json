@@ -1,0 +1,14 @@
+{
+  "category": "ryubing-ryujinx",
+  "name": "Ryubing - Ryujinx",
+  "items": [
+    {
+      "title": "https://git.ryujinx.app/ryubing/ryujinx/-/releases",
+      "url": "https://git.ryujinx.app/ryubing/ryujinx/-/releases",
+      "category": "ryubing-ryujinx",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

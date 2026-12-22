@@ -1,0 +1,70 @@
+{
+  "category": "unigetui",
+  "name": "UniGetUI",
+  "items": [
+    {
+      "title": "WinGet",
+      "url": "https://learn.microsoft.com/en-us/windows/package-manager/",
+      "category": "unigetui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Colher",
+      "url": "https://scoop.sh/",
+      "category": "unigetui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Chocolatey",
+      "url": "https://chocolatey.org/",
+      "category": "unigetui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Pip",
+      "url": "https://pypi.org/",
+      "category": "unigetui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Npm",
+      "url": "https://www.npmjs.com/",
+      "category": "unigetui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ferramenta. net",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-tool-install",
+      "category": "unigetui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Galeria Do PowerShell",
+      "url": "https://www.powershellgallery.com/",
+      "category": "unigetui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Devolutions/UniGetUI",
+      "url": "https://github.com/Devolutions/UniGetUI",
+      "category": "unigetui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

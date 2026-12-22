@@ -1,0 +1,14 @@
+{
+  "category": "pear-desktop",
+  "name": "Pear Desktop",
+  "items": [
+    {
+      "title": "https://github.com/pear-devs/pear-desktop",
+      "url": "https://github.com/pear-devs/pear-desktop",
+      "category": "pear-desktop",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

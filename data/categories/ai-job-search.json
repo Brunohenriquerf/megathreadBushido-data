@@ -1,0 +1,22 @@
+{
+  "category": "ai-job-search",
+  "name": "AI Job Search",
+  "items": [
+    {
+      "title": "o Claude Code",
+      "url": "https://claude.com/claude-code",
+      "category": "ai-job-search",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/MadsLorentzen/ai-job-search",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "category": "ai-job-search",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

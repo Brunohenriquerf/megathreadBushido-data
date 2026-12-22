@@ -1,0 +1,14 @@
+{
+  "category": "wled",
+  "name": "WLED",
+  "items": [
+    {
+      "title": "https://github.com/wled/WLED",
+      "url": "https://github.com/wled/WLED",
+      "category": "wled",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

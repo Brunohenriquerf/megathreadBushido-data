@@ -1,0 +1,14 @@
+{
+  "category": "opentrack",
+  "name": "OpenTrack",
+  "items": [
+    {
+      "title": "https://github.com/opentrack/opentrack",
+      "url": "https://github.com/opentrack/opentrack",
+      "category": "opentrack",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

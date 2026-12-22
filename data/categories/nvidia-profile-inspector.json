@@ -1,0 +1,14 @@
+{
+  "category": "nvidia-profile-inspector",
+  "name": "Nvidia Profile Inspector",
+  "items": [
+    {
+      "title": "https://github.com/Orbmu2k/nvidiaProfileInspector",
+      "url": "https://github.com/Orbmu2k/nvidiaProfileInspector",
+      "category": "nvidia-profile-inspector",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

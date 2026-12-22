@@ -1,0 +1,14 @@
+{
+  "category": "jellyfin",
+  "name": "Jellyfin",
+  "items": [
+    {
+      "title": "https://github.com/jellyfin/jellyfin",
+      "url": "https://github.com/jellyfin/jellyfin",
+      "category": "jellyfin",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

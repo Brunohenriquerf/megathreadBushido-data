@@ -1,0 +1,30 @@
+{
+  "category": "heroic-games-launcher",
+  "name": "Heroic Games Launcher",
+  "items": [
+    {
+      "title": "Legendary",
+      "url": "https://github.com/derrod/legendary",
+      "category": "heroic-games-launcher",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "gogdl",
+      "url": "https://github.com/Heroic-Games-Launcher/heroic-gogdl",
+      "category": "heroic-games-launcher",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Nile",
+      "url": "https://github.com/imLinguin/nile",
+      "category": "heroic-games-launcher",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

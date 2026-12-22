@@ -1,0 +1,3299 @@
+{
+  "category": "projetos-no-github",
+  "name": "Projetos no GitHub",
+  "items": [
+    {
+      "title": "Ublock Origin",
+      "url": "https://github.com/gorhill/uBlock",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Bloqueador de anúncio",
+        "Extensão Navegador",
+        "Linux",
+        "Script",
+        "Segurança",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Google Translate para Brave e OperaGX",
+      "url": "https://github.com/FilipePS/Traduzir-paginas-web",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Extensão Navegador",
+        "Linux",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "EmuReady",
+      "url": "https://github.com/Producdevity/EmuReady",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Jogos",
+        "Launcher",
+        "Linux",
+        "Site",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "YouTube Music Desktop",
+      "url": "https://github.com/pear-devs/pear-desktop",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Linux",
+        "Música",
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Stream Deck SimHub Plugin",
+      "url": "https://github.com/pre-martin/StreamDeckSimHubPlugin",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Plugin Stream Deck",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Nvidia Profile Inspector",
+      "url": "https://github.com/Orbmu2k/nvidiaProfileInspector",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Nvidia",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Echo",
+      "url": "https://github.com/brahmkshatriya/echo",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Música",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "VDO Ninja",
+      "url": "https://github.com/steveseguin/vdo.ninja",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "OBS",
+        "Stream",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Projectivy Launcher",
+      "url": "https://github.com/spocky/miproja1",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Launcher"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Myrient Downloader",
+      "url": "https://github.com/bradrevans/myrient-downloader",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Launcher",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "BloomeeTunes",
+      "url": "https://github.com/HemantKArya/BloomeeTunes",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Linux",
+        "Música"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Metrolist",
+      "url": "https://github.com/MetrolistGroup/Metrolist",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Música"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "PilotsDeck",
+      "url": "https://github.com/Fragtality/PilotsDeck",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Plugin Stream Deck",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "WLED",
+      "url": "https://github.com/wled/WLED",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Ferramenta",
+        "Mod"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ns-emu-mod-downloader",
+      "url": "https://github.com/exefer/ns-emu-mod-downloader",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "UNIT3D",
+      "url": "https://github.com/HDInnovations/UNIT3D",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Software",
+        "Torrent",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "DBI",
+      "url": "https://github.com/rashevskyv/dbi",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Software",
+        "Switch",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Super Mario World Widescreen",
+      "url": "https://github.com/VitorVilela7/wide-snes",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Rom",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "DevilutionX",
+      "url": "https://github.com/diasurgical/devilutionx",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Mod",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "HyperX Cloud Flight S Battery Monitor",
+      "url": "https://github.com/CubE135/hyperx-cloud-flight-s-battery-monitor",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "HyperX Cloud Flight Battery Tray",
+      "url": "https://github.com/vguasta/hyperx-cloud-flight-battery-tray",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "OptiScaler",
+      "url": "https://github.com/optiscaler/OptiScaler",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "GPU",
+        "Jogos",
+        "Mod",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "DLSS Swapper",
+      "url": "https://github.com/beeradmoore/dlss-swapper",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "GPU",
+        "Jogos",
+        "Mod",
+        "Nvidia",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Audio",
+        "Ferramenta",
+        "Local",
+        "OFFLINE",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "OpenTrack",
+      "url": "https://github.com/opentrack/opentrack",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Mod",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ShareX",
+      "url": "https://github.com/ShareX/ShareX",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Playnite",
+      "url": "https://github.com/JosefNemec/Playnite",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Launcher",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Questarr",
+      "url": "https://github.com/Doezer/Questarr",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "LANCommander",
+      "url": "https://github.com/LANCommander/LANCommander",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Launcher",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "MPC-BE",
+      "url": "https://github.com/Aleksoid1978/MPC-BE",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Música",
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "CorsixTH",
+      "url": "https://github.com/CorsixTH/CorsixTH",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Linux",
+        "Mod",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "OpenRCT2",
+      "url": "https://github.com/OpenRCT2/OpenRCT2",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Linux",
+        "Mod",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "StreamDock Plugins",
+      "url": "https://github.com/MiraboxSpace/StreamDock-Plugins",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Plugin Stream Deck",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "StreamDock SDK",
+      "url": "https://github.com/MiraboxSpace/StreamDock-Plugin-SDK",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Plugin Stream Deck",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "YTMdesktop",
+      "url": "https://github.com/ytmdesktop/ytmdesktop",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Linux",
+        "Música",
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Elgato Downloader",
+      "url": "https://github.com/lufton/elgato-downloader",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Script"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Art Book Next (ES-DE Version)",
+      "url": "https://github.com/anthonycaccese/art-book-next-es-de",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Add-ons",
+        "Emuladores",
+        "Jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "PKHeX",
+      "url": "https://github.com/kwsch/PKHeX",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Switch Ultrawide Mods",
+      "url": "https://github.com/Fl4sh9174/Switch-Ultrawide-Mods",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Mod",
+        "Switch"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "NxFileViewer",
+      "url": "https://github.com/Myster-Tee/NxFileViewer",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Software",
+        "Switch"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Eden",
+      "url": "https://git.eden-emu.dev/eden-emu/eden",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Emuladores",
+        "Jogos",
+        "Linux",
+        "Software",
+        "Switch",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Seal",
+      "url": "https://github.com/JunkFood02/Seal",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Downloader",
+        "Ferramenta",
+        "Música",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ludusavi",
+      "url": "https://github.com/mtkennerly/ludusavi",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "SimHub Property Server & Computed Properties",
+      "url": "https://github.com/pre-martin/SimHubPropertyServer",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Plugin Stream Deck",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "KenshiLib",
+      "url": "https://github.com/KenshiReclaimer/KenshiLib",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/codiren/KServerMod",
+      "url": "https://github.com/codiren/KServerMod",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Sidekick",
+      "url": "https://github.com/Sidekick-Poe/Sidekick",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Twitch Now",
+      "url": "https://github.com/yungsamd17/Twitch-Live",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Extensão Navegador",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Path of Building 2 Community",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Lovely SimHub Dashboard",
+      "url": "https://github.com/Lovely-Sim-Racing/lovely-dashboard",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "EarTrumpet",
+      "url": "https://github.com/File-New-Project/EarTrumpet",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "OpenTTD JGR's Patchpack",
+      "url": "https://github.com/JGRennison/OpenTTD-patches",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Mod",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ModernFlyouts",
+      "url": "https://github.com/ModernFlyouts-Community/ModernFlyouts",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Gameyfin",
+      "url": "https://github.com/gameyfin/gameyfin",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Launcher",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GameHub",
+      "url": "https://github.com/tkashkin/GameHub",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Launcher",
+        "Linux",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Voicemeeter",
+      "url": "https://github.com/Jaggernaut555/midi-mixer-voicemeeter",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Add-ons",
+        "Ferramenta",
+        "Software",
+        "Sound",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "A Jellyfin Plugin",
+      "url": "https://github.com/IAmParadox27/jellyfin-plugin-media-bar",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Linux",
+        "Mod",
+        "Plugin",
+        "Streaming",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Jellyfin",
+      "url": "https://github.com/jellyfin/jellyfin",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Launcher",
+        "Linux",
+        "Software",
+        "Streaming",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Local Send",
+      "url": "https://github.com/localsend/localsend",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "UniGetUI",
+      "url": "https://github.com/Devolutions/UniGetUI",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Linux",
+        "Software",
+        "Streaming",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "MPC-HC",
+      "url": "https://github.com/clsid2/mpc-hc",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "FMHY",
+      "url": "https://github.com/fmhy",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Site"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Aegisub",
+      "url": "https://github.com/Aegisub/Aegisub",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "NX-Optimizer",
+      "url": "https://github.com/MaxLastBreath/nx-optimizer",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Software",
+        "Switch",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ryubing - Ryujinx",
+      "url": "https://git.ryujinx.app/ryubing/ryujinx/-/releases",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Emuladores",
+        "Jogos",
+        "Linux",
+        "Software",
+        "Switch",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Citron",
+      "url": "https://git.citron-emu.org/citron-emu/Citron/releases",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Emuladores",
+        "Linux",
+        "Software",
+        "Switch",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Hydra Launcher",
+      "url": "https://github.com/hydralauncher/hydra",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Launcher",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Heroic Games Launcher",
+      "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Launcher",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GDLauncher",
+      "url": "https://github.com/gorilla-devs/GDLauncher",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Launcher",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Bottles",
+      "url": "https://github.com/bottlesdevs/bottles",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Lutris",
+      "url": "https://github.com/lutris/lutris",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Launcher",
+        "Linux",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Dorion",
+      "url": "https://github.com/SpikeHD/Dorion",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunicação",
+        "Mod",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Crimson Desert Ultimate Mods Manager",
+      "url": "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Bridge",
+      "url": "https://github.com/Geomitron/Bridge",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Morphe",
+      "url": "https://github.com/MorpheApp",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Mod",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "NuvioBR [Fork]",
+      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Add-ons",
+        "Android",
+        "Fork",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Nuvio Android TV",
+      "url": "https://github.com/NuvioMedia/NuvioTV",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Nuvio Desktop [Fork]",
+      "url": "https://github.com/UmbraProjects/NuvioDesktop",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Fork",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Nuvio Desktop [versões de teste]",
+      "url": "https://github.com/NuvioMedia/NuvioDesktop",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Fork",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Arvio",
+      "url": "https://github.com/ProdigyV21/ARVIO",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Microsoft PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Ferramenta",
+        "Local",
+        "OFFLINE",
+        "Script",
+        "Terminal"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Build your own X",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Curadoria",
+        "Ferramenta",
+        "Tutorial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "awesome",
+      "url": "https://github.com/sindresorhus/awesome",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Curadoria",
+        "Ferramenta"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ES-DE",
+      "url": "https://gitlab.com/es-de",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Jogos",
+        "Launcher",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Virgil",
+      "url": "https://github.com/SamidyFR/Virgil",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Curadoria",
+        "Downloader",
+        "Ferramenta",
+        "Site"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "cobalt",
+      "url": "https://cobalt.tools/",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Música",
+        "Site",
+        "Sound",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "qBittrorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "awesome IPTV",
+      "url": "https://github.com/iptv-org/awesome-iptv",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Curadoria",
+        "IPTV",
+        "Linux",
+        "Site"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ArquiveTune",
+      "url": "https://github.com/koiverse/ArchiveTune",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Música"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "SimpMusic",
+      "url": "https://github.com/maxrave-dev/SimpMusic",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Música"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Vivi Music",
+      "url": "https://github.com/vivizzz007/vivi-music",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Música"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "InnerTune",
+      "url": "https://github.com/z-huang/InnerTune",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Música"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "OuterTune",
+      "url": "https://github.com/OuterTune/OuterTune",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Música"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "AB Download Manager",
+      "url": "https://github.com/amir1376/ab-download-manager",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Downloader",
+        "Ferramenta",
+        "Gerenciador",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "OBS Powergrid",
+      "url": "https://github.com/ycarofguth/obs-powergrid",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Monitoramento",
+        "OBS",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "LM Studio",
+      "url": "https://github.com/lmstudio-ai/lmstudio-js",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Interface",
+        "Linux",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Buzz",
+      "url": "https://github.com/chidiwilliams/buzz",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Audio",
+        "Ferramenta",
+        "Linux",
+        "TTS",
+        "Texto",
+        "Voz",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Whisper",
+      "url": "https://github.com/openai/whisper",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Audio",
+        "Ferramenta",
+        "Linux",
+        "TTS",
+        "Texto",
+        "Voz",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "TwitchAdSolution [Fork]",
+      "url": "https://github.com/ryanbr/TwitchAdSolutions",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Add-ons",
+        "Bloqueador de anúncio",
+        "Script",
+        "Stream",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "StreamDockPluginSinc",
+      "url": "https://github.com/system32developer/StreamDockPluginSync",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Plugin Stream Deck",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Transmute",
+      "url": "https://github.com/transmute-app/transmute",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Conversor",
+        "Docker",
+        "Ferramenta",
+        "Linux",
+        "Mídia",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Active Forks in GitHub",
+      "url": "https://github.com/techgaun/active-forks",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Site"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Epicenter",
+      "url": "https://github.com/EpicenterHQ/epicenter",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Activity Watch",
+      "url": "https://github.com/ActivityWatch/activitywatch",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Lorem ipsum (23)",
+      "url": "https://github.com/Stirling-Tools/stirling-pdf",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "CS.RIN.RU GUIDE",
+      "url": "https://gitlab.com/ZediAlreadyTaken/guides/-/blob/main/rin-guide.md",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Tutorial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Pirataria",
+      "url": "https://github.com/piratarialink/megathread_pirata",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Curadoria",
+        "Megathread",
+        "Site"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "VitePress",
+      "url": "https://github.com/vuejs/vitepress",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Criação",
+        "Ferramenta",
+        "Site"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Betor Catalog",
+      "url": "https://github.com/betorbr/betor-catalog",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Catálogo",
+        "Site",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Lysagxra/BunkrDownloader",
+      "url": "https://github.com/Lysagxra/BunkrDownloader",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Ferramenta",
+        "Linux",
+        "Script",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/fredolx/open-tv",
+      "url": "https://github.com/fredolx/open-tv",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "IPTV",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Jan",
+      "url": "https://github.com/janhq/jan",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Chatbot",
+        "Ferramenta",
+        "Interface",
+        "Local",
+        "OFFLINE",
+        "Terminal"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Deepseek",
+      "url": "https://github.com/deepseek-ai/Janus",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Grátis"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Hermes Agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Cloud",
+        "Ferramenta",
+        "Grátis",
+        "Local",
+        "OFFLINE"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "AnythingLLM",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Análise de documentos",
+        "Ferramenta",
+        "Grátis",
+        "LLM"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Qwen",
+      "url": "https://github.com/QwenLM",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Análise",
+        "Chatbot",
+        "Coder",
+        "Ferramenta",
+        "Grátis",
+        "Interface",
+        "LLM",
+        "Local",
+        "OFFLINE",
+        "Software",
+        "Terminal"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Notegem",
+      "url": "https://github.com/codexu/note-gen",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Android",
+        "Anotações",
+        "Grátis",
+        "Linux",
+        "Local",
+        "OFFLINE",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "XiaoZhi AI",
+      "url": "https://github.com/78/xiaozhi-esp32",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Chatbot",
+        "DIY",
+        "Grátis",
+        "LLM",
+        "Local",
+        "OFFLINE",
+        "Robot",
+        "SenseCAP"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ScreenPipe",
+      "url": "https://github.com/alazter/screenpipe",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Grátis",
+        "Local",
+        "OFFLINE",
+        "Produtividade",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Open Interpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Chatbot",
+        "Grátis",
+        "Local",
+        "OFFLINE",
+        "Terminal"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "KItten TTS",
+      "url": "https://github.com/KittenML/KittenTTS",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Conversor",
+        "Software",
+        "TTS",
+        "Texto",
+        "Voz"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Pinokio",
+      "url": "https://github.com/pinokiocomputer/pinokio",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Comunitário",
+        "Curadoria",
+        "Instalador",
+        "Site",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Rivlet",
+      "url": "https://github.com/siamekanto19/rivlet",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Gerenciador",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GameHQ",
+      "url": "https://github.com/underfusion/GameHQ",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Gerenciador",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "AI Job Search",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Ferramenta",
+        "Produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "IPTV-org",
+      "url": "https://github.com/iptv-org/iptv",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "IPTV"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Nexus Downloader",
+      "url": "https://github.com/alazter/nexus-downloader",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Gerenciador",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ghost Game Launcher",
+      "url": "https://github.com/alazter/GhostGamesLauncher",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Curadoria",
+        "Games",
+        "Gerenciador",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "SlimBrave",
+      "url": "https://github.com/ChaoticSi1ence/SlimBrave-Neo",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Navegador",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Ferramenta"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/OpenLoco/OpenLoco/",
+      "url": "https://github.com/OpenLoco/OpenLoco/",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Mod",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
+      "url": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Plugin",
+        "Torrent"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "LuaTools",
+      "url": "https://github.com/madoiscool/LuaTools",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Jogos",
+        "Mod",
+        "Pirataria",
+        "Steam",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Project GLD",
+      "url": "https://github.com/Y0URD34TH/Project-GLD",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Jogos",
+        "Launcher",
+        "Mod",
+        "Pirataria",
+        "Steam",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "TCNO - Account Switcher",
+      "url": "https://github.com/TCNOco/TcNo-Acc-Switcher",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Interface",
+        "Jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ascendara",
+      "url": "https://github.com/ascendara/ascendara",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Launcher",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ponytail",
+      "url": "https://github.com/dietrichgebert/ponytail",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Ferramenta",
+        "Plugin"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/louislam/dockge",
+      "url": "https://github.com/louislam/dockge",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Gerenciador",
+        "Linux",
+        "Produtividade",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/crmne/fastpotify",
+      "url": "https://github.com/crmne/fastpotify",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Linux",
+        "Música",
+        "Rust",
+        "Software",
+        "Sound",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/hluk/CopyQ",
+      "url": "https://github.com/hluk/CopyQ",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "DLSS5 Oneclick",
+      "url": "https://github.com/faisalkindi/DLSS5oneclick",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "GPU",
+        "Jogos",
+        "Mod",
+        "Nvidia",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Chatbot",
+        "Docker",
+        "Ferramenta",
+        "Interface",
+        "LLM",
+        "Local",
+        "Self-hosted",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/go-forgejo/forgejo",
+      "url": "https://github.com/go-forgejo/forgejo",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Gerenciador",
+        "Linux",
+        "Produtividade",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Self-hosted",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/KuroLabs/stegcloak",
+      "url": "https://github.com/KuroLabs/stegcloak",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Script"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/LizardByte/Sunshine",
+      "url": "https://github.com/LizardByte/Sunshine",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Jogos",
+        "Linux",
+        "Nvidia",
+        "Self-hosted",
+        "Software",
+        "Streaming",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Criação",
+        "Ferramenta",
+        "Produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/blakeblackshear/frigate",
+      "url": "https://github.com/blakeblackshear/frigate",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Docker",
+        "Ferramenta",
+        "Linux",
+        "Local",
+        "OFFLINE",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Ferramenta",
+        "Produtividade",
+        "Script"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/h4ckf0r0day/obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Ferramenta",
+        "Grátis",
+        "Navegador",
+        "Script"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/pelican-dev/panel",
+      "url": "https://github.com/pelican-dev/panel",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Gerenciador",
+        "Jogos",
+        "Linux",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/kando-menu/kando",
+      "url": "https://github.com/kando-menu/kando",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Interface",
+        "Linux",
+        "Produtividade",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Ferramenta",
+        "OCR",
+        "Produtividade",
+        "Software",
+        "Texto"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/AdguardTeam/AdGuardHome",
+      "url": "https://github.com/AdguardTeam/AdGuardHome",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Bloqueador de anúncio",
+        "Docker",
+        "Ferramenta",
+        "Linux",
+        "Redes",
+        "Segurança",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Edição",
+        "Ferramenta",
+        "Produtividade",
+        "Script",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/every-app/open-seo",
+      "url": "https://github.com/every-app/open-seo",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Análise",
+        "Ferramenta",
+        "Produtividade",
+        "Site",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Linux",
+        "Monitoramento",
+        "Site",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/dgtlmoon/changedetection.io",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Monitoramento",
+        "Produtividade",
+        "Site",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/mifi/lossless-cut",
+      "url": "https://github.com/mifi/lossless-cut",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Audio",
+        "Ferramenta",
+        "Linux",
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Audio",
+        "Ferramenta",
+        "Grátis",
+        "Local",
+        "OFFLINE",
+        "Software",
+        "TTS",
+        "Voz",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/dani-garcia/vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Cofre",
+        "Docker",
+        "Ferramenta",
+        "Linux",
+        "Passwords",
+        "Produtividade",
+        "Rust",
+        "Segurança",
+        "Self-hosted",
+        "Senhas",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/trycompai/crm",
+      "url": "https://github.com/trycompai/crm",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Gerenciador",
+        "Produtividade",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Coder",
+        "Criação",
+        "Ferramenta",
+        "Produtividade",
+        "Script"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/pterodactyl/panel",
+      "url": "https://github.com/pterodactyl/panel",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Gerenciador",
+        "Jogos",
+        "Linux",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Monitoramento",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Merserk/dlss5-visual-enhancer",
+      "url": "https://github.com/Merserk/dlss5-visual-enhancer",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "GPU",
+        "Jogos",
+        "Mod",
+        "Nvidia",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/effectcraft",
+      "url": "https://github.com/storytold/effectcraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/SigNoz/signoz",
+      "url": "https://github.com/SigNoz/signoz",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Linux",
+        "Monitoramento",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/filmcraft",
+      "url": "https://github.com/storytold/filmcraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/DaniilSokolyuk/video2dlssnr",
+      "url": "https://github.com/DaniilSokolyuk/video2dlssnr",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Ferramenta",
+        "GPU",
+        "Nvidia",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/lightcraft",
+      "url": "https://github.com/storytold/lightcraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/openobserve/openobserve",
+      "url": "https://github.com/openobserve/openobserve",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Ferramenta",
+        "Linux",
+        "Monitoramento",
+        "Rust",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/elripalda/RecompStore",
+      "url": "https://github.com/elripalda/RecompStore",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Emuladores",
+        "Jogos",
+        "Launcher",
+        "Mod",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/jojodogm-ctrl/emufii",
+      "url": "https://github.com/jojodogm-ctrl/emufii",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/designcraft",
+      "url": "https://github.com/storytold/designcraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Texto",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/KenneyNL/Adobe-Alternatives",
+      "url": "https://github.com/KenneyNL/Adobe-Alternatives",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Criação",
+        "Curadoria",
+        "Ferramenta",
+        "Produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/pdfcraft",
+      "url": "https://github.com/storytold/pdfcraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Texto",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/tgeorgiadis/quiver-launcher",
+      "url": "https://github.com/tgeorgiadis/quiver-launcher",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Curadoria",
+        "Ferramenta",
+        "Jogos",
+        "Launcher",
+        "Linux",
+        "Recompilação de jogos",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Coder",
+        "Ferramenta",
+        "Jogos",
+        "Produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/artcraft",
+      "url": "https://github.com/storytold/artcraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Ferramenta",
+        "Interface",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/henriquesebastiao/downtify",
+      "url": "https://github.com/henriquesebastiao/downtify",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Ferramenta",
+        "Música",
+        "Python",
+        "Software",
+        "Sound"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Coder",
+        "Ferramenta",
+        "Grátis",
+        "Produtividade",
+        "Terminal"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Regncreative/Pulse",
+      "url": "https://github.com/Regncreative/Pulse",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Interface",
+        "Monitoramento",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/boykopovar/AnyPS5",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/vectorcraft",
+      "url": "https://github.com/storytold/vectorcraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Interface",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/clshortfuse/renodx",
+      "url": "https://github.com/clshortfuse/renodx",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Ramys/Iptv-Brasil-2026",
+      "url": "https://github.com/Ramys/Iptv-Brasil-2026",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Grátis",
+        "IPTV",
+        "Streaming",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/rakanki911/DLSS5-Swapper",
+      "url": "https://github.com/rakanki911/DLSS5-Swapper",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Nvidia",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Interface",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/hiz0147/HizSteamButton",
+      "url": "https://github.com/hiz0147/HizSteamButton",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Script",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/KytyPS5/KytyPS5",
+      "url": "https://github.com/KytyPS5/KytyPS5",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Viren070/AIOStreams",
+      "url": "https://github.com/Viren070/AIOStreams",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Script",
+        "Software",
+        "Streaming",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/safing/portmaster",
+      "url": "https://github.com/safing/portmaster",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Linux",
+        "Monitoramento",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/pabloviniciustbbt/LegendaLivre",
+      "url": "https://github.com/pabloviniciustbbt/LegendaLivre",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Downloader",
+        "Ferramenta",
+        "Grátis",
+        "Produtividade",
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Dingo-Shenanigans/ReSkate",
+      "url": "https://github.com/Dingo-Shenanigans/ReSkate",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Mod",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/cranebeaker/coop-anything",
+      "url": "https://github.com/cranebeaker/coop-anything",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Comunitário",
+        "Ferramenta",
+        "Jogos",
+        "Mod"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/jub0t/concat",
+      "url": "https://github.com/jub0t/concat",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Ferramenta",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Vídeo",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/xKzin/IPTV-Brazuka",
+      "url": "https://github.com/xKzin/IPTV-Brazuka",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Comunitário",
+        "Grátis",
+        "IPTV",
+        "Streaming",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/NationalSecurityAgency/ghidra",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Análise",
+        "Ferramenta",
+        "Grátis",
+        "Linux",
+        "Segurança",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/Borderless-Gaming",
+      "url": "https://github.com/alazter/Borderless-Gaming",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Interface",
+        "Jogos",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Davidona/StreamVault-IPTV",
+      "url": "https://github.com/Davidona/StreamVault-IPTV",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Grátis",
+        "IPTV",
+        "Interface",
+        "Software",
+        "Streaming",
+        "Vídeo"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/qmk/qmk_firmware",
+      "url": "https://github.com/qmk/qmk_firmware",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Customização",
+        "DIY",
+        "Ferramenta",
+        "Hardware",
+        "Linux",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "black070131/index-web",
+      "url": "https://github.com/black070131/index-web",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Brasil",
+        "Download",
+        "Ferramenta",
+        "Filmes",
+        "Software",
+        "Streaming",
+        "Séries",
+        "Torrent"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/GustavoReset/ResetExplode",
+      "url": "https://github.com/GustavoReset/ResetExplode",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "GPU",
+        "Jogos",
+        "Monitoramento",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "jdsgnrinfo/OpenShark",
+      "url": "https://github.com/jdsgnrinfo/OpenShark",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Customização",
+        "Ferramenta",
+        "Hardware",
+        "Jogos",
+        "Open Source",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Zagitta/gpu-unlock",
+      "url": "https://github.com/Zagitta/gpu-unlock",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Ferramenta",
+        "GPU",
+        "Linux",
+        "Nvidia",
+        "Otimização",
+        "Produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "alexandrewillame/Attack-Shark-Profile-Switcher",
+      "url": "https://github.com/alexandrewillame/Attack-Shark-Profile-Switcher",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Customização",
+        "Ferramenta",
+        "Hardware",
+        "Jogos",
+        "Open Source",
+        "Produtividade",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Hookshot/Hookshot",
+      "url": "https://git.notrexed.dev/Hookshot/Hookshot",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Compilador",
+        "Customização",
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Open Source",
+        "Software",
+        "Switch",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Sebastrion/awesome-unofficial-pc-ports",
+      "url": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Compilador",
+        "Comunitário",
+        "Curadoria",
+        "Ferramenta",
+        "Jogos",
+        "Launcher",
+        "Open Source",
+        "Recompilação de jogos",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Samuel-SSLabs/Port-Integration",
+      "url": "https://github.com/Samuel-SSLabs/Port-Integration",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Catálogo",
+        "Comunitário",
+        "Curadoria",
+        "Jogos",
+        "Mod",
+        "Site"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "vinnyoliveira/epg-br",
+      "url": "https://github.com/vinnyoliveira/epg-br",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Brasil",
+        "Catálogo",
+        "Curadoria",
+        "Ferramenta",
+        "IPTV",
+        "Mídia",
+        "Open Source",
+        "Software",
+        "Streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "AI",
+        "Agente",
+        "Coder",
+        "Ferramenta",
+        "Produtividade",
+        "Rust",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "SubmitGame/awesome-decomp-games",
+      "url": "https://github.com/SubmitGame/awesome-decomp-games",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Compilador",
+        "Comunitário",
+        "Curadoria",
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Open Source",
+        "Recompilação de jogos",
+        "Site",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "MagicBeanDev",
+      "url": "https://git.magicbean.dev/MagicBeanDev",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Compilador",
+        "Customização",
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Open Source",
+        "Software",
+        "Switch",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ItsNotRexed/Leonida",
+      "url": "https://github.com/ItsNotRexed/Leonida",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Open Source",
+        "Python",
+        "Recompilação de jogos",
+        "Software",
+        "Xbox"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "RyGT-Team/rygt7",
+      "url": "https://github.com/RyGT-Team/rygt7",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Compilador",
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Open Source",
+        "Otimização",
+        "Recompilação de jogos",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Freminet/ScarlettX",
+      "url": "https://github.com/Freminet/ScarlettX",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Open Source",
+        "Software",
+        "Windows",
+        "Xbox"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "elripalda/RecompLauncher",
+      "url": "https://github.com/elripalda/RecompLauncher",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Compilador",
+        "Ferramenta",
+        "Jogos",
+        "Launcher",
+        "Open Source",
+        "Recompilação de jogos",
+        "Rust",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "microsoft/windows-rs",
+      "url": "https://github.com/microsoft/windows-rs",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Open Source",
+        "Rust",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Rgosh/ac-pro-engineer",
+      "url": "https://github.com/Rgosh/ac-pro-engineer",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Customização",
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Open Source",
+        "Otimização",
+        "Rust",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "plaramee1/laptrace",
+      "url": "https://github.com/plaramee1/laptrace",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Linux",
+        "Open Source",
+        "Rust",
+        "Software",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "R0Y00/Xbox2Windows",
+      "url": "https://github.com/R0Y00/Xbox2Windows",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Jogos",
+        "Open Source",
+        "Python",
+        "Recompilação de jogos",
+        "Software",
+        "Windows",
+        "Xbox"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GosuDRM/TTV-AB",
+      "url": "https://github.com/GosuDRM/TTV-AB",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Open Source",
+        "Software",
+        "Streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "LooperSalty/AnyXboxX",
+      "url": "https://github.com/LooperSalty/AnyXboxX",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Open Source",
+        "Python",
+        "Software",
+        "Xbox"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "HyperFinal/Twitch-Retold-Desktop-Android-ad-block",
+      "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Android",
+        "Ferramenta",
+        "Linux",
+        "Open Source",
+        "Software",
+        "Streaming",
+        "Windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "storytold/soundcraft",
+      "url": "https://github.com/storytold/soundcraft",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Ferramenta",
+        "Open Source",
+        "Rust",
+        "Software",
+        "Som",
+        "Áudio"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "MusicGrabber (g33kphr33k)",
+      "url": "https://gitlab.com/g33kphr33k/musicgrabber",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Docker",
+        "Download",
+        "Ferramenta",
+        "Música",
+        "Open Source",
+        "Python",
+        "Self-hosted",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "higuzord/backdrop-studio",
+      "url": "https://github.com/higuzord/backdrop-studio",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Brasil",
+        "Customização",
+        "Ferramenta",
+        "Open Source",
+        "Software",
+        "Streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "CharlotteCross1998/awesome-game-decompilations",
+      "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Compilador",
+        "Comunitário",
+        "Curadoria",
+        "Emuladores",
+        "Ferramenta",
+        "Jogos",
+        "Open Source",
+        "Recompilação de jogos",
+        "Software"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "nuvio-fontes-ptbr-plugin",
+      "url": "https://github.com/nathanael540/nuvio-fontes-ptbr-plugin",
+      "category": "projetos-no-github",
+      "description": "",
+      "tags": [
+        "Brasil",
+        "Ferramenta",
+        "Open Source",
+        "Plugin",
+        "Streaming"
+      ],
+      "added_at": "2026-12-22"
+    }
+  ]
+}
