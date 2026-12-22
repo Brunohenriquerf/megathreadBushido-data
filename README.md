@@ -1,4 +1,4 @@
-# Catalog Data Repository (Template)
+# megathreadBushido (data)
 
 Repositório estruturado para armazenar um catálogo de links em formato legível por LLMs e scripts, mantendo cada categoria organizada em JSON padronizado.
 
