@@ -1,0 +1,14 @@
+{
+  "category": "localsend",
+  "name": "LocalSend",
+  "items": [
+    {
+      "title": "https://github.com/localsend/localsend",
+      "url": "https://github.com/localsend/localsend",
+      "category": "localsend",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

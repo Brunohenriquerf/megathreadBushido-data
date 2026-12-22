@@ -1,0 +1,14 @@
+{
+  "category": "awesome",
+  "name": "awesome",
+  "items": [
+    {
+      "title": "https://github.com/sindresorhus/awesome",
+      "url": "https://github.com/sindresorhus/awesome",
+      "category": "awesome",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

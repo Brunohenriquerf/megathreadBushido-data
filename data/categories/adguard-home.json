@@ -1,0 +1,14 @@
+{
+  "category": "adguard-home",
+  "name": "AdGuard Home",
+  "items": [
+    {
+      "title": "https://github.com/AdguardTeam/AdGuardHome",
+      "url": "https://github.com/AdguardTeam/AdGuardHome",
+      "category": "adguard-home",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

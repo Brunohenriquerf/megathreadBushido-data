@@ -1,0 +1,14 @@
+{
+  "category": "vaultwarden",
+  "name": "Vaultwarden",
+  "items": [
+    {
+      "title": "https://github.com/dani-garcia/vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "category": "vaultwarden",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "category": "open-webui",
+  "name": "Open WebUI",
+  "items": [
+    {
+      "title": "https://github.com/open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "open-webui",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

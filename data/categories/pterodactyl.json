@@ -1,0 +1,14 @@
+{
+  "category": "pterodactyl",
+  "name": "Pterodactyl",
+  "items": [
+    {
+      "title": "https://github.com/pterodactyl/panel",
+      "url": "https://github.com/pterodactyl/panel",
+      "category": "pterodactyl",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "category": "safing-portmaster",
+  "name": "safing portmaster",
+  "items": [
+    {
+      "title": "https://github.com/safing/portmaster",
+      "url": "https://github.com/safing/portmaster",
+      "category": "safing-portmaster",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

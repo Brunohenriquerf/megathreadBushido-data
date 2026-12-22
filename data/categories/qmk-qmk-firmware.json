@@ -1,0 +1,14 @@
+{
+  "category": "qmk-qmk-firmware",
+  "name": "qmk qmk_firmware",
+  "items": [
+    {
+      "title": "https://github.com/qmk/qmk_firmware",
+      "url": "https://github.com/qmk/qmk_firmware",
+      "category": "qmk-qmk-firmware",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

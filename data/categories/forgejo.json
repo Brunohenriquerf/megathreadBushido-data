@@ -1,0 +1,14 @@
+{
+  "category": "forgejo",
+  "name": "Forgejo",
+  "items": [
+    {
+      "title": "https://github.com/go-forgejo/forgejo",
+      "url": "https://github.com/go-forgejo/forgejo",
+      "category": "forgejo",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

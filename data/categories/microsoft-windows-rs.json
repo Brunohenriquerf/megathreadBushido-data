@@ -1,0 +1,14 @@
+{
+  "category": "microsoft-windows-rs",
+  "name": "microsoft windows-rs",
+  "items": [
+    {
+      "title": "https://github.com/microsoft/windows-rs",
+      "url": "https://github.com/microsoft/windows-rs",
+      "category": "microsoft-windows-rs",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

@@ -13,6 +13,7 @@ CATEGORIES_DIR = ROOT / "data" / "categories"
 INDEX_PATH = ROOT / "data" / "index.json"
 
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+BARE_URL_RE = re.compile(r"(?<!\()(https?://[^\s<>)\]]+)")
 
 
 def slugify(text: str) -> str:
@@ -21,23 +22,46 @@ def slugify(text: str) -> str:
     return text or "geral"
 
 
-def clean_category_name(filename: str) -> str:
-    stem = Path(filename).stem
-    stem = re.sub(r"\s+[0-9a-f]{32}$", "", stem, flags=re.IGNORECASE)
-    stem = re.sub(r"_all$", "", stem, flags=re.IGNORECASE)
-    return stem.strip() or "Geral"
+def clean_category_name(raw_name: str) -> str:
+    name = Path(raw_name).stem if "." in raw_name else raw_name
+    name = re.sub(r"\s+[0-9a-f]{32}$", "", name, flags=re.IGNORECASE)
+    name = re.sub(r"_all$", "", name, flags=re.IGNORECASE)
+    return name.strip() or "Geral"
+
+
+def category_from_zip_path(zip_entry: str) -> str:
+    parts = [p for p in zip_entry.split("/") if p]
+    if len(parts) >= 3:
+        # e.g. ExportRoot/Categoria/Subpagina.md -> Categoria
+        return clean_category_name(parts[1])
+    if len(parts) == 2:
+        return clean_category_name(parts[0])
+    return clean_category_name(parts[0]) if parts else "Geral"
 
 
 def parse_markdown(content: str, category_slug: str, today: str) -> list[dict]:
     items = []
     seen = set()
     for match in LINK_RE.finditer(content):
-        title, url = match.group(1).strip(), match.group(2).strip()
+        title, url = match.group(1).strip(), match.group(2).strip().rstrip(".,;:")
         if url in seen:
             continue
         seen.add(url)
         items.append({
             "title": title,
+            "url": url,
+            "category": category_slug,
+            "description": "",
+            "tags": [],
+            "added_at": today,
+        })
+    for match in BARE_URL_RE.finditer(content):
+        url = match.group(1).strip().rstrip(".,;:")
+        if url in seen:
+            continue
+        seen.add(url)
+        items.append({
+            "title": url,
             "url": url,
             "category": category_slug,
             "description": "",
@@ -94,7 +118,7 @@ def main() -> None:
             if ext not in {".md", ".csv"}:
                 continue
 
-            cat_name = clean_category_name(name)
+            cat_name = category_from_zip_path(name)
             cat_slug = slugify(cat_name)
             raw = zf.read(name).decode("utf-8", errors="ignore")
 

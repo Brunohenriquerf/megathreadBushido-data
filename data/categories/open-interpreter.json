@@ -1,0 +1,14 @@
+{
+  "category": "open-interpreter",
+  "name": "Open Interpreter",
+  "items": [
+    {
+      "title": "https://github.com/openinterpreter/openinterpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "category": "open-interpreter",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

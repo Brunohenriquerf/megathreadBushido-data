@@ -1,0 +1,14 @@
+{
+  "category": "kitten-tts",
+  "name": "KItten TTS",
+  "items": [
+    {
+      "title": "https://github.com/KittenML/KittenTTS",
+      "url": "https://github.com/KittenML/KittenTTS",
+      "category": "kitten-tts",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

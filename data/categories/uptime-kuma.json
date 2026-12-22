@@ -1,0 +1,14 @@
+{
+  "category": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "items": [
+    {
+      "title": "https://github.com/louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "category": "uptime-kuma",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "category": "deepseek",
+  "name": "Deepseek",
+  "items": [
+    {
+      "title": "https://github.com/deepseek-ai/Janus",
+      "url": "https://github.com/deepseek-ai/Janus",
+      "category": "deepseek",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

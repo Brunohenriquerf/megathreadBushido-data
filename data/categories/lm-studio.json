@@ -33,6 +33,22 @@
       "description": "",
       "tags": [],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/lmstudio-ai/lmstudio-js",
+      "url": "https://github.com/lmstudio-ai/lmstudio-js",
+      "category": "lm-studio",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://lmstudio.ai/",
+      "url": "https://lmstudio.ai/",
+      "category": "lm-studio",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
     }
   ]
 }

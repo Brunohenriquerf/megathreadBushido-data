@@ -1,0 +1,14 @@
+{
+  "category": "whisper",
+  "name": "Whisper",
+  "items": [
+    {
+      "title": "https://github.com/openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "category": "whisper",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

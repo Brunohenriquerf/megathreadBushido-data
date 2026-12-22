@@ -1,0 +1,14 @@
+{
+  "category": "obs-powergrid",
+  "name": "OBS Powergrid",
+  "items": [
+    {
+      "title": "https://github.com/ycarofguth/obs-powergrid",
+      "url": "https://github.com/ycarofguth/obs-powergrid",
+      "category": "obs-powergrid",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}
