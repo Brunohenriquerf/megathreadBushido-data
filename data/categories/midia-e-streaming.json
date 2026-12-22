@@ -1,0 +1,231 @@
+{
+  "category": "midia-e-streaming",
+  "name": "Mídia e Streaming",
+  "items": [
+    {
+      "title": "https://29a.ch/photo-forensics/#forensic-magnifier",
+      "url": "https://29a.ch/photo-forensics/#forensic-magnifier",
+      "category": "midia-e-streaming",
+      "description": "Analise de imagens",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://atlascomex.observatoriopb.com.br/",
+      "url": "https://atlascomex.observatoriopb.com.br/",
+      "category": "midia-e-streaming",
+      "description": "Plataforma interativa e visualização 3D em globo do comércio exterior da Paraíba (FIEPB), com dados históricos de importações e exportações (Comex Stat) de 1997 ao presente por produto e país.",
+      "tags": [
+        "midia-e-streaming",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://cloud.google.com/vision",
+      "url": "https://cloud.google.com/vision",
+      "category": "midia-e-streaming",
+      "description": "Gera insights apartir de uma imagem ou video",
+      "tags": [
+        "midia-e-streaming",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://cobalt.meowing.de/",
+      "url": "https://cobalt.meowing.de/",
+      "category": "midia-e-streaming",
+      "description": "Download de video ou audio",
+      "tags": [
+        "audio",
+        "midia-e-streaming",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://everynoise.com/",
+      "url": "https://everynoise.com/",
+      "category": "midia-e-streaming",
+      "description": "Lista de todos os Gêneros, Bandas, Musicas (Em ordem. Mais para baixo, mais antigo)",
+      "tags": [
+        "audio",
+        "ia",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://getartcraft.com/apps",
+      "url": "https://getartcraft.com/apps",
+      "category": "midia-e-streaming",
+      "description": "Suíte criativa de aplicativos nativos, profissionais e open-source desenvolvidos em Rust, recriando do zero os softwares da Adobe (Photoshop, Illustrator, Premiere, Lightroom, Acrobat, After Effects e InDesign).",
+      "tags": [
+        "design",
+        "ia",
+        "midia-e-streaming",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://grainrad.com/",
+      "url": "https://grainrad.com/",
+      "category": "midia-e-streaming",
+      "description": "Criador de imagem com efeito",
+      "tags": [
+        "ia",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://ok.ru/video/showcase",
+      "url": "https://ok.ru/video/showcase",
+      "category": "midia-e-streaming",
+      "description": "Site de video russo",
+      "tags": [
+        "midia-e-streaming",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://online-audio-converter.com/pt/",
+      "url": "https://online-audio-converter.com/pt/",
+      "category": "midia-e-streaming",
+      "description": "Conversor de audio",
+      "tags": [
+        "audio",
+        "midia-e-streaming",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://pimeyes.com/en",
+      "url": "https://pimeyes.com/en",
+      "category": "midia-e-streaming",
+      "description": "Reverse search de face e imagem no geral",
+      "tags": [
+        "linux",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://same.energy/",
+      "url": "https://same.energy/",
+      "category": "midia-e-streaming",
+      "description": "Reverse search de imagem",
+      "tags": [
+        "linux",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://songguesser.com/",
+      "url": "https://songguesser.com/",
+      "category": "midia-e-streaming",
+      "description": "Identificador de musica por ritmo",
+      "tags": [
+        "audio",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://squoosh.app/",
+      "url": "https://squoosh.app/",
+      "category": "midia-e-streaming",
+      "description": "Compactador de imagem",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://thenounproject.com/",
+      "url": "https://thenounproject.com/",
+      "category": "midia-e-streaming",
+      "description": "Stock photos",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://vhs.texs.org/en/jcard?id=a.1586476451&musicArtist=Queens+of+the+Stone+Age&musicAlbum=...Like+Clockwork&mp=0.1.62.0.0.0&qr=8.16_93.9_72_0_vhs.texs.org%252Fx%252Fduiwv&bg=f30342...0&opacity=0.3&musicA=Keep+Your+Eyes+Peeled+%285%3A04%29%7CI+Sat+by+the+Ocean+%283%3A55%29%7CThe+Vampyre+of+Time+and+Memory+%283%3A34%29%7CIf+I+Had+a+Tail+%284%3A55%29%7CMy+God+Is+the+Sun+%283%3A55%29&musicB=Kalopsia+%284%3A38%29%7CFairweather+Friends+%283%3A43%29%7CSmooth+Sailing+%284%3A51%29%7CI+Appear+Missing+%286%3A00%29%7C...Like+Clockwork+%285%3A24%29&cid=1586476451&qcz=1&bcz=1&color=ffea80&mpr=jcard.0&s2l=1&sep=2&fb=1f.2q.7.2s.0&f2=1f.4r.4.2s.2.-50&slh=0.8&fi=1f.5e.4.2s.0",
+      "url": "https://vhs.texs.org/en/jcard?id=a.1586476451&musicArtist=Queens+of+the+Stone+Age&musicAlbum=...Like+Clockwork&mp=0.1.62.0.0.0&qr=8.16_93.9_72_0_vhs.texs.org%252Fx%252Fduiwv&bg=f30342...0&opacity=0.3&musicA=Keep+Your+Eyes+Peeled+%285%3A04%29%7CI+Sat+by+the+Ocean+%283%3A55%29%7CThe+Vampyre+of+Time+and+Memory+%283%3A34%29%7CIf+I+Had+a+Tail+%284%3A55%29%7CMy+God+Is+the+Sun+%283%3A55%29&musicB=Kalopsia+%284%3A38%29%7CFairweather+Friends+%283%3A43%29%7CSmooth+Sailing+%284%3A51%29%7CI+Appear+Missing+%286%3A00%29%7C...Like+Clockwork+%285%3A24%29&cid=1586476451&qcz=1&bcz=1&color=ffea80&mpr=jcard.0&s2l=1&sep=2&fb=1f.2q.7.2s.0&f2=1f.4r.4.2s.2.-50&slh=0.8&fi=1f.5e.4.2s.0",
+      "category": "midia-e-streaming",
+      "description": "Gerador de cartão de fita cassete (Cassette J-card)",
+      "tags": [
+        "audio",
+        "design",
+        "ia",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.dustfreesolutions.com/CT/CT.html",
+      "url": "https://www.dustfreesolutions.com/CT/CT.html",
+      "category": "midia-e-streaming",
+      "description": "Trasfere a cor de uma paleta para a imagem",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.photopea.com/",
+      "url": "https://www.photopea.com/",
+      "category": "midia-e-streaming",
+      "description": "Editor de fotos online gratuito",
+      "tags": [
+        "design",
+        "midia-e-streaming",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.remove.bg/pt-br",
+      "url": "https://www.remove.bg/pt-br",
+      "category": "midia-e-streaming",
+      "description": "Remova o fundo da imagem",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.tonecaliper.com/",
+      "url": "https://www.tonecaliper.com/",
+      "category": "midia-e-streaming",
+      "description": "Editor de cor da imagem, pago mas com versão teste gratuita",
+      "tags": [
+        "design",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.veloplay.rest/#download",
+      "url": "https://www.veloplay.rest/#download",
+      "category": "midia-e-streaming",
+      "description": "Aplicativo e plataforma de IPTV gratuita e sem cadastro para Android, TV Box e Smart TV com transmissão de canais de futebol ao vivo, filmes, séries e VOD em HD e 4K.",
+      "tags": [
+        "android",
+        "design",
+        "ia",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

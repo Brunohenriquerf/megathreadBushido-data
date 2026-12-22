@@ -1,0 +1,780 @@
+{
+  "category": "inteligencia-artificial",
+  "name": "Inteligência Artificial",
+  "items": [
+    {
+      "title": "`DeepSeek`",
+      "url": "https://lmstudio.ai/models/deepseek-r1",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "`Gemma3`",
+      "url": "https://lmstudio.ai/models/gemma-3n",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "`gpt-oss`",
+      "url": "https://lmstudio.ai/models/gpt-oss",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "`Qwen3`",
+      "url": "https://lmstudio.ai/models/qwen3",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "A Jellyfin Plugin",
+      "url": "https://github.com/IAmParadox27/jellyfin-plugin-media-bar",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "linux",
+        "mod",
+        "plugin"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://app.tinkered.ai/",
+      "url": "https://app.tinkered.ai/",
+      "category": "inteligencia-artificial",
+      "description": "Site para montar projetos de eletrônica.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/78/xiaozhi-esp32",
+      "url": "https://github.com/78/xiaozhi-esp32",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/alazter/screenpipe",
+      "url": "https://github.com/alazter/screenpipe",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/blakeblackshear/frigate",
+      "url": "https://github.com/blakeblackshear/frigate",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "video",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/chidiwilliams/buzz",
+      "url": "https://github.com/chidiwilliams/buzz",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/codexu/note-gen",
+      "url": "https://github.com/codexu/note-gen",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/cranebeaker/coop-anything",
+      "url": "https://github.com/cranebeaker/coop-anything",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/DaniilSokolyuk/video2dlssnr",
+      "url": "https://github.com/DaniilSokolyuk/video2dlssnr",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/deepseek-ai/Janus",
+      "url": "https://github.com/deepseek-ai/Janus",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/dietrichgebert/ponytail",
+      "url": "https://github.com/dietrichgebert/ponytail",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/h4ckf0r0day/obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/janhq/jan",
+      "url": "https://github.com/janhq/jan",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/jub0t/concat",
+      "url": "https://github.com/jub0t/concat",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/lmstudio-ai/lmstudio-js",
+      "url": "https://github.com/lmstudio-ai/lmstudio-js",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/MadsLorentzen/ai-job-search",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/openinterpreter/openinterpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/pinokiocomputer/pinokio",
+      "url": "https://github.com/pinokiocomputer/pinokio",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen-Agent",
+      "url": "https://github.com/QwenLM/Qwen-Agent",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen-Image",
+      "url": "https://github.com/QwenLM/Qwen-Image",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen3-Coder",
+      "url": "https://github.com/QwenLM/Qwen3-Coder",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen3-Omni",
+      "url": "https://github.com/QwenLM/Qwen3-Omni",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen3-VL",
+      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen3.6",
+      "url": "https://github.com/QwenLM/Qwen3.6",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/artcraft",
+      "url": "https://github.com/storytold/artcraft",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/transmute-app/transmute",
+      "url": "https://github.com/transmute-app/transmute",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/trycompai/crm",
+      "url": "https://github.com/trycompai/crm",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Viren070/AIOStreams",
+      "url": "https://github.com/Viren070/AIOStreams",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Zagitta/gpu-unlock",
+      "url": "https://github.com/Zagitta/gpu-unlock",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://gptzero.me/pt",
+      "url": "https://gptzero.me/pt",
+      "category": "inteligencia-artificial",
+      "description": "Analise de texto IA (4/5*)",
+      "tags": [
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://higuzord.github.io/backdrop-studio/",
+      "url": "https://higuzord.github.io/backdrop-studio/",
+      "category": "inteligencia-artificial",
+      "description": "Estúdio web gratuito e sem dependências para criar Backdrops (16:9), Posters (2:3) e Capas Quadradas (1:1) personalizados para catálogos de streaming, Nuvio e media centers, com integração nativa ao TMDB, AniList e AIOMetadata.",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://huggingface.co/",
+      "url": "https://huggingface.co/",
+      "category": "inteligencia-artificial",
+      "description": "Principal plataforma e hub comunitário open-source de Inteligência Artificial e Machine Learning do mundo: repositório de modelos de IA (LLMs, visão, áudio, difusão), datasets, Spaces interativos e APIs de inferência.",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://leonardo.ai/",
+      "url": "https://leonardo.ai/",
+      "category": "inteligencia-artificial",
+      "description": "Criador de imagem IA",
+      "tags": [
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://lmstudio.ai/",
+      "url": "https://lmstudio.ai/",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://nobg.space/",
+      "url": "https://nobg.space/",
+      "category": "inteligencia-artificial",
+      "description": "Ferramenta web gratuita que remove o fundo de imagens diretamente\n no navegador com IA local (100% no client-side sem enviar dados a servidores).",
+      "tags": [
+        "automacao",
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://nousresearch.com/",
+      "url": "https://nousresearch.com/",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://openclaw.ai/",
+      "url": "https://openclaw.ai/",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://quillbot.com/",
+      "url": "https://quillbot.com/",
+      "category": "inteligencia-artificial",
+      "description": "Ai detector e humanizador de texto (2/5*)",
+      "tags": [
+        "automacao",
+        "design",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://rea.tools RAE",
+      "url": "https://rea.tools RAE",
+      "category": "inteligencia-artificial",
+      "description": "Servidor MCP e suíte de agentes de IA para engenharia reversa completa: análise estática e dinâmica de binários nativos, apps Android/Web, descompilação e inspeção de rede em tempo real.",
+      "tags": [
+        "android",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.zerogpt.com/pt/",
+      "url": "https://www.zerogpt.com/pt/",
+      "category": "inteligencia-artificial",
+      "description": "Analise de texto IA (3/5*)",
+      "tags": [
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "o Claude Code",
+      "url": "https://claude.com/claude-code",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Qwen",
+      "url": "https://github.com/QwenLM",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

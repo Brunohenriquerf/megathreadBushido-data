@@ -1,0 +1,67 @@
+{
+  "category": "produtividade",
+  "name": "Produtividade",
+  "items": [
+    {
+      "title": "https://crashatlas.com/",
+      "url": "https://crashatlas.com/",
+      "category": "produtividade",
+      "description": "Mostra todos os acidentes aéreos que já aocnteceram.",
+      "tags": [
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://docs.google.com/presentation/d/1k7OLu6ornnMdPC6WHHwZ-TzcvjFCLgC7gb4h0ta9aQw/pub?start=false&loop=false&delayms=600000#slide=id.g81019570e5_0_545",
+      "url": "https://docs.google.com/presentation/d/1k7OLu6ornnMdPC6WHHwZ-TzcvjFCLgC7gb4h0ta9aQw/pub?start=false&loop=false&delayms=600000#slide=id.g81019570e5_0_545",
+      "category": "produtividade",
+      "description": "Megathread Generica",
+      "tags": [
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://sci-hub.se/",
+      "url": "https://sci-hub.se/",
+      "category": "produtividade",
+      "description": "Projeto de todos artigos cientificos pagos",
+      "tags": [
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.ilovepdf.com/pt",
+      "url": "https://www.ilovepdf.com/pt",
+      "category": "produtividade",
+      "description": "PDF multi ferramenta",
+      "tags": [
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.supercalendario.com.br/2025",
+      "url": "https://www.supercalendario.com.br/2025",
+      "category": "produtividade",
+      "description": "Calendario",
+      "tags": [
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=DB161AD8D79608CE6422F224305C3234",
+      "url": "https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=DB161AD8D79608CE6422F224305C3234",
+      "category": "produtividade",
+      "description": "Curriculo de pesquisadores",
+      "tags": [
+        "design",
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

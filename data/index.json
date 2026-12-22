@@ -1,205 +1,55 @@
 {
   "updated_at": "2026-12-22",
-  "total_categories": 33,
-  "total_items": 796,
+  "total_categories": 8,
+  "total_items": 554,
   "categories": [
     {
-      "category": "add-ons",
-      "name": "Add-ons",
-      "file": "data/categories/add-ons.json",
-      "count": 8
+      "category": "desenvolvimento",
+      "name": "Desenvolvimento",
+      "file": "data/categories/desenvolvimento.json",
+      "count": 247
     },
     {
-      "category": "ai",
-      "name": "AI",
-      "file": "data/categories/ai.json",
-      "count": 51
-    },
-    {
-      "category": "analise",
-      "name": "Análise",
-      "file": "data/categories/analise.json",
-      "count": 2
-    },
-    {
-      "category": "android",
-      "name": "Android",
-      "file": "data/categories/android.json",
-      "count": 27
-    },
-    {
-      "category": "audio",
-      "name": "Audio",
-      "file": "data/categories/audio.json",
-      "count": 1
-    },
-    {
-      "category": "bloqueador-de-anuncio",
-      "name": "Bloqueador de anúncio",
-      "file": "data/categories/bloqueador-de-anuncio.json",
-      "count": 2
-    },
-    {
-      "category": "brasil",
-      "name": "Brasil",
-      "file": "data/categories/brasil.json",
-      "count": 4
-    },
-    {
-      "category": "catalogo",
-      "name": "Catálogo",
-      "file": "data/categories/catalogo.json",
-      "count": 2
-    },
-    {
-      "category": "cofre",
-      "name": "Cofre",
-      "file": "data/categories/cofre.json",
-      "count": 1
-    },
-    {
-      "category": "compilador",
-      "name": "Compilador",
-      "file": "data/categories/compilador.json",
-      "count": 7
-    },
-    {
-      "category": "comunicacao",
-      "name": "Comunicação",
-      "file": "data/categories/comunicacao.json",
-      "count": 1
-    },
-    {
-      "category": "comunitario",
-      "name": "Comunitário",
-      "file": "data/categories/comunitario.json",
-      "count": 12
-    },
-    {
-      "category": "conversor",
-      "name": "Conversor",
-      "file": "data/categories/conversor.json",
-      "count": 1
-    },
-    {
-      "category": "criacao",
-      "name": "Criação",
-      "file": "data/categories/criacao.json",
-      "count": 3
-    },
-    {
-      "category": "curadoria",
-      "name": "Curadoria",
-      "file": "data/categories/curadoria.json",
-      "count": 2
-    },
-    {
-      "category": "customizacao",
-      "name": "Customização",
-      "file": "data/categories/customizacao.json",
-      "count": 4
-    },
-    {
-      "category": "docker",
-      "name": "Docker",
-      "file": "data/categories/docker.json",
-      "count": 10
-    },
-    {
-      "category": "downloader",
-      "name": "Downloader",
-      "file": "data/categories/downloader.json",
-      "count": 9
-    },
-    {
-      "category": "emuladores",
-      "name": "Emuladores",
-      "file": "data/categories/emuladores.json",
-      "count": 10
-    },
-    {
-      "category": "extensao-navegador",
-      "name": "Extensão Navegador",
-      "file": "data/categories/extensao-navegador.json",
-      "count": 4
-    },
-    {
-      "category": "ferramenta",
-      "name": "Ferramenta",
-      "file": "data/categories/ferramenta.json",
-      "count": 86
-    },
-    {
-      "category": "fork",
-      "name": "Fork",
-      "file": "data/categories/fork.json",
-      "count": 2
+      "category": "ferramentas-e-utilidades",
+      "name": "Ferramentas e Utilidades",
+      "file": "data/categories/ferramentas-e-utilidades.json",
+      "count": 30
     },
     {
       "category": "geral",
       "name": "Geral",
       "file": "data/categories/geral.json",
-      "count": 503
+      "count": 104
     },
     {
-      "category": "iptv",
-      "name": "IPTV",
-      "file": "data/categories/iptv.json",
-      "count": 2
+      "category": "inteligencia-artificial",
+      "name": "Inteligência Artificial",
+      "file": "data/categories/inteligencia-artificial.json",
+      "count": 62
     },
     {
       "category": "jogos",
       "name": "Jogos",
       "file": "data/categories/jogos.json",
-      "count": 21
+      "count": 74
     },
     {
-      "category": "launcher",
-      "name": "Launcher",
-      "file": "data/categories/launcher.json",
-      "count": 1
+      "category": "midia-e-streaming",
+      "name": "Mídia e Streaming",
+      "file": "data/categories/midia-e-streaming.json",
+      "count": 20
     },
     {
-      "category": "linux",
-      "name": "Linux",
-      "file": "data/categories/linux.json",
-      "count": 12
+      "category": "produtividade",
+      "name": "Produtividade",
+      "file": "data/categories/produtividade.json",
+      "count": 6
     },
     {
-      "category": "plugin",
-      "name": "Plugin",
-      "file": "data/categories/plugin.json",
-      "count": 1
-    },
-    {
-      "category": "plugin-stream-deck",
-      "name": "Plugin Stream Deck",
-      "file": "data/categories/plugin-stream-deck.json",
-      "count": 2
-    },
-    {
-      "category": "script",
-      "name": "Script",
-      "file": "data/categories/script.json",
-      "count": 2
-    },
-    {
-      "category": "software",
-      "name": "Software",
-      "file": "data/categories/software.json",
-      "count": 1
-    },
-    {
-      "category": "tutorial",
-      "name": "Tutorial",
-      "file": "data/categories/tutorial.json",
-      "count": 1
-    },
-    {
-      "category": "windows",
-      "name": "Windows",
-      "file": "data/categories/windows.json",
-      "count": 1
+      "category": "seguranca-e-privacidade",
+      "name": "Segurança e Privacidade",
+      "file": "data/categories/seguranca-e-privacidade.json",
+      "count": 11
     }
   ]
 }

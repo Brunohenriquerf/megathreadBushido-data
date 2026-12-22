@@ -1,0 +1,151 @@
+{
+  "category": "seguranca-e-privacidade",
+  "name": "Segurança e Privacidade",
+  "items": [
+    {
+      "title": "https://github.com/AdguardTeam/AdGuardHome",
+      "url": "https://github.com/AdguardTeam/AdGuardHome",
+      "category": "seguranca-e-privacidade",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "privacidade",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/gorhill/uBlock",
+      "url": "https://github.com/gorhill/uBlock",
+      "category": "seguranca-e-privacidade",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "privacidade",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
+      "url": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
+      "category": "seguranca-e-privacidade",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github",
+        "ia",
+        "linux",
+        "plugin",
+        "seguranca-e-privacidade",
+        "torrent"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://gmt-max.info/",
+      "url": "https://gmt-max.info/",
+      "category": "seguranca-e-privacidade",
+      "description": "Portal russo e tracker de torrents especializado em repacks de jogos para PC, releases da scene, versões portáteis e emuladores.",
+      "tags": [
+        "emulador",
+        "ia",
+        "jogos",
+        "privacidade",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://magnetbr.flixbr.online/",
+      "url": "https://magnetbr.flixbr.online/",
+      "category": "seguranca-e-privacidade",
+      "description": "Indexador brasileiro de torrents e links magnet de filmes e séries com integração Prowlarr/Radarr/Sonarr e agregação de múltiplos scrapers nacionais.",
+      "tags": [
+        "ia",
+        "seguranca-e-privacidade",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://quiverlauncher.com/",
+      "url": "https://quiverlauncher.com/",
+      "category": "seguranca-e-privacidade",
+      "description": "Hub web oficial e catálogo comunitário do Quiver Launcher com listagem de ports nativos de PC, recompilações de consoles, ratings de jogadores e verificações de segurança por hash.",
+      "tags": [
+        "design",
+        "ia",
+        "seguranca",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://safing.io/",
+      "url": "https://safing.io/",
+      "category": "seguranca-e-privacidade",
+      "description": "Site oficial do Portmaster e da Safing, fornecendo instaladores (Windows/Linux), documentação da arquitetura SPN (Safing Privacy Network) e firewall.",
+      "tags": [
+        "design",
+        "ia",
+        "linux",
+        "privacidade",
+        "seguranca",
+        "seguranca-e-privacidade",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://torbox.app/",
+      "url": "https://torbox.app/",
+      "category": "seguranca-e-privacidade",
+      "description": "Serviço pago multi-hoster, permitindo baixar e transmitir arquivos com alta velocidade.",
+      "tags": [
+        "design",
+        "ia",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.hybrid-analysis.com/",
+      "url": "https://www.hybrid-analysis.com/",
+      "category": "seguranca-e-privacidade",
+      "description": "Serviço gratuito de análise automatizada de malware e sandbox dinâmica mantido pela CrowdStrike Falcon Sandbox, permitindo submissão de arquivos e URLs para detecção avançada de ameaças.",
+      "tags": [
+        "automacao",
+        "design",
+        "seguranca",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.virustotal.com/gui/home/upload",
+      "url": "https://www.virustotal.com/gui/home/upload",
+      "category": "seguranca-e-privacidade",
+      "description": "Virus scan virtual",
+      "tags": [
+        "design",
+        "seguranca",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Torminatorr - Fórum",
+      "url": "https://forum.torrminatorr.com/",
+      "category": "seguranca-e-privacidade",
+      "description": "",
+      "tags": [
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    }
+  ]
+}
