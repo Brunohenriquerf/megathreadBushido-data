@@ -1,0 +1,22 @@
+{
+  "category": "analise",
+  "name": "Análise",
+  "items": [
+    {
+      "title": "https://github.com/every-app/open-seo",
+      "url": "https://github.com/every-app/open-seo",
+      "category": "analise",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/NationalSecurityAgency/ghidra",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "category": "analise",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

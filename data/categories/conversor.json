@@ -1,0 +1,14 @@
+{
+  "category": "conversor",
+  "name": "Conversor",
+  "items": [
+    {
+      "title": "https://github.com/KittenML/KittenTTS",
+      "url": "https://github.com/KittenML/KittenTTS",
+      "category": "conversor",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

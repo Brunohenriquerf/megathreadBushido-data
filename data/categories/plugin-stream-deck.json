@@ -1,0 +1,22 @@
+{
+  "category": "plugin-stream-deck",
+  "name": "Plugin Stream Deck",
+  "items": [
+    {
+      "title": "https://github.com/MiraboxSpace/StreamDock-Plugins",
+      "url": "https://github.com/MiraboxSpace/StreamDock-Plugins",
+      "category": "plugin-stream-deck",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Fragtality/PilotsDeck",
+      "url": "https://github.com/Fragtality/PilotsDeck",
+      "category": "plugin-stream-deck",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

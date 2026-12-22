@@ -1,0 +1,22 @@
+{
+  "category": "bloqueador-de-anuncio",
+  "name": "Bloqueador de anúncio",
+  "items": [
+    {
+      "title": "https://github.com/gorhill/uBlock",
+      "url": "https://github.com/gorhill/uBlock",
+      "category": "bloqueador-de-anuncio",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/AdguardTeam/AdGuardHome",
+      "url": "https://github.com/AdguardTeam/AdGuardHome",
+      "category": "bloqueador-de-anuncio",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

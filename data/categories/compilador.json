@@ -1,0 +1,62 @@
+{
+  "category": "compilador",
+  "name": "Compilador",
+  "items": [
+    {
+      "title": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
+      "url": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
+      "category": "compilador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/RyGT-Team/rygt7",
+      "url": "https://github.com/RyGT-Team/rygt7",
+      "category": "compilador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/elripalda/RecompLauncher",
+      "url": "https://github.com/elripalda/RecompLauncher",
+      "category": "compilador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://git.magicbean.dev/MagicBeanDev",
+      "url": "https://git.magicbean.dev/MagicBeanDev",
+      "category": "compilador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/SubmitGame/awesome-decomp-games",
+      "url": "https://github.com/SubmitGame/awesome-decomp-games",
+      "category": "compilador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
+      "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
+      "category": "compilador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://git.notrexed.dev/Hookshot/Hookshot",
+      "url": "https://git.notrexed.dev/Hookshot/Hookshot",
+      "category": "compilador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

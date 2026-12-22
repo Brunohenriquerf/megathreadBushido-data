@@ -1,0 +1,22 @@
+{
+  "category": "curadoria",
+  "name": "Curadoria",
+  "items": [
+    {
+      "title": "https://github.com/alazter/GhostGamesLauncher",
+      "url": "https://github.com/alazter/GhostGamesLauncher",
+      "category": "curadoria",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/tgeorgiadis/quiver-launcher",
+      "url": "https://github.com/tgeorgiadis/quiver-launcher",
+      "category": "curadoria",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

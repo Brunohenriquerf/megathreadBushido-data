@@ -1,0 +1,70 @@
+{
+  "category": "add-ons",
+  "name": "Add-ons",
+  "items": [
+    {
+      "title": "ES-DE",
+      "url": "https://es-de.org/",
+      "category": "add-ons",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/anthonycaccese/art-book-next-es-de",
+      "url": "https://github.com/anthonycaccese/art-book-next-es-de",
+      "category": "add-ons",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://es-de.org/baseado",
+      "url": "https://es-de.org/baseado",
+      "category": "add-ons",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/saimuelbr/saimuel-nuvio-repo",
+      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo",
+      "category": "add-ons",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://stremio-addons.net/addons/fenixflix",
+      "url": "https://stremio-addons.net/addons/fenixflix",
+      "category": "add-ons",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
+      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
+      "category": "add-ons",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/Jaggernaut555/midi-mixer-voicemeeter",
+      "url": "https://github.com/Jaggernaut555/midi-mixer-voicemeeter",
+      "category": "add-ons",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/ryanbr/TwitchAdSolutions",
+      "url": "https://github.com/ryanbr/TwitchAdSolutions",
+      "category": "add-ons",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

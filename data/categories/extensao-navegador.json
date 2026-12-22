@@ -1,0 +1,38 @@
+{
+  "category": "extensao-navegador",
+  "name": "Extensão Navegador",
+  "items": [
+    {
+      "title": "https://github.com/Ndragomirov/twitch-now/pull/267",
+      "url": "https://github.com/Ndragomirov/twitch-now/pull/267",
+      "category": "extensao-navegador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/yungsamd17/Twitch-Live",
+      "url": "https://github.com/yungsamd17/Twitch-Live",
+      "category": "extensao-navegador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
+      "url": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
+      "category": "extensao-navegador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/FilipePS/Traduzir-paginas-web",
+      "url": "https://github.com/FilipePS/Traduzir-paginas-web",
+      "category": "extensao-navegador",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

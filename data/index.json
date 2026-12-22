@@ -1,1704 +1,204 @@
 {
   "updated_at": "2026-12-22",
-  "total_categories": 283,
-  "total_items": 1312,
+  "total_categories": 33,
+  "total_items": 796,
   "categories": [
     {
-      "category": "a-jellyfin-plugin",
-      "name": "A Jellyfin Plugin",
-      "file": "data/categories/a-jellyfin-plugin.json",
-      "count": 1
-    },
-    {
-      "category": "ab-download-manager",
-      "name": "AB Download Manager",
-      "file": "data/categories/ab-download-manager.json",
-      "count": 1
-    },
-    {
-      "category": "active-forks-in-github",
-      "name": "Active Forks in GitHub",
-      "file": "data/categories/active-forks-in-github.json",
-      "count": 2
-    },
-    {
-      "category": "activity-watch",
-      "name": "Activity Watch",
-      "file": "data/categories/activity-watch.json",
-      "count": 1
-    },
-    {
-      "category": "adguard-home",
-      "name": "AdGuard Home",
-      "file": "data/categories/adguard-home.json",
-      "count": 1
-    },
-    {
-      "category": "adobe-alternatives",
-      "name": "Adobe Alternatives",
-      "file": "data/categories/adobe-alternatives.json",
-      "count": 1
-    },
-    {
-      "category": "aegisub",
-      "name": "Aegisub",
-      "file": "data/categories/aegisub.json",
-      "count": 1
-    },
-    {
-      "category": "ai-job-search",
-      "name": "AI Job Search",
-      "file": "data/categories/ai-job-search.json",
-      "count": 2
-    },
-    {
-      "category": "ai-website-cloner-template",
-      "name": "ai-website-cloner-template",
-      "file": "data/categories/ai-website-cloner-template.json",
-      "count": 1
-    },
-    {
-      "category": "alazter-borderless-gaming",
-      "name": "alazter Borderless-Gaming",
-      "file": "data/categories/alazter-borderless-gaming.json",
-      "count": 1
-    },
-    {
-      "category": "alexandrewillame-attack-shark-profile-switcher",
-      "name": "alexandrewillame Attack-Shark-Profile-Switcher",
-      "file": "data/categories/alexandrewillame-attack-shark-profile-switcher.json",
-      "count": 1
-    },
-    {
-      "category": "alishahryar1-free-claude-code",
-      "name": "Alishahryar1 free-claude-code",
-      "file": "data/categories/alishahryar1-free-claude-code.json",
-      "count": 1
-    },
-    {
-      "category": "anyps5",
-      "name": "AnyPS5",
-      "file": "data/categories/anyps5.json",
-      "count": 1
-    },
-    {
-      "category": "anythingllm",
-      "name": "AnythingLLM",
-      "file": "data/categories/anythingllm.json",
-      "count": 1
-    },
-    {
-      "category": "arquivetune",
-      "name": "ArquiveTune",
-      "file": "data/categories/arquivetune.json",
-      "count": 1
-    },
-    {
-      "category": "art-book-next-es-de-version",
-      "name": "Art Book Next (ES-DE Version)",
-      "file": "data/categories/art-book-next-es-de-version.json",
-      "count": 3
-    },
-    {
-      "category": "arvio",
-      "name": "Arvio",
-      "file": "data/categories/arvio.json",
-      "count": 2
-    },
-    {
-      "category": "ascendara",
-      "name": "Ascendara",
-      "file": "data/categories/ascendara.json",
-      "count": 1
-    },
-    {
-      "category": "attack-shark-profile-switcher",
-      "name": "Attack Shark Profile Switcher",
-      "file": "data/categories/attack-shark-profile-switcher.json",
-      "count": 1
-    },
-    {
-      "category": "awesome",
-      "name": "awesome",
-      "file": "data/categories/awesome.json",
-      "count": 1
-    },
-    {
-      "category": "awesome-decomp-games",
-      "name": "Awesome Decomp Games",
-      "file": "data/categories/awesome-decomp-games.json",
-      "count": 1
-    },
-    {
-      "category": "awesome-game-decompilations",
-      "name": "Awesome Game Decompilations",
-      "file": "data/categories/awesome-game-decompilations.json",
-      "count": 1
-    },
-    {
-      "category": "awesome-iptv",
-      "name": "awesome IPTV",
-      "file": "data/categories/awesome-iptv.json",
-      "count": 1
-    },
-    {
-      "category": "awesome-unofficial-pc-ports",
-      "name": "Awesome Unofficial PC Ports",
-      "file": "data/categories/awesome-unofficial-pc-ports.json",
-      "count": 1
-    },
-    {
-      "category": "betor-catalog",
-      "name": "Betor Catalog",
-      "file": "data/categories/betor-catalog.json",
-      "count": 1
-    },
-    {
-      "category": "black070131-index-web",
-      "name": "black070131 index-web",
-      "file": "data/categories/black070131-index-web.json",
-      "count": 1
-    },
-    {
-      "category": "bloomeetunes",
-      "name": "BloomeeTunes",
-      "file": "data/categories/bloomeetunes.json",
-      "count": 1
-    },
-    {
-      "category": "bottles",
-      "name": "Bottles",
-      "file": "data/categories/bottles.json",
-      "count": 1
-    },
-    {
-      "category": "bridge",
-      "name": "Bridge",
-      "file": "data/categories/bridge.json",
-      "count": 1
-    },
-    {
-      "category": "build-your-own-x",
-      "name": "Build your own X",
-      "file": "data/categories/build-your-own-x.json",
-      "count": 1
-    },
-    {
-      "category": "buzz",
-      "name": "Buzz",
-      "file": "data/categories/buzz.json",
-      "count": 2
-    },
-    {
-      "category": "bypass-sites-de-download",
-      "name": "BYPASS SITES DE DOWNLOAD",
-      "file": "data/categories/bypass-sites-de-download.json",
-      "count": 4
-    },
-    {
-      "category": "changedetection-io",
-      "name": "changedetection io",
-      "file": "data/categories/changedetection-io.json",
-      "count": 1
-    },
-    {
-      "category": "charlottecross1998-awesome-game-decompilations",
-      "name": "CharlotteCross1998 awesome-game-decompilations",
-      "file": "data/categories/charlottecross1998-awesome-game-decompilations.json",
-      "count": 1
-    },
-    {
-      "category": "citron",
-      "name": "Citron",
-      "file": "data/categories/citron.json",
-      "count": 2
-    },
-    {
-      "category": "cobalt",
-      "name": "cobalt",
-      "file": "data/categories/cobalt.json",
-      "count": 1
-    },
-    {
-      "category": "copyq",
-      "name": "CopyQ",
-      "file": "data/categories/copyq.json",
-      "count": 1
-    },
-    {
-      "category": "corsixth",
-      "name": "CorsixTH",
-      "file": "data/categories/corsixth.json",
-      "count": 1
-    },
-    {
-      "category": "cranebeaker-coop-anything",
-      "name": "cranebeaker coop-anything",
-      "file": "data/categories/cranebeaker-coop-anything.json",
-      "count": 1
-    },
-    {
-      "category": "crimson-desert-ultimate-mods-manager",
-      "name": "Crimson Desert Ultimate Mods Manager",
-      "file": "data/categories/crimson-desert-ultimate-mods-manager.json",
-      "count": 1
-    },
-    {
-      "category": "crm-trycompai",
-      "name": "crm (trycompai)",
-      "file": "data/categories/crm-trycompai.json",
-      "count": 1
-    },
-    {
-      "category": "cs-rin-ru-guide",
-      "name": "CS RIN RU GUIDE",
-      "file": "data/categories/cs-rin-ru-guide.json",
-      "count": 1
-    },
-    {
-      "category": "davidona-streamvault-iptv",
-      "name": "Davidona StreamVault-IPTV",
-      "file": "data/categories/davidona-streamvault-iptv.json",
-      "count": 1
-    },
-    {
-      "category": "dbi",
-      "name": "DBI",
-      "file": "data/categories/dbi.json",
-      "count": 1
-    },
-    {
-      "category": "deepseek",
-      "name": "Deepseek",
-      "file": "data/categories/deepseek.json",
-      "count": 1
-    },
-    {
-      "category": "devilutionx",
-      "name": "DevilutionX",
-      "file": "data/categories/devilutionx.json",
-      "count": 1
-    },
-    {
-      "category": "dingo-shenanigans-reskate",
-      "name": "Dingo-Shenanigans ReSkate",
-      "file": "data/categories/dingo-shenanigans-reskate.json",
-      "count": 1
-    },
-    {
-      "category": "diode",
-      "name": "Diode",
-      "file": "data/categories/diode.json",
-      "count": 1
-    },
-    {
-      "category": "dlss-swapper",
-      "name": "DLSS Swapper",
-      "file": "data/categories/dlss-swapper.json",
-      "count": 1
-    },
-    {
-      "category": "dlss5-oneclick",
-      "name": "DLSS5 Oneclick",
-      "file": "data/categories/dlss5-oneclick.json",
-      "count": 1
-    },
-    {
-      "category": "dlss5-visual-enhancer",
-      "name": "DLSS5 Visual Enhancer",
-      "file": "data/categories/dlss5-visual-enhancer.json",
-      "count": 1
-    },
-    {
-      "category": "dockge",
-      "name": "Dockge",
-      "file": "data/categories/dockge.json",
-      "count": 1
-    },
-    {
-      "category": "donchitos-claude-code-game-studios",
-      "name": "Donchitos Claude-Code-Game-Studios",
-      "file": "data/categories/donchitos-claude-code-game-studios.json",
-      "count": 1
-    },
-    {
-      "category": "dorion",
-      "name": "Dorion",
-      "file": "data/categories/dorion.json",
-      "count": 1
-    },
-    {
-      "category": "downtify",
-      "name": "Downtify",
-      "file": "data/categories/downtify.json",
-      "count": 1
-    },
-    {
-      "category": "eartrumpet",
-      "name": "EarTrumpet",
-      "file": "data/categories/eartrumpet.json",
-      "count": 1
-    },
-    {
-      "category": "echo",
-      "name": "Echo",
-      "file": "data/categories/echo.json",
-      "count": 1
-    },
-    {
-      "category": "eden",
-      "name": "Eden",
-      "file": "data/categories/eden.json",
-      "count": 1
-    },
-    {
-      "category": "elgato-downloader",
-      "name": "Elgato Downloader",
-      "file": "data/categories/elgato-downloader.json",
-      "count": 2
-    },
-    {
-      "category": "elripalda-recomplauncher",
-      "name": "elripalda RecompLauncher",
-      "file": "data/categories/elripalda-recomplauncher.json",
-      "count": 1
-    },
-    {
-      "category": "elripalda-recompstore",
-      "name": "elripalda RecompStore",
-      "file": "data/categories/elripalda-recompstore.json",
-      "count": 1
-    },
-    {
-      "category": "emuready",
-      "name": "EmuReady",
-      "file": "data/categories/emuready.json",
-      "count": 3
-    },
-    {
-      "category": "epg-br-guia-de-programacao-xmltv",
-      "name": "EPG BR (Guia de Programação XMLTV)",
-      "file": "data/categories/epg-br-guia-de-programacao-xmltv.json",
-      "count": 1
-    },
-    {
-      "category": "epicenter",
-      "name": "Epicenter",
-      "file": "data/categories/epicenter.json",
-      "count": 1
-    },
-    {
-      "category": "es-de",
-      "name": "ES-DE",
-      "file": "data/categories/es-de.json",
-      "count": 1
-    },
-    {
-      "category": "fastpotify",
-      "name": "fastpotify",
-      "file": "data/categories/fastpotify.json",
-      "count": 1
-    },
-    {
-      "category": "ferramentas-de-imagem",
-      "name": "Ferramentas de Imagem",
-      "file": "data/categories/ferramentas-de-imagem.json",
-      "count": 1
-    },
-    {
-      "category": "filipeps-traduzir-paginas-web",
-      "name": "FilipePS Traduzir-paginas-web",
-      "file": "data/categories/filipeps-traduzir-paginas-web.json",
-      "count": 1
-    },
-    {
-      "category": "fmhy",
-      "name": "FMHY",
-      "file": "data/categories/fmhy.json",
-      "count": 1
-    },
-    {
-      "category": "forgejo",
-      "name": "Forgejo",
-      "file": "data/categories/forgejo.json",
-      "count": 1
-    },
-    {
-      "category": "freminet-scarlettx",
-      "name": "Freminet ScarlettX",
-      "file": "data/categories/freminet-scarlettx.json",
-      "count": 1
-    },
-    {
-      "category": "frigate",
-      "name": "Frigate",
-      "file": "data/categories/frigate.json",
-      "count": 1
-    },
-    {
-      "category": "gamehq",
-      "name": "GameHQ",
-      "file": "data/categories/gamehq.json",
-      "count": 1
-    },
-    {
-      "category": "gamehub",
-      "name": "GameHub",
-      "file": "data/categories/gamehub.json",
-      "count": 1
-    },
-    {
-      "category": "games",
-      "name": "GAMES",
-      "file": "data/categories/games.json",
-      "count": 88
-    },
-    {
-      "category": "gameyfin",
-      "name": "Gameyfin",
-      "file": "data/categories/gameyfin.json",
-      "count": 1
-    },
-    {
-      "category": "gdlauncher",
-      "name": "GDLauncher",
-      "file": "data/categories/gdlauncher.json",
-      "count": 1
-    },
-    {
-      "category": "ghost-game-launcher",
-      "name": "Ghost Game Launcher",
-      "file": "data/categories/ghost-game-launcher.json",
-      "count": 1
-    },
-    {
-      "category": "google-translate-para-brave-e-operagx",
-      "name": "Google Translate para Brave e OperaGX",
-      "file": "data/categories/google-translate-para-brave-e-operagx.json",
-      "count": 2
-    },
-    {
-      "category": "gosudrm-ttv-ab",
-      "name": "GosuDRM TTV-AB",
-      "file": "data/categories/gosudrm-ttv-ab.json",
-      "count": 1
-    },
-    {
-      "category": "gustavoreset-resetexplode",
-      "name": "GustavoReset ResetExplode",
-      "file": "data/categories/gustavoreset-resetexplode.json",
-      "count": 1
-    },
-    {
-      "category": "hermes-agent",
-      "name": "Hermes Agent",
-      "file": "data/categories/hermes-agent.json",
-      "count": 2
-    },
-    {
-      "category": "heroic-games-launcher",
-      "name": "Heroic Games Launcher",
-      "file": "data/categories/heroic-games-launcher.json",
-      "count": 4
-    },
-    {
-      "category": "higuzord-backdrop-studio",
-      "name": "higuzord backdrop-studio",
-      "file": "data/categories/higuzord-backdrop-studio.json",
-      "count": 1
-    },
-    {
-      "category": "hiz0147-hizsteambutton",
-      "name": "hiz0147 HizSteamButton",
-      "file": "data/categories/hiz0147-hizsteambutton.json",
-      "count": 1
-    },
-    {
-      "category": "hookshot",
-      "name": "Hookshot",
-      "file": "data/categories/hookshot.json",
-      "count": 1
-    },
-    {
-      "category": "hookshot-hookshot",
-      "name": "Hookshot Hookshot",
-      "file": "data/categories/hookshot-hookshot.json",
-      "count": 1
-    },
-    {
-      "category": "https-controlhub-top-attackshark",
-      "name": "https controlhub top AttackShark",
-      "file": "data/categories/https-controlhub-top-attackshark.json",
-      "count": 1
-    },
-    {
-      "category": "https-getartcraft-com-apps-soundcraft",
-      "name": "https getartcraft com apps soundcraft",
-      "file": "data/categories/https-getartcraft-com-apps-soundcraft.json",
-      "count": 1
-    },
-    {
-      "category": "https-gmt-max-info",
-      "name": "https gmt-max info",
-      "file": "data/categories/https-gmt-max-info.json",
-      "count": 1
-    },
-    {
-      "category": "https-higuzord-github-io-backdrop-studio",
-      "name": "https higuzord github io backdrop-studio",
-      "file": "data/categories/https-higuzord-github-io-backdrop-studio.json",
-      "count": 1
-    },
-    {
-      "category": "https-huggingface-co",
-      "name": "https huggingface co",
-      "file": "data/categories/https-huggingface-co.json",
-      "count": 1
-    },
-    {
-      "category": "https-nathanael540-github-io-nuvio-fontes-ptbr-plu",
-      "name": "https nathanael540 github io nuvio-fontes-ptbr-plu",
-      "file": "data/categories/https-nathanael540-github-io-nuvio-fontes-ptbr-plu.json",
-      "count": 1
-    },
-    {
-      "category": "https-nintendoroms-xyz",
-      "name": "https nintendoroms xyz",
-      "file": "data/categories/https-nintendoroms-xyz.json",
-      "count": 1
-    },
-    {
-      "category": "https-nswgf-com",
-      "name": "https nswgf com",
-      "file": "data/categories/https-nswgf-com.json",
-      "count": 1
-    },
-    {
-      "category": "https-nswpedia-com",
-      "name": "https nswpedia com",
-      "file": "data/categories/https-nswpedia-com.json",
-      "count": 1
-    },
-    {
-      "category": "https-nswvault-com-nintendo-switch-2",
-      "name": "https nswvault com nintendo-switch-2",
-      "file": "data/categories/https-nswvault-com-nintendo-switch-2.json",
-      "count": 1
-    },
-    {
-      "category": "https-orbispatches-com",
-      "name": "https orbispatches com",
-      "file": "data/categories/https-orbispatches-com.json",
-      "count": 1
-    },
-    {
-      "category": "https-proengineer-app",
-      "name": "https proengineer app",
-      "file": "data/categories/https-proengineer-app.json",
-      "count": 1
-    },
-    {
-      "category": "https-rea-tools-rae",
-      "name": "https rea tools RAE",
-      "file": "data/categories/https-rea-tools-rae.json",
-      "count": 1
-    },
-    {
-      "category": "https-recomphaven-com",
-      "name": "https recomphaven com",
-      "file": "data/categories/https-recomphaven-com.json",
-      "count": 1
-    },
-    {
-      "category": "https-recomplauncher-com",
-      "name": "https recomplauncher com",
-      "file": "data/categories/https-recomplauncher-com.json",
-      "count": 1
-    },
-    {
-      "category": "https-romslab-com",
-      "name": "https romslab com",
-      "file": "data/categories/https-romslab-com.json",
-      "count": 1
-    },
-    {
-      "category": "https-submitgame-github-io-awesome-decomp-games",
-      "name": "https submitgame github io awesome-decomp-games",
-      "file": "data/categories/https-submitgame-github-io-awesome-decomp-games.json",
-      "count": 1
-    },
-    {
-      "category": "https-switch2homebrew-com",
-      "name": "https switch2homebrew com",
-      "file": "data/categories/https-switch2homebrew-com.json",
-      "count": 1
-    },
-    {
-      "category": "https-switchroms-vip",
-      "name": "https switchroms vip",
-      "file": "data/categories/https-switchroms-vip.json",
-      "count": 1
-    },
-    {
-      "category": "https-vinnyoliveira-github-io-epg-br",
-      "name": "https vinnyoliveira github io epg-br",
-      "file": "data/categories/https-vinnyoliveira-github-io-epg-br.json",
-      "count": 1
-    },
-    {
-      "category": "https-www-blueroms-ws",
-      "name": "https www blueroms ws",
-      "file": "data/categories/https-www-blueroms-ws.json",
-      "count": 1
-    },
-    {
-      "category": "https-www-pcgamingwiki-com-wiki-list-of-unofficial",
-      "name": "https www pcgamingwiki com wiki List_of_unofficial",
-      "file": "data/categories/https-www-pcgamingwiki-com-wiki-list-of-unofficial.json",
-      "count": 1
-    },
-    {
-      "category": "https-www-reddit-com-r-decomps",
-      "name": "https www reddit com r decomps",
-      "file": "data/categories/https-www-reddit-com-r-decomps.json",
-      "count": 1
-    },
-    {
-      "category": "https-www-ziperto-com",
-      "name": "https www ziperto com",
-      "file": "data/categories/https-www-ziperto-com.json",
-      "count": 1
-    },
-    {
-      "category": "hybrid-analysis",
-      "name": "Hybrid Analysis",
-      "file": "data/categories/hybrid-analysis.json",
-      "count": 1
-    },
-    {
-      "category": "hydra-launcher",
-      "name": "Hydra Launcher",
-      "file": "data/categories/hydra-launcher.json",
-      "count": 1
-    },
-    {
-      "category": "hyperfinal-twitch-retold-desktop-android-ad-block",
-      "name": "HyperFinal Twitch-Retold-Desktop-Android-ad-block",
-      "file": "data/categories/hyperfinal-twitch-retold-desktop-android-ad-block.json",
-      "count": 1
-    },
-    {
-      "category": "hyperx-cloud-flight-battery-tray",
-      "name": "HyperX Cloud Flight Battery Tray",
-      "file": "data/categories/hyperx-cloud-flight-battery-tray.json",
-      "count": 1
-    },
-    {
-      "category": "hyperx-cloud-flight-s-battery-monitor",
-      "name": "HyperX Cloud Flight S Battery Monitor",
-      "file": "data/categories/hyperx-cloud-flight-s-battery-monitor.json",
-      "count": 1
-    },
-    {
-      "category": "innertune",
-      "name": "InnerTune",
-      "file": "data/categories/innertune.json",
-      "count": 1
-    },
-    {
-      "category": "iptv-org",
-      "name": "IPTV-org",
-      "file": "data/categories/iptv-org.json",
-      "count": 1
-    },
-    {
-      "category": "iptv-para-pc",
-      "name": "IPTV para PC",
-      "file": "data/categories/iptv-para-pc.json",
-      "count": 1
-    },
-    {
-      "category": "itsnotrexed-leonida",
-      "name": "ItsNotRexed Leonida",
-      "file": "data/categories/itsnotrexed-leonida.json",
-      "count": 1
-    },
-    {
-      "category": "jan",
-      "name": "Jan",
-      "file": "data/categories/jan.json",
-      "count": 1
-    },
-    {
-      "category": "jdsgnrinfo-openshark",
-      "name": "jdsgnrinfo OpenShark",
-      "file": "data/categories/jdsgnrinfo-openshark.json",
-      "count": 1
-    },
-    {
-      "category": "jellyfin",
-      "name": "Jellyfin",
-      "file": "data/categories/jellyfin.json",
-      "count": 1
-    },
-    {
-      "category": "jojodogm-ctrl-emufii",
-      "name": "jojodogm-ctrl emufii",
-      "file": "data/categories/jojodogm-ctrl-emufii.json",
-      "count": 1
-    },
-    {
-      "category": "jub0t-concat",
-      "name": "jub0t concat",
-      "file": "data/categories/jub0t-concat.json",
-      "count": 1
-    },
-    {
-      "category": "kando",
-      "name": "Kando",
-      "file": "data/categories/kando.json",
-      "count": 1
-    },
-    {
-      "category": "kenshilib",
-      "name": "KenshiLib",
-      "file": "data/categories/kenshilib.json",
-      "count": 1
-    },
-    {
-      "category": "kitten-tts",
-      "name": "KItten TTS",
-      "file": "data/categories/kitten-tts.json",
-      "count": 1
-    },
-    {
-      "category": "kservermod",
-      "name": "KServerMod",
-      "file": "data/categories/kservermod.json",
-      "count": 2
-    },
-    {
-      "category": "kytyps5-kytyps5",
-      "name": "KytyPS5 KytyPS5",
-      "file": "data/categories/kytyps5-kytyps5.json",
-      "count": 1
-    },
-    {
-      "category": "lancommander",
-      "name": "LANCommander",
-      "file": "data/categories/lancommander.json",
-      "count": 1
-    },
-    {
-      "category": "lm-studio",
-      "name": "LM Studio",
-      "file": "data/categories/lm-studio.json",
-      "count": 6
-    },
-    {
-      "category": "local-send",
-      "name": "Local Send",
-      "file": "data/categories/local-send.json",
-      "count": 1
-    },
-    {
-      "category": "localsend",
-      "name": "LocalSend",
-      "file": "data/categories/localsend.json",
-      "count": 1
-    },
-    {
-      "category": "loopersalty-anyxboxx",
-      "name": "LooperSalty AnyXboxX",
-      "file": "data/categories/loopersalty-anyxboxx.json",
-      "count": 1
-    },
-    {
-      "category": "lorem-ipsum-23",
-      "name": "Lorem ipsum (23)",
-      "file": "data/categories/lorem-ipsum-23.json",
-      "count": 1
-    },
-    {
-      "category": "losslesscut",
-      "name": "LosslessCut",
-      "file": "data/categories/losslesscut.json",
-      "count": 1
-    },
-    {
-      "category": "lovely-simhub-dashboard",
-      "name": "Lovely SimHub Dashboard",
-      "file": "data/categories/lovely-simhub-dashboard.json",
-      "count": 1
-    },
-    {
-      "category": "luatools",
-      "name": "LuaTools",
-      "file": "data/categories/luatools.json",
-      "count": 1
-    },
-    {
-      "category": "ludusavi",
-      "name": "Ludusavi",
-      "file": "data/categories/ludusavi.json",
-      "count": 7
-    },
-    {
-      "category": "lutris",
-      "name": "Lutris",
-      "file": "data/categories/lutris.json",
-      "count": 1
-    },
-    {
-      "category": "lysagxra-bunkrdownloader",
-      "name": "Lysagxra BunkrDownloader",
-      "file": "data/categories/lysagxra-bunkrdownloader.json",
-      "count": 1
-    },
-    {
-      "category": "magicbeandev",
-      "name": "MagicBeanDev",
-      "file": "data/categories/magicbeandev.json",
-      "count": 1
-    },
-    {
-      "category": "magicbeandev-longshot",
-      "name": "MagicBeanDev (Longshot)",
-      "file": "data/categories/magicbeandev-longshot.json",
-      "count": 1
-    },
-    {
-      "category": "magnetbr",
-      "name": "MagnetBR",
-      "file": "data/categories/magnetbr.json",
-      "count": 1
-    },
-    {
-      "category": "magnetbr-indexador-prowlarr",
-      "name": "MagnetBR (Indexador Prowlarr)",
-      "file": "data/categories/magnetbr-indexador-prowlarr.json",
-      "count": 1
-    },
-    {
-      "category": "metrolist",
-      "name": "Metrolist",
-      "file": "data/categories/metrolist.json",
-      "count": 1
-    },
-    {
-      "category": "microsoft-powertoys",
-      "name": "Microsoft PowerToys",
-      "file": "data/categories/microsoft-powertoys.json",
-      "count": 1
-    },
-    {
-      "category": "microsoft-windows-rs",
-      "name": "microsoft windows-rs",
-      "file": "data/categories/microsoft-windows-rs.json",
-      "count": 1
-    },
-    {
-      "category": "modernflyouts",
-      "name": "ModernFlyouts",
-      "file": "data/categories/modernflyouts.json",
-      "count": 1
-    },
-    {
-      "category": "morphe",
-      "name": "Morphe",
-      "file": "data/categories/morphe.json",
-      "count": 1
-    },
-    {
-      "category": "mpc-be",
-      "name": "MPC-BE",
-      "file": "data/categories/mpc-be.json",
-      "count": 1
-    },
-    {
-      "category": "mpc-hc",
-      "name": "MPC-HC",
-      "file": "data/categories/mpc-hc.json",
-      "count": 1
-    },
-    {
-      "category": "musicgrabber-g33kphr33k",
-      "name": "MusicGrabber (g33kphr33k)",
-      "file": "data/categories/musicgrabber-g33kphr33k.json",
-      "count": 1
-    },
-    {
-      "category": "myrient-downloader",
-      "name": "Myrient Downloader",
-      "file": "data/categories/myrient-downloader.json",
-      "count": 3
-    },
-    {
-      "category": "nationalsecurityagency-ghidra",
-      "name": "NationalSecurityAgency ghidra",
-      "file": "data/categories/nationalsecurityagency-ghidra.json",
-      "count": 1
-    },
-    {
-      "category": "nexus-downloader",
-      "name": "Nexus Downloader",
-      "file": "data/categories/nexus-downloader.json",
-      "count": 1
-    },
-    {
-      "category": "notegem",
-      "name": "Notegem",
-      "file": "data/categories/notegem.json",
-      "count": 1
-    },
-    {
-      "category": "ns-emu-mod-downloader",
-      "name": "ns-emu-mod-downloader",
-      "file": "data/categories/ns-emu-mod-downloader.json",
-      "count": 1
-    },
-    {
-      "category": "nuvio-android-tv",
-      "name": "Nuvio Android TV",
-      "file": "data/categories/nuvio-android-tv.json",
-      "count": 1
-    },
-    {
-      "category": "nuvio-desktop-fork",
-      "name": "Nuvio Desktop [Fork]",
-      "file": "data/categories/nuvio-desktop-fork.json",
-      "count": 1
-    },
-    {
-      "category": "nuvio-desktop-versoes-de-teste",
-      "name": "Nuvio Desktop [versões de teste]",
-      "file": "data/categories/nuvio-desktop-versoes-de-teste.json",
-      "count": 1
-    },
-    {
-      "category": "nuvio-fontes-pt-br-plugin",
-      "name": "Nuvio Fontes PT-BR Plugin",
-      "file": "data/categories/nuvio-fontes-pt-br-plugin.json",
-      "count": 1
-    },
-    {
-      "category": "nuvio-fontes-ptbr-plugin",
-      "name": "nuvio-fontes-ptbr-plugin",
-      "file": "data/categories/nuvio-fontes-ptbr-plugin.json",
-      "count": 1
-    },
-    {
-      "category": "nuviobr-fork",
-      "name": "NuvioBR [Fork]",
-      "file": "data/categories/nuviobr-fork.json",
-      "count": 3
-    },
-    {
-      "category": "nvidia-profile-inspector",
-      "name": "Nvidia Profile Inspector",
-      "file": "data/categories/nvidia-profile-inspector.json",
-      "count": 1
-    },
-    {
-      "category": "nx-optimizer",
-      "name": "NX-Optimizer",
-      "file": "data/categories/nx-optimizer.json",
-      "count": 1
-    },
-    {
-      "category": "nxfileviewer",
-      "name": "NxFileViewer",
-      "file": "data/categories/nxfileviewer.json",
-      "count": 1
-    },
-    {
-      "category": "obs-powergrid",
-      "name": "OBS Powergrid",
-      "file": "data/categories/obs-powergrid.json",
-      "count": 1
-    },
-    {
-      "category": "obscura",
-      "name": "Obscura",
-      "file": "data/categories/obscura.json",
-      "count": 1
-    },
-    {
-      "category": "open-interpreter",
-      "name": "Open Interpreter",
-      "file": "data/categories/open-interpreter.json",
-      "count": 1
-    },
-    {
-      "category": "open-loco",
-      "name": "Open Loco",
-      "file": "data/categories/open-loco.json",
-      "count": 1
-    },
-    {
-      "category": "open-webui",
-      "name": "Open WebUI",
-      "file": "data/categories/open-webui.json",
-      "count": 1
-    },
-    {
-      "category": "openclaw",
-      "name": "OpenClaw",
-      "file": "data/categories/openclaw.json",
-      "count": 2
-    },
-    {
-      "category": "openobserve",
-      "name": "OpenObserve",
-      "file": "data/categories/openobserve.json",
-      "count": 1
-    },
-    {
-      "category": "openrct2",
-      "name": "OpenRCT2",
-      "file": "data/categories/openrct2.json",
-      "count": 1
-    },
-    {
-      "category": "openseo",
-      "name": "OpenSEO",
-      "file": "data/categories/openseo.json",
-      "count": 1
-    },
-    {
-      "category": "openshark",
-      "name": "OpenShark",
-      "file": "data/categories/openshark.json",
-      "count": 1
-    },
-    {
-      "category": "opentrack",
-      "name": "OpenTrack",
-      "file": "data/categories/opentrack.json",
-      "count": 1
-    },
-    {
-      "category": "openttd-jgr-s-patchpack",
-      "name": "OpenTTD JGR's Patchpack",
-      "file": "data/categories/openttd-jgr-s-patchpack.json",
-      "count": 2
-    },
-    {
-      "category": "optiscaler",
-      "name": "OptiScaler",
-      "file": "data/categories/optiscaler.json",
-      "count": 1
-    },
-    {
-      "category": "outertune",
-      "name": "OuterTune",
-      "file": "data/categories/outertune.json",
-      "count": 1
-    },
-    {
-      "category": "pabloviniciustbbt-legendalivre",
-      "name": "pabloviniciustbbt LegendaLivre",
-      "file": "data/categories/pabloviniciustbbt-legendalivre.json",
-      "count": 1
-    },
-    {
-      "category": "paddleocr",
-      "name": "PaddleOCR",
-      "file": "data/categories/paddleocr.json",
-      "count": 1
-    },
-    {
-      "category": "path-of-building-2-community",
-      "name": "Path of Building 2 Community",
-      "file": "data/categories/path-of-building-2-community.json",
-      "count": 1
-    },
-    {
-      "category": "pear-desktop",
-      "name": "Pear Desktop",
-      "file": "data/categories/pear-desktop.json",
-      "count": 1
-    },
-    {
-      "category": "pelican-panel",
-      "name": "Pelican Panel",
-      "file": "data/categories/pelican-panel.json",
-      "count": 1
-    },
-    {
-      "category": "pilotsdeck",
-      "name": "PilotsDeck",
-      "file": "data/categories/pilotsdeck.json",
-      "count": 1
-    },
-    {
-      "category": "pinokio",
-      "name": "Pinokio",
-      "file": "data/categories/pinokio.json",
-      "count": 1
-    },
-    {
-      "category": "pirataria",
-      "name": "Pirataria",
-      "file": "data/categories/pirataria.json",
-      "count": 1
-    },
-    {
-      "category": "pkhex",
-      "name": "PKHeX",
-      "file": "data/categories/pkhex.json",
-      "count": 3
-    },
-    {
-      "category": "plaramee1-laptrace",
-      "name": "plaramee1 laptrace",
-      "file": "data/categories/plaramee1-laptrace.json",
-      "count": 1
-    },
-    {
-      "category": "playnite",
-      "name": "Playnite",
-      "file": "data/categories/playnite.json",
-      "count": 2
-    },
-    {
-      "category": "ponytail",
-      "name": "Ponytail",
-      "file": "data/categories/ponytail.json",
-      "count": 1
-    },
-    {
-      "category": "ppt-master",
-      "name": "ppt-master",
-      "file": "data/categories/ppt-master.json",
-      "count": 1
-    },
-    {
-      "category": "pro-engineer-telemetria-race-engineer-para-ac-a",
-      "name": "Pro Engineer (Telemetria & Race Engineer para AC A",
-      "file": "data/categories/pro-engineer-telemetria-race-engineer-para-ac-a.json",
-      "count": 1
-    },
-    {
-      "category": "project-gld",
-      "name": "Project GLD",
-      "file": "data/categories/project-gld.json",
-      "count": 1
-    },
-    {
-      "category": "projectivy-launcher",
-      "name": "Projectivy Launcher",
-      "file": "data/categories/projectivy-launcher.json",
-      "count": 1
-    },
-    {
-      "category": "projetos-no-github",
-      "name": "Projetos no GitHub",
-      "file": "data/categories/projetos-no-github.json",
-      "count": 232
-    },
-    {
-      "category": "projetos-no-github-0eb9b869de5e83248a2a01ef86bc87fa",
-      "name": "Projetos no GitHub 0eb9b869de5e83248a2a01ef86bc87fa",
-      "file": "data/categories/projetos-no-github-0eb9b869de5e83248a2a01ef86bc87fa.json",
-      "count": 232
-    },
-    {
-      "category": "pterodactyl",
-      "name": "Pterodactyl",
-      "file": "data/categories/pterodactyl.json",
-      "count": 1
-    },
-    {
-      "category": "qbittorrent-plugin-de-busca",
-      "name": "qBittorrent Plugin de busca",
-      "file": "data/categories/qbittorrent-plugin-de-busca.json",
-      "count": 1
-    },
-    {
-      "category": "qbittrorrent",
-      "name": "qBittrorrent",
-      "file": "data/categories/qbittrorrent.json",
-      "count": 1
-    },
-    {
-      "category": "qmk-qmk-firmware",
-      "name": "qmk qmk_firmware",
-      "file": "data/categories/qmk-qmk-firmware.json",
-      "count": 1
-    },
-    {
-      "category": "questarr",
-      "name": "Questarr",
-      "file": "data/categories/questarr.json",
-      "count": 1
-    },
-    {
-      "category": "quiver-launcher",
-      "name": "Quiver Launcher",
-      "file": "data/categories/quiver-launcher.json",
-      "count": 1
-    },
-    {
-      "category": "qwen",
-      "name": "Qwen",
-      "file": "data/categories/qwen.json",
-      "count": 7
-    },
-    {
-      "category": "r0y00-xbox2windows",
-      "name": "R0Y00 Xbox2Windows",
-      "file": "data/categories/r0y00-xbox2windows.json",
-      "count": 1
-    },
-    {
-      "category": "rakanki911-dlss5-swapper",
-      "name": "rakanki911 DLSS5-Swapper",
-      "file": "data/categories/rakanki911-dlss5-swapper.json",
-      "count": 1
-    },
-    {
-      "category": "ramys-iptv-brasil-2026",
-      "name": "Ramys Iptv-Brasil-2026",
-      "file": "data/categories/ramys-iptv-brasil-2026.json",
-      "count": 1
-    },
-    {
-      "category": "rea-reverse-engineer-anything",
-      "name": "REA Reverse Engineer Anything",
-      "file": "data/categories/rea-reverse-engineer-anything.json",
-      "count": 1
-    },
-    {
-      "category": "recomplauncher",
-      "name": "RecompLauncher",
-      "file": "data/categories/recomplauncher.json",
-      "count": 1
-    },
-    {
-      "category": "regncreative-pulse",
-      "name": "Regncreative Pulse",
-      "file": "data/categories/regncreative-pulse.json",
-      "count": 1
-    },
-    {
-      "category": "renodx",
-      "name": "RenoDX",
-      "file": "data/categories/renodx.json",
-      "count": 1
-    },
-    {
-      "category": "rgosh-ac-pro-engineer",
-      "name": "Rgosh ac-pro-engineer",
-      "file": "data/categories/rgosh-ac-pro-engineer.json",
-      "count": 1
-    },
-    {
-      "category": "rivlet",
-      "name": "Rivlet",
-      "file": "data/categories/rivlet.json",
-      "count": 1
-    },
-    {
-      "category": "rustdesk",
-      "name": "RustDesk",
-      "file": "data/categories/rustdesk.json",
-      "count": 1
-    },
-    {
-      "category": "rygt-team-rygt7",
-      "name": "RyGT-Team rygt7",
-      "file": "data/categories/rygt-team-rygt7.json",
-      "count": 1
-    },
-    {
-      "category": "rygt7-gran-turismo-7-pc-runtime",
-      "name": "ryGT7 (Gran Turismo 7 PC Runtime)",
-      "file": "data/categories/rygt7-gran-turismo-7-pc-runtime.json",
-      "count": 1
-    },
-    {
-      "category": "ryubing-ryujinx",
-      "name": "Ryubing - Ryujinx",
-      "file": "data/categories/ryubing-ryujinx.json",
-      "count": 1
-    },
-    {
-      "category": "safing-portmaster",
-      "name": "safing portmaster",
-      "file": "data/categories/safing-portmaster.json",
-      "count": 1
-    },
-    {
-      "category": "samuel-sslabs-port-integration",
-      "name": "Samuel-SSLabs Port-Integration",
-      "file": "data/categories/samuel-sslabs-port-integration.json",
-      "count": 1
-    },
-    {
-      "category": "scrapling",
-      "name": "Scrapling",
-      "file": "data/categories/scrapling.json",
-      "count": 1
-    },
-    {
-      "category": "screenpipe",
-      "name": "ScreenPipe",
-      "file": "data/categories/screenpipe.json",
-      "count": 1
-    },
-    {
-      "category": "seal",
-      "name": "Seal",
-      "file": "data/categories/seal.json",
-      "count": 1
-    },
-    {
-      "category": "sebastrion-awesome-unofficial-pc-ports",
-      "name": "Sebastrion awesome-unofficial-pc-ports",
-      "file": "data/categories/sebastrion-awesome-unofficial-pc-ports.json",
-      "count": 1
-    },
-    {
-      "category": "sharex",
-      "name": "ShareX",
-      "file": "data/categories/sharex.json",
-      "count": 1
-    },
-    {
-      "category": "sidekick",
-      "name": "Sidekick",
-      "file": "data/categories/sidekick.json",
-      "count": 1
-    },
-    {
-      "category": "signoz",
-      "name": "SigNoz",
-      "file": "data/categories/signoz.json",
-      "count": 1
-    },
-    {
-      "category": "simhub-property-server-computed-properties",
-      "name": "SimHub Property Server & Computed Properties",
-      "file": "data/categories/simhub-property-server-computed-properties.json",
-      "count": 3
-    },
-    {
-      "category": "simpmusic",
-      "name": "SimpMusic",
-      "file": "data/categories/simpmusic.json",
-      "count": 1
-    },
-    {
-      "category": "sites",
-      "name": "SITES",
-      "file": "data/categories/sites.json",
-      "count": 200
-    },
-    {
-      "category": "sites-3a29b869de5e821e938781a4be10a9a3",
-      "name": "SITES 3a29b869de5e821e938781a4be10a9a3",
-      "file": "data/categories/sites-3a29b869de5e821e938781a4be10a9a3.json",
-      "count": 199
-    },
-    {
-      "category": "slimbrave",
-      "name": "SlimBrave",
-      "file": "data/categories/slimbrave.json",
-      "count": 1
-    },
-    {
-      "category": "sniffnet",
-      "name": "Sniffnet",
-      "file": "data/categories/sniffnet.json",
-      "count": 1
-    },
-    {
-      "category": "spec-kit",
-      "name": "Spec Kit",
-      "file": "data/categories/spec-kit.json",
-      "count": 1
-    },
-    {
-      "category": "spt-github",
-      "name": "SPT-Github",
-      "file": "data/categories/spt-github.json",
-      "count": 22
-    },
-    {
-      "category": "stegcloak",
-      "name": "StegCloak",
-      "file": "data/categories/stegcloak.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-artcraft",
-      "name": "storytold artcraft",
-      "file": "data/categories/storytold-artcraft.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-craft-anything",
-      "name": "storytold craft-anything",
-      "file": "data/categories/storytold-craft-anything.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-designcraft",
-      "name": "storytold designcraft",
-      "file": "data/categories/storytold-designcraft.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-effectcraft",
-      "name": "storytold effectcraft",
-      "file": "data/categories/storytold-effectcraft.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-filmcraft",
-      "name": "storytold filmcraft",
-      "file": "data/categories/storytold-filmcraft.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-lightcraft",
-      "name": "storytold lightcraft",
-      "file": "data/categories/storytold-lightcraft.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-pdfcraft",
-      "name": "storytold pdfcraft",
-      "file": "data/categories/storytold-pdfcraft.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-photocraft",
-      "name": "storytold photocraft",
-      "file": "data/categories/storytold-photocraft.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-soundcraft",
-      "name": "storytold soundcraft",
-      "file": "data/categories/storytold-soundcraft.json",
-      "count": 1
-    },
-    {
-      "category": "storytold-vectorcraft",
-      "name": "storytold vectorcraft",
-      "file": "data/categories/storytold-vectorcraft.json",
-      "count": 1
-    },
-    {
-      "category": "stream-deck-simhub-plugin",
-      "name": "Stream Deck SimHub Plugin",
-      "file": "data/categories/stream-deck-simhub-plugin.json",
-      "count": 4
-    },
-    {
-      "category": "streamdock-plugins",
-      "name": "StreamDock Plugins",
-      "file": "data/categories/streamdock-plugins.json",
-      "count": 1
-    },
-    {
-      "category": "streamdock-sdk",
-      "name": "StreamDock SDK",
-      "file": "data/categories/streamdock-sdk.json",
-      "count": 2
-    },
-    {
-      "category": "streamdockpluginsinc",
-      "name": "StreamDockPluginSinc",
-      "file": "data/categories/streamdockpluginsinc.json",
-      "count": 1
-    },
-    {
-      "category": "submitgame-awesome-decomp-games",
-      "name": "SubmitGame awesome-decomp-games",
-      "file": "data/categories/submitgame-awesome-decomp-games.json",
-      "count": 1
-    },
-    {
-      "category": "sunshine-lizardbyte",
-      "name": "Sunshine (LizardByte)",
-      "file": "data/categories/sunshine-lizardbyte.json",
-      "count": 1
-    },
-    {
-      "category": "super-mario-world-widescreen",
-      "name": "Super Mario World Widescreen",
-      "file": "data/categories/super-mario-world-widescreen.json",
-      "count": 1
-    },
-    {
-      "category": "switch-ultrawide-mods",
-      "name": "Switch Ultrawide Mods",
-      "file": "data/categories/switch-ultrawide-mods.json",
-      "count": 1
-    },
-    {
-      "category": "tcno-account-switcher",
-      "name": "TCNO - Account Switcher",
-      "file": "data/categories/tcno-account-switcher.json",
-      "count": 1
-    },
-    {
-      "category": "transmute",
-      "name": "Transmute",
-      "file": "data/categories/transmute.json",
-      "count": 1
-    },
-    {
-      "category": "twitch-now",
-      "name": "Twitch Now",
-      "file": "data/categories/twitch-now.json",
-      "count": 2
-    },
-    {
-      "category": "twitchadsolution-fork",
-      "name": "TwitchAdSolution [Fork]",
-      "file": "data/categories/twitchadsolution-fork.json",
-      "count": 1
-    },
-    {
-      "category": "ublock-origin",
-      "name": "Ublock Origin",
-      "file": "data/categories/ublock-origin.json",
-      "count": 1
-    },
-    {
-      "category": "unigetui",
-      "name": "UniGetUI",
-      "file": "data/categories/unigetui.json",
+      "category": "add-ons",
+      "name": "Add-ons",
+      "file": "data/categories/add-ons.json",
       "count": 8
     },
     {
-      "category": "unit3d",
-      "name": "UNIT3D",
-      "file": "data/categories/unit3d.json",
-      "count": 1
+      "category": "ai",
+      "name": "AI",
+      "file": "data/categories/ai.json",
+      "count": 51
     },
     {
-      "category": "uptime-kuma",
-      "name": "Uptime Kuma",
-      "file": "data/categories/uptime-kuma.json",
-      "count": 1
-    },
-    {
-      "category": "vaultwarden",
-      "name": "Vaultwarden",
-      "file": "data/categories/vaultwarden.json",
-      "count": 1
-    },
-    {
-      "category": "vdo-ninja",
-      "name": "VDO Ninja",
-      "file": "data/categories/vdo-ninja.json",
-      "count": 1
-    },
-    {
-      "category": "video-use",
-      "name": "video-use",
-      "file": "data/categories/video-use.json",
-      "count": 1
-    },
-    {
-      "category": "video2dlssnr",
-      "name": "video2dlssnr",
-      "file": "data/categories/video2dlssnr.json",
-      "count": 1
-    },
-    {
-      "category": "vinnyoliveira-epg-br",
-      "name": "vinnyoliveira epg-br",
-      "file": "data/categories/vinnyoliveira-epg-br.json",
-      "count": 1
-    },
-    {
-      "category": "viren070-aiostreams",
-      "name": "Viren070 AIOStreams",
-      "file": "data/categories/viren070-aiostreams.json",
-      "count": 1
-    },
-    {
-      "category": "virgil",
-      "name": "Virgil",
-      "file": "data/categories/virgil.json",
-      "count": 1
-    },
-    {
-      "category": "vitepress",
-      "name": "VitePress",
-      "file": "data/categories/vitepress.json",
-      "count": 3
-    },
-    {
-      "category": "vivi-music",
-      "name": "Vivi Music",
-      "file": "data/categories/vivi-music.json",
-      "count": 1
-    },
-    {
-      "category": "voicebox",
-      "name": "Voicebox",
-      "file": "data/categories/voicebox.json",
-      "count": 1
-    },
-    {
-      "category": "voicemeeter",
-      "name": "Voicemeeter",
-      "file": "data/categories/voicemeeter.json",
-      "count": 1
-    },
-    {
-      "category": "voicestudio",
-      "name": "VoiceStudio",
-      "file": "data/categories/voicestudio.json",
-      "count": 1
-    },
-    {
-      "category": "whisper",
-      "name": "Whisper",
-      "file": "data/categories/whisper.json",
-      "count": 1
-    },
-    {
-      "category": "wled",
-      "name": "WLED",
-      "file": "data/categories/wled.json",
+      "category": "analise",
+      "name": "Análise",
+      "file": "data/categories/analise.json",
       "count": 2
     },
     {
-      "category": "xiaozhi-ai",
-      "name": "XiaoZhi AI",
-      "file": "data/categories/xiaozhi-ai.json",
+      "category": "android",
+      "name": "Android",
+      "file": "data/categories/android.json",
+      "count": 27
+    },
+    {
+      "category": "audio",
+      "name": "Audio",
+      "file": "data/categories/audio.json",
       "count": 1
     },
     {
-      "category": "xkzin-iptv-brazuka",
-      "name": "xKzin IPTV-Brazuka",
-      "file": "data/categories/xkzin-iptv-brazuka.json",
+      "category": "bloqueador-de-anuncio",
+      "name": "Bloqueador de anúncio",
+      "file": "data/categories/bloqueador-de-anuncio.json",
+      "count": 2
+    },
+    {
+      "category": "brasil",
+      "name": "Brasil",
+      "file": "data/categories/brasil.json",
+      "count": 4
+    },
+    {
+      "category": "catalogo",
+      "name": "Catálogo",
+      "file": "data/categories/catalogo.json",
+      "count": 2
+    },
+    {
+      "category": "cofre",
+      "name": "Cofre",
+      "file": "data/categories/cofre.json",
       "count": 1
     },
     {
-      "category": "youtube-music-desktop",
-      "name": "YouTube Music Desktop",
-      "file": "data/categories/youtube-music-desktop.json",
+      "category": "compilador",
+      "name": "Compilador",
+      "file": "data/categories/compilador.json",
+      "count": 7
+    },
+    {
+      "category": "comunicacao",
+      "name": "Comunicação",
+      "file": "data/categories/comunicacao.json",
       "count": 1
     },
     {
-      "category": "ytmdesktop",
-      "name": "YTMdesktop",
-      "file": "data/categories/ytmdesktop.json",
+      "category": "comunitario",
+      "name": "Comunitário",
+      "file": "data/categories/comunitario.json",
+      "count": 12
+    },
+    {
+      "category": "conversor",
+      "name": "Conversor",
+      "file": "data/categories/conversor.json",
       "count": 1
     },
     {
-      "category": "zagitta-gpu-unlock",
-      "name": "Zagitta gpu-unlock",
-      "file": "data/categories/zagitta-gpu-unlock.json",
+      "category": "criacao",
+      "name": "Criação",
+      "file": "data/categories/criacao.json",
+      "count": 3
+    },
+    {
+      "category": "curadoria",
+      "name": "Curadoria",
+      "file": "data/categories/curadoria.json",
+      "count": 2
+    },
+    {
+      "category": "customizacao",
+      "name": "Customização",
+      "file": "data/categories/customizacao.json",
+      "count": 4
+    },
+    {
+      "category": "docker",
+      "name": "Docker",
+      "file": "data/categories/docker.json",
+      "count": 10
+    },
+    {
+      "category": "downloader",
+      "name": "Downloader",
+      "file": "data/categories/downloader.json",
+      "count": 9
+    },
+    {
+      "category": "emuladores",
+      "name": "Emuladores",
+      "file": "data/categories/emuladores.json",
+      "count": 10
+    },
+    {
+      "category": "extensao-navegador",
+      "name": "Extensão Navegador",
+      "file": "data/categories/extensao-navegador.json",
+      "count": 4
+    },
+    {
+      "category": "ferramenta",
+      "name": "Ferramenta",
+      "file": "data/categories/ferramenta.json",
+      "count": 86
+    },
+    {
+      "category": "fork",
+      "name": "Fork",
+      "file": "data/categories/fork.json",
+      "count": 2
+    },
+    {
+      "category": "geral",
+      "name": "Geral",
+      "file": "data/categories/geral.json",
+      "count": 503
+    },
+    {
+      "category": "iptv",
+      "name": "IPTV",
+      "file": "data/categories/iptv.json",
+      "count": 2
+    },
+    {
+      "category": "jogos",
+      "name": "Jogos",
+      "file": "data/categories/jogos.json",
+      "count": 21
+    },
+    {
+      "category": "launcher",
+      "name": "Launcher",
+      "file": "data/categories/launcher.json",
+      "count": 1
+    },
+    {
+      "category": "linux",
+      "name": "Linux",
+      "file": "data/categories/linux.json",
+      "count": 12
+    },
+    {
+      "category": "plugin",
+      "name": "Plugin",
+      "file": "data/categories/plugin.json",
+      "count": 1
+    },
+    {
+      "category": "plugin-stream-deck",
+      "name": "Plugin Stream Deck",
+      "file": "data/categories/plugin-stream-deck.json",
+      "count": 2
+    },
+    {
+      "category": "script",
+      "name": "Script",
+      "file": "data/categories/script.json",
+      "count": 2
+    },
+    {
+      "category": "software",
+      "name": "Software",
+      "file": "data/categories/software.json",
+      "count": 1
+    },
+    {
+      "category": "tutorial",
+      "name": "Tutorial",
+      "file": "data/categories/tutorial.json",
+      "count": 1
+    },
+    {
+      "category": "windows",
+      "name": "Windows",
+      "file": "data/categories/windows.json",
       "count": 1
     }
   ]

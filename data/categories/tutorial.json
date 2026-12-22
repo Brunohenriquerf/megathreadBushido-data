@@ -1,0 +1,14 @@
+{
+  "category": "tutorial",
+  "name": "Tutorial",
+  "items": [
+    {
+      "title": "https://gitlab.com/ZediAlreadyTaken/guides/-/blob/main/rin-guide.md",
+      "url": "https://gitlab.com/ZediAlreadyTaken/guides/-/blob/main/rin-guide.md",
+      "category": "tutorial",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

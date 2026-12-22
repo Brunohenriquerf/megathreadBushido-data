@@ -29,14 +29,20 @@ def clean_category_name(raw_name: str) -> str:
     return name.strip() or "Geral"
 
 
-def category_from_zip_path(zip_entry: str) -> str:
-    parts = [p for p in zip_entry.split("/") if p]
-    if len(parts) >= 3:
-        # e.g. ExportRoot/Categoria/Subpagina.md -> Categoria
-        return clean_category_name(parts[1])
-    if len(parts) == 2:
-        return clean_category_name(parts[0])
-    return clean_category_name(parts[0]) if parts else "Geral"
+META_CATEGORY_RE = re.compile(
+    r"^(?:categoria|category|tags|se[cç][aã]o|section|tipo|type)\s*:\s*(.+)$",
+    re.IGNORECASE | re.MULTILINE,
+)
+
+
+def extract_category_from_md(content: str, fallback: str) -> str:
+    header = content[:1500]
+    match = META_CATEGORY_RE.search(header)
+    if match:
+        first = re.split(r"[,;/]", match.group(1))[0].strip()
+        if first:
+            return clean_category_name(first)
+    return fallback
 
 
 def parse_markdown(content: str, category_slug: str, today: str) -> list[dict]:
@@ -118,11 +124,15 @@ def main() -> None:
             if ext not in {".md", ".csv"}:
                 continue
 
-            cat_name = category_from_zip_path(name)
-            cat_slug = slugify(cat_name)
             raw = zf.read(name).decode("utf-8", errors="ignore")
-
-            parsed = parse_markdown(raw, cat_slug, today) if ext == ".md" else parse_csv(raw, cat_slug, today)
+            if ext == ".md":
+                cat_name = extract_category_from_md(raw, "Geral")
+                cat_slug = slugify(cat_name)
+                parsed = parse_markdown(raw, cat_slug, today)
+            else:
+                cat_name = "Geral"
+                cat_slug = "geral"
+                parsed = parse_csv(raw, cat_slug, today)
             if not parsed:
                 continue
 

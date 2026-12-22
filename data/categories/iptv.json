@@ -1,0 +1,22 @@
+{
+  "category": "iptv",
+  "name": "IPTV",
+  "items": [
+    {
+      "title": "https://github.com/fredolx/open-tv",
+      "url": "https://github.com/fredolx/open-tv",
+      "category": "iptv",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/iptv-org/iptv",
+      "url": "https://github.com/iptv-org/iptv",
+      "category": "iptv",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}

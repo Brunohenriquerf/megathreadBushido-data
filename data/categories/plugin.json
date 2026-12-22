@@ -1,0 +1,14 @@
+{
+  "category": "plugin",
+  "name": "Plugin",
+  "items": [
+    {
+      "title": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
+      "url": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
+      "category": "plugin",
+      "description": "",
+      "tags": [],
+      "added_at": "2026-12-22"
+    }
+  ]
+}
