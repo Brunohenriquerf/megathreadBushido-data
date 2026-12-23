@@ -84,11 +84,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "consultas.anvisa.gov.br",
-      "url": "https://consultas.anvisa.gov.br/",
+      "title": "confira O projeto Crowdin",
+      "url": "https://crowdin.com/project/ludusavi",
       "category": "geral",
       "description": "",
       "tags": [
+        "ferramentas-e-utilidades",
         "geral"
       ],
       "added_at": "2026-12-22"
@@ -189,6 +190,17 @@
       "category": "geral",
       "description": "",
       "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ferrugem",
+      "url": "https://www.rust-lang.org/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "ferramentas-e-utilidades",
         "geral"
       ],
       "added_at": "2026-12-22"
@@ -369,12 +381,13 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://consultas.anvisa.gov.br/#/bulario/",
-      "url": "https://consultas.anvisa.gov.br/#/bulario/",
+      "title": "https://crashatlas.com/",
+      "url": "https://crashatlas.com/",
       "category": "geral",
-      "description": "Consulta de bula de medicamentos",
+      "description": "Mostra todos os acidentes aéreos que já aocnteceram.",
       "tags": [
-        "geral"
+        "geral",
+        "produtividade"
       ],
       "added_at": "2026-12-22"
     },
@@ -386,6 +399,17 @@
       "tags": [
         "geral",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://devicetests.com/",
+      "url": "https://devicetests.com/",
+      "category": "geral",
+      "description": "Testes genericos",
+      "tags": [
+        "desenvolvimento",
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
@@ -467,6 +491,17 @@
       "description": "Pesquisa de fontes",
       "tags": [
         "design",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://gitlab.com/es-de",
+      "url": "https://gitlab.com/es-de",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
         "geral"
       ],
       "added_at": "2026-12-22"
@@ -575,18 +610,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://pesquisa.bvsalud.org/aps/?output=site&lang=pt&from=0&sort=&format=summary&count=20&fb=&page=1&tab=&filter%5Bdb%5D%5B%5D=SOF&range_year_start=&range_year_end=&skfp=&index=tw&q=&search_form_submit=",
-      "url": "https://pesquisa.bvsalud.org/aps/?output=site&lang=pt&from=0&sort=&format=summary&count=20&fb=&page=1&tab=&filter%5Bdb%5D%5B%5D=SOF&range_year_start=&range_year_end=&skfp=&index=tw&q=&search_form_submit=",
-      "category": "geral",
-      "description": "Biblioteca de procedimentos da area da saude",
-      "tags": [
-        "design",
-        "geral",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://plutonium.pw/",
       "url": "https://plutonium.pw/",
       "category": "geral",
@@ -607,11 +630,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://pubmed.ncbi.nlm.nih.gov/",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "https://pt.savefrom.net/116/",
+      "url": "https://pt.savefrom.net/116/",
       "category": "geral",
-      "description": "Artigos cientificos medicos (Ingles only)",
+      "description": "Youtube downloader (site nao funciona?)",
       "tags": [
+        "ferramentas-e-utilidades",
         "geral"
       ],
       "added_at": "2026-12-22"
@@ -632,6 +656,29 @@
       "category": "geral",
       "description": "Artigos cientificos genericos",
       "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://sci-hub.se/",
+      "url": "https://sci-hub.se/",
+      "category": "geral",
+      "description": "Projeto de todos artigos cientificos pagos",
+      "tags": [
+        "geral",
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://stremio-addons.net/addons/fenixflix",
+      "url": "https://stremio-addons.net/addons/fenixflix",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "extensao",
+        "ferramentas-e-utilidades",
         "geral"
       ],
       "added_at": "2026-12-22"
@@ -687,16 +734,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.bugsanddrugs.org/",
-      "url": "https://www.bugsanddrugs.org/",
-      "category": "geral",
-      "description": "Lista de medicamentos",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.buildcores.com/",
       "url": "https://www.buildcores.com/",
       "category": "geral",
@@ -712,16 +749,6 @@
       "url": "https://www.clubehd.com/",
       "category": "geral",
       "description": "Séries, Animes e Filmes.",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico",
-      "url": "https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico",
-      "category": "geral",
-      "description": "Consulta de bula de medicamentos",
       "tags": [
         "geral"
       ],
@@ -799,12 +826,13 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.scielo.br/",
-      "url": "https://www.scielo.br/",
+      "title": "https://www.supercalendario.com.br/2025",
+      "url": "https://www.supercalendario.com.br/2025",
       "category": "geral",
-      "description": "Artigos cientificos genericos",
+      "description": "Calendario",
       "tags": [
-        "geral"
+        "geral",
+        "produtividade"
       ],
       "added_at": "2026-12-22"
     },
@@ -814,6 +842,17 @@
       "category": "geral",
       "description": "Intelligence dashboard",
       "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
+      "url": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "ferramentas-e-utilidades",
         "geral"
       ],
       "added_at": "2026-12-22"
@@ -1044,6 +1083,29 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "outros",
+      "url": "https://playnite.link/addons.html",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "extensao",
+        "ferramentas-e-utilidades",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Home",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Pip",
       "url": "https://pypi.org/",
       "category": "geral",
@@ -1089,6 +1151,17 @@
       "category": "geral",
       "description": "",
       "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Playnite",
+      "url": "https://playnite.link/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "ferramentas-e-utilidades",
         "geral"
       ],
       "added_at": "2026-12-22"
@@ -1229,6 +1302,17 @@
       "category": "geral",
       "description": "",
       "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "SimHub",
+      "url": "https://www.simhubdash.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "ferramentas-e-utilidades",
         "geral"
       ],
       "added_at": "2026-12-22"

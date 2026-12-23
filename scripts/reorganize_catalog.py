@@ -8,6 +8,12 @@ CATEGORIES_DIR = ROOT / "data" / "categories"
 INDEX_PATH = ROOT / "data" / "index.json"
 
 CATEGORY_RULES = [
+    ("saude-e-odontologia", "Saúde e Odontologia", [
+        "odontologia", "odonto", "dentista", "endodontia", "endo-e", "crosp",
+        "kenhub", "anatomia", "medscape", "pubmed", "scielo", "bvsalud",
+        "bulario", "anvisa", "bugsanddrugs", "dentalcremer", "dentsply",
+        "saude", "saúde", "medicamentos",
+    ]),
     ("inteligencia-artificial", "Inteligência Artificial", [
         "ai", "ia", "llm", "gpt", "claude", "gemini", "ollama", "deepseek",
         "chatgpt", "prompt", "agent", "agentic", "whisper", "stable diffusion",
@@ -55,7 +61,9 @@ TAG_KEYWORDS = {
     "android": ["android", "apk", "play.google"],
     "web": ["web app", "online", "browser", "navegador"],
     "extensao": ["extens", "addon", "plugin", "chrome", "firefox"],
-    "ia": ["ai", "ia", "llm", "gpt", "claude", "gemini", "ollama", "deepseek"],
+    "ia": ["ia", "ai", "llm", "gpt", "claude", "gemini", "ollama", "deepseek"],
+    "saude": ["saude", "saúde", "medscape", "pubmed", "anatomia", "medicamentos"],
+    "odontologia": ["odontologia", "odonto", "dentista", "crosp", "endodontia", "dentalcremer"],
     "automacao": ["autom", "script", "bot", "workflow", "cli"],
     "seguranca": ["security", "seguranca", "segurança", "malware", "virustotal", "firewall"],
     "privacidade": ["privacy", "privacidade", "vpn", "dns", "adguard", "ublock", "tracker"],
@@ -79,7 +87,7 @@ def classify(item: dict) -> tuple[str, str]:
     ]).lower()
 
     for slug, label, keywords in CATEGORY_RULES:
-        if any(re.search(rf"\b{re.escape(kw)}", blob) for kw in keywords):
+        if any(re.search(rf"\b{re.escape(kw)}\b", blob) for kw in keywords):
             return slug, label
     return "geral", "Geral"
 
@@ -93,7 +101,7 @@ def generate_tags(item: dict, category_slug: str) -> list[str]:
     tags = set(t.strip().lower() for t in item.get("tags", []) if t and t.strip())
     tags.add(category_slug)
     for tag, keywords in TAG_KEYWORDS.items():
-        if any(kw in blob for kw in keywords):
+        if any(re.search(rf"\b{re.escape(kw)}\b", blob) for kw in keywords):
             tags.add(tag)
     return sorted(tags)[:8]
 

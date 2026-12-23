@@ -13,16 +13,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://crashatlas.com/",
-      "url": "https://crashatlas.com/",
-      "category": "produtividade",
-      "description": "Mostra todos os acidentes aéreos que já aocnteceram.",
-      "tags": [
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://docs.google.com/presentation/d/1k7OLu6ornnMdPC6WHHwZ-TzcvjFCLgC7gb4h0ta9aQw/pub?start=false&loop=false&delayms=600000#slide=id.g81019570e5_0_545",
       "url": "https://docs.google.com/presentation/d/1k7OLu6ornnMdPC6WHHwZ-TzcvjFCLgC7gb4h0ta9aQw/pub?start=false&loop=false&delayms=600000#slide=id.g81019570e5_0_545",
       "category": "produtividade",
@@ -33,30 +23,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://sci-hub.se/",
-      "url": "https://sci-hub.se/",
-      "category": "produtividade",
-      "description": "Projeto de todos artigos cientificos pagos",
-      "tags": [
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.ilovepdf.com/pt",
       "url": "https://www.ilovepdf.com/pt",
       "category": "produtividade",
       "description": "PDF multi ferramenta",
-      "tags": [
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.supercalendario.com.br/2025",
-      "url": "https://www.supercalendario.com.br/2025",
-      "category": "produtividade",
-      "description": "Calendario",
       "tags": [
         "produtividade"
       ],

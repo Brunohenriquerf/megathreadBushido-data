@@ -3,28 +3,8 @@
   "name": "Ferramentas e Utilidades",
   "items": [
     {
-      "title": "confira O projeto Crowdin",
-      "url": "https://crowdin.com/project/ludusavi",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "Ferramenta. net",
       "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-tool-install",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "Ferrugem",
-      "url": "https://www.rust-lang.org/",
       "category": "ferramentas-e-utilidades",
       "description": "",
       "tags": [
@@ -83,32 +63,11 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://pt.savefrom.net/116/",
-      "url": "https://pt.savefrom.net/116/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Youtube downloader (site nao funciona?)",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://rea.tools",
       "url": "https://rea.tools",
       "category": "ferramentas-e-utilidades",
       "description": "",
       "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://stremio-addons.net/addons/fenixflix",
-      "url": "https://stremio-addons.net/addons/fenixflix",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "extensao",
         "ferramentas-e-utilidades"
       ],
       "added_at": "2026-12-22"
@@ -176,16 +135,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
-      "url": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "itch.io",
       "url": "https://itch.io/c/5636515/browser",
       "category": "ferramentas-e-utilidades",
@@ -193,47 +142,6 @@
       "tags": [
         "ferramentas-e-utilidades",
         "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "outros",
-      "url": "https://playnite.link/addons.html",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "extensao",
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "PCGamingWiki",
-      "url": "https://www.pcgamingwiki.com/wiki/Home",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "Playnite",
-      "url": "https://playnite.link/",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "SimHub",
-      "url": "https://www.simhubdash.com/",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "ferramentas-e-utilidades"
       ],
       "added_at": "2026-12-22"
     },
