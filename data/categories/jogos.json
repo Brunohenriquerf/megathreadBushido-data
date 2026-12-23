@@ -25,6 +25,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Akinator",
+      "url": "https://en.akinator.com/",
+      "category": "jogos",
+      "description": "Jogo online onde o gênio tenta adivinhar o personagem ou pessoa que você está pensando.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "AnkerGames",
       "url": "https://ankergames.net/",
       "category": "jogos",
@@ -71,18 +83,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "BIOS, FIRMWARES E KEYS DE VIDEO GAMES",
-      "url": "https://emulation.gametechwiki.com/index.php/Emulator_files",
-      "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: BIOS, FIRMWARES E KEYS DE VIDEO GAMES (emulation.gametechwiki.com).",
-      "tags": [
-        "emulador",
-        "jogos",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "Board Game Online",
       "url": "https://www.boardgame-online.com/",
       "category": "jogos",
@@ -95,10 +95,22 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "browser - Collection by 17ch10 - itch.io",
+      "title": "Broken Picturephone",
+      "url": "https://www.brokenpicturephone.com/",
+      "category": "jogos",
+      "description": "Jogo multiplayer de navegador estilo telefone sem fio com desenhos.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Browser Games Collection (itch.io)",
       "url": "https://itch.io/c/5636515/browser",
       "category": "jogos",
-      "description": "Jogo ou coleção indie no itch.io (itch.io).",
+      "description": "Coleção curada de jogos gratuitos para jogar direto no navegador no itch.io.",
       "tags": [
         "ferramentas-e-utilidades",
         "jogos",
@@ -139,6 +151,19 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Citron Emulator",
+      "url": "https://citron-emu.org/",
+      "category": "jogos",
+      "description": "Site oficial do emulador Citron de Nintendo Switch.",
+      "tags": [
+        "emulador",
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Codenames Online",
       "url": "https://codenames.game/",
       "category": "jogos",
@@ -157,6 +182,18 @@
       "description": "Group words that share a common thread. A new puzzle is available each day.",
       "tags": [
         "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Costcodle",
+      "url": "https://costcodle.com/",
+      "category": "jogos",
+      "description": "Jogo diário no navegador onde você tenta adivinhar o preço de produtos da Costco.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -217,17 +254,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "EMULADORES SWITCH",
-      "url": "https://emulation.gametechwiki.com/index.php/Nintendo_Switch_emulators",
-      "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: EMULADORES SWITCH (emulation.gametechwiki.com).",
-      "tags": [
-        "emulador",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "EMULADORES SWITCH 2",
       "url": "https://emulation.gametechwiki.com/index.php/Nintendo_Switch_2_emulators",
       "category": "jogos",
@@ -244,6 +270,29 @@
       "category": "jogos",
       "description": "Jogo ou recurso relacionado a jogos: EMULAND (emu-land.net).",
       "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Emulation General Wiki - Emulator Files",
+      "url": "https://emulation.gametechwiki.com/index.php/Emulator_files",
+      "category": "jogos",
+      "description": "Guia de referência sobre arquivos de sistema e compatibilidade para emuladores.",
+      "tags": [
+        "emulador",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Emulation General Wiki - Switch Emulators",
+      "url": "https://emulation.gametechwiki.com/index.php/Nintendo_Switch_emulators",
+      "category": "jogos",
+      "description": "Comparativo e informações técnicas sobre emuladores de Nintendo Switch.",
+      "tags": [
+        "emulador",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -270,6 +319,18 @@
         "linux",
         "web",
         "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ES-DE (EmulationStation Desktop Edition)",
+      "url": "https://es-de.org/baseado",
+      "category": "jogos",
+      "description": "Frontend multiplataforma para navegar e iniciar sua biblioteca de jogos e emuladores.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -476,6 +537,19 @@
       "tags": [
         "geral",
         "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "How to Play Scoundrel (YouTube)",
+      "url": "https://www.youtube.com/watch?v=7fP-QLtWQZs",
+      "category": "jogos",
+      "description": "Vídeo explicando como jogar Scoundrel, jogo de cartas solo estilo dungeon crawl.",
+      "tags": [
+        "geral",
+        "jogos",
+        "video",
         "web"
       ],
       "added_at": "2026-12-22"
@@ -856,6 +930,34 @@
       "tags": [
         "jogos",
         "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Home",
+      "category": "jogos",
+      "description": "Enciclopédia colaborativa com correções de bugs, ajustes gráficos, suporte a ultrawide e guias para jogos de PC.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Playnite",
+      "url": "https://playnite.link/",
+      "category": "jogos",
+      "description": "Gerenciador e lançador de biblioteca de jogos gratuito e open-source para Windows que unifica Steam, Epic, GOG e emuladores.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "jogos",
+        "open-source",
+        "web",
+        "windows"
       ],
       "added_at": "2026-12-22"
     },

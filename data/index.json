@@ -19,7 +19,7 @@
       "category": "geral",
       "name": "Geral",
       "file": "data/categories/geral.json",
-      "count": 94
+      "count": 83
     },
     {
       "category": "inteligencia-artificial",
@@ -31,13 +31,13 @@
       "category": "jogos",
       "name": "Jogos",
       "file": "data/categories/jogos.json",
-      "count": 108
+      "count": 116
     },
     {
       "category": "midia-e-streaming",
       "name": "Mídia e Streaming",
       "file": "data/categories/midia-e-streaming.json",
-      "count": 22
+      "count": 23
     },
     {
       "category": "produtividade",
@@ -55,7 +55,7 @@
       "category": "seguranca-e-privacidade",
       "name": "Segurança e Privacidade",
       "file": "data/categories/seguranca-e-privacidade.json",
-      "count": 9
+      "count": 11
     }
   ]
 }

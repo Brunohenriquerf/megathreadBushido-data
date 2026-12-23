@@ -14,34 +14,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Broken Picturephone",
-      "url": "https://www.brokenpicturephone.com/",
-      "category": "geral",
-      "description": "Recurso online disponível em brokenpicturephone.com.",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "confira O projeto Crowdin",
       "url": "https://crowdin.com/project/ludusavi",
       "category": "geral",
       "description": "Help us translate Ludusavi and bring it to the world!",
       "tags": [
         "ferramentas-e-utilidades",
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "COSTCODLE",
-      "url": "https://costcodle.com/",
-      "category": "geral",
-      "description": "Recurso online disponível em costcodle.com.",
-      "tags": [
         "geral",
         "web"
       ],
@@ -70,10 +48,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Electude Simulator Challenge",
-      "url": "https://simulator.electude.com/",
+      "title": "Diode",
+      "url": "https://www.withdiode.com/",
       "category": "geral",
-      "description": "Test your automotive troubleshooting skills in this online engine management simulator and get a high score.",
+      "description": "Plataforma online para construir, programar e simular circuitos e hardware em 3D.",
       "tags": [
         "geral",
         "web"
@@ -81,10 +59,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "en.akinator.com",
-      "url": "https://en.akinator.com/",
+      "title": "Electude Simulator Challenge",
+      "url": "https://simulator.electude.com/",
       "category": "geral",
-      "description": "Recurso online disponível em en.akinator.com.",
+      "description": "Test your automotive troubleshooting skills in this online engine management simulator and get a high score.",
       "tags": [
         "geral",
         "web"
@@ -254,17 +232,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://citron-emu.org/",
-      "url": "https://citron-emu.org/",
-      "category": "geral",
-      "description": "Recurso online disponível em citron-emu.org.",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://crashatlas.com/",
       "url": "https://crashatlas.com/",
       "category": "geral",
@@ -304,17 +271,6 @@
       "description": "Liberacao de espaco",
       "tags": [
         "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://es-de.org/baseado",
-      "url": "https://es-de.org/baseado",
-      "category": "geral",
-      "description": "Recurso online disponível em es-de.org.",
-      "tags": [
-        "geral",
-        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -657,18 +613,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
-      "url": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
-      "category": "geral",
-      "description": "Recurso online disponível em youtube.com.",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://yandex.com/",
       "url": "https://yandex.com/",
       "category": "geral",
@@ -757,17 +701,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Npm",
-      "url": "https://www.npmjs.com/",
-      "category": "geral",
-      "description": "Recurso online: Npm (npmjs.com).",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "NXBREW",
       "url": "https://nxbrew.net/",
       "category": "geral",
@@ -784,31 +717,6 @@
       "category": "geral",
       "description": ". , , , .",
       "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "outros",
-      "url": "https://playnite.link/addons.html",
-      "category": "geral",
-      "description": "Recurso online: outros (playnite.link).",
-      "tags": [
-        "extensao",
-        "ferramentas-e-utilidades",
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "PCGamingWiki",
-      "url": "https://www.pcgamingwiki.com/wiki/Home",
-      "category": "geral",
-      "description": "Recurso online: PCGamingWiki (pcgamingwiki.com).",
-      "tags": [
-        "ferramentas-e-utilidades",
         "geral",
         "web"
       ],
@@ -837,10 +745,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "play-cs.com",
+      "title": "Play-CS (CS 1.6 Online)",
       "url": "https://play-cs.com/play/27049/br",
       "category": "geral",
-      "description": "Recurso online disponível em play-cs.com.",
+      "description": "Jogue Counter-Strike 1.6 multiplayer diretamente no navegador.",
       "tags": [
         "geral",
         "web"
@@ -848,11 +756,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Playnite",
-      "url": "https://playnite.link/",
+      "title": "Playnite Add-ons",
+      "url": "https://playnite.link/addons.html",
       "category": "geral",
-      "description": "Recurso online: Playnite (playnite.link).",
+      "description": "Diretório oficial de extensões, temas e plugins de metadados para o Playnite.",
       "tags": [
+        "extensao",
         "ferramentas-e-utilidades",
         "geral",
         "web"
@@ -949,43 +858,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "withdiode.com",
-      "url": "https://www.withdiode.com/",
-      "category": "geral",
-      "description": "Recurso online disponível em withdiode.com.",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "Word Coach – Build a Better Vocabulary in Minutes a Day.",
       "url": "https://www.wordscoach.com/",
       "category": "geral",
       "description": "Word Coach is your smart vocabulary trainer—learn new English words daily with quizzes, meanings, examples, and pronunciation.",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "youtube.com",
-      "url": "https://www.youtube.com/watch?v=7fP-QLtWQZs",
-      "category": "geral",
-      "description": "Recurso online disponível em youtube.com.",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "youtube.com",
-      "url": "https://www.youtube.com/watch?v=Lk_v6Q0YsNo&ab_channel=jdh",
-      "category": "geral",
-      "description": "Recurso online disponível em youtube.com.",
       "tags": [
         "geral",
         "web"

@@ -3,20 +3,6 @@
   "name": "Inteligência Artificial",
   "items": [
     {
-      "title": "**EMULADORES PARA TODOS OS VIDEO-GAMES EXISTENTES (FONTE)**",
-      "url": "https://emulation.gametechwiki.com/index.php/Main_Page",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: **EMULADORES PARA TODOS OS VIDEO-GAMES EXISTENTES (FONTE)** (emulation.gametechwiki.com).",
-      "tags": [
-        "emulador",
-        "ia",
-        "inteligencia-artificial",
-        "jogos",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "`DeepSeek`",
       "url": "https://lmstudio.ai/models/deepseek-r1",
       "category": "inteligencia-artificial",
@@ -79,6 +65,18 @@
         "linux",
         "mod",
         "plugin"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Autentique - Painel",
+      "url": "https://painel.autentique.com.br/entrar?redirect=%2Fdocumentos%2Ftodos",
+      "category": "inteligencia-artificial",
+      "description": "Plataforma brasileira para envio e assinatura digital/eletrônica de documentos.",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -163,6 +161,20 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Emulation General Wiki",
+      "url": "https://emulation.gametechwiki.com/index.php/Main_Page",
+      "category": "inteligencia-artificial",
+      "description": "Wiki referência sobre emuladores, compatibilidade e preservação de videogames.",
+      "tags": [
+        "emulador",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "FBNEO ROMS",
       "url": "https://archive.org/details/fbneo_1003_bestset",
       "category": "inteligencia-artificial",
@@ -199,19 +211,6 @@
         "inteligencia-artificial",
         "jogos",
         "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "Galeria Do PowerShell",
-      "url": "https://www.powershellgallery.com/",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: Galeria Do PowerShell (powershellgallery.com).",
-      "tags": [
-        "geral",
-        "ia",
-        "inteligencia-artificial",
-        "windows"
       ],
       "added_at": "2026-12-22"
     },
@@ -1855,13 +1854,14 @@
       "title": "Lock Builder",
       "url": "https://lockbuilder.io/?c=%5B%27MWd6DWsr5qsr5U%5fW%28JApointsJI%5B%5B0-bTLTL1b1b15L1cb2b2cc999-Y956CPFPY086V45jV6Y894CQFQFfY832CfjCRFR%2a0SS%2a1SSGRlCRBO68CfGfGQBO06CQlV6ZO4V45GPZ044CPZC2999N2X2X2N2N1X1X1N1NT-GT-%2a1--%5DKJApinHeightJI6%29atA%29%27%5fk5Eg7agA%29%27~Mk5Es6Dtm5DWd8qd9U%5D%2aK%5B-%2C0A%5C%27B%2a0.C-.DU~MEA%2CAF%2a0CG%2a1CI%5C%21J%5C%5CK%5D%2CL-B1CM%5BAN-ZCO91P8009Q8834R9565S%2C1T0501UA%5D%27VC84Wk6EX5-GYB0ZB9%5f~%28ApIMaAKAmIAb-Fc5L2fOOjY925lZ075qDk7E%01qljfcba%5fZYXWVUTSRQPONMLKJIGFEDCBA-%2a%5f",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em lockbuilder.io.",
+      "description": "Simulador online interativo de montagem de fechaduras e lockpicking.",
       "tags": [
         "desenvolvimento",
         "design",
         "geral",
         "ia",
-        "inteligencia-artificial"
+        "inteligencia-artificial",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1919,18 +1919,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "painel.autentique.com.br",
-      "url": "https://painel.autentique.com.br/entrar?redirect=%2Fdocumentos%2Ftodos",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em painel.autentique.com.br.",
-      "tags": [
-        "geral",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "Plataforma Espacial",
       "url": "https://space.key123.vip/",
       "category": "inteligencia-artificial",
@@ -1939,6 +1927,19 @@
         "ferramentas-e-utilidades",
         "ia",
         "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "PowerShell Gallery",
+      "url": "https://www.powershellgallery.com/",
+      "category": "inteligencia-artificial",
+      "description": "Repositório oficial da Microsoft com módulos, scripts e recursos DSC para PowerShell.",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "windows"
       ],
       "added_at": "2026-12-22"
     },

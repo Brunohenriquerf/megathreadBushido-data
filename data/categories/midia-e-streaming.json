@@ -255,6 +255,20 @@
         "web"
       ],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "Vídeo no YouTube",
+      "url": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
+      "category": "midia-e-streaming",
+      "description": "Vídeo salvo no catálogo para referência no YouTube.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "midia-e-streaming",
+        "video",
+        "web"
+      ],
+      "added_at": "2026-12-22"
     }
   ]
 }

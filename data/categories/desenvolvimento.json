@@ -28,7 +28,7 @@
       "title": "Active GitHub Forks",
       "url": "https://techgaun.github.io/active-forks/index.html",
       "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em techgaun.github.io.",
+      "description": "Ferramenta web para encontrar os forks mais ativos e atualizados de qualquer repositório no GitHub.",
       "tags": [
         "desenvolvimento",
         "github"
@@ -53,7 +53,7 @@
       "title": "BlueShell",
       "url": "https://git.notrexed.dev/BlueShell/BlueShell",
       "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento: BlueShell (git.notrexed.dev).",
+      "description": "Projeto hospedado no Git de notrexed.dev (BlueShell).",
       "tags": [
         "desenvolvimento"
       ],
@@ -67,6 +67,17 @@
       "tags": [
         "desenvolvimento",
         "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Citron Emulator Releases",
+      "url": "https://git.citron-emu.org/citron-emu/Citron/releases",
+      "category": "desenvolvimento",
+      "description": "Página oficial de lançamentos e downloads do emulador Citron (Nintendo Switch).",
+      "tags": [
+        "desenvolvimento",
+        "emulador"
       ],
       "added_at": "2026-12-22"
     },
@@ -933,35 +944,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "GitHub - HDInnovations/UNIT3D: UNIT3D is a private torrent tracker built using Laravel, Livewire and AlpineJS. · GitHub",
-      "url": "https://github.com/HDInnovations/UNIT3D",
-      "category": "desenvolvimento",
-      "description": "UNIT3D is a private torrent tracker built using Laravel, Livewire and AlpineJS. - HDInnovations/UNIT3D",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "privacidade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "GitHub - HemantKArya/BloomeeTunes: 🌸Bloomee is a cross-platform music app designed to bring you ad-free tunes from vario",
       "url": "https://github.com/HemantKArya/BloomeeTunes",
       "category": "desenvolvimento",
       "description": "🌸Bloomee is a cross-platform music app designed to bring you ad-free tunes from various sources. 🌼🎵 - HemantKArya/BloomeeTunes",
       "tags": [
         "audio",
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "GitHub - higuzord/backdrop-studio: Ferramenta gratuita pra criar backdrops e capas. · GitHub",
-      "url": "https://github.com/higuzord/backdrop-studio",
-      "category": "desenvolvimento",
-      "description": "Ferramenta gratuita pra criar backdrops e capas. Contribute to higuzord/backdrop-studio development by creating an account on GitHub.",
-      "tags": [
         "desenvolvimento",
         "github"
       ],
@@ -2246,6 +2234,27 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "higuzord/backdrop-studio",
+      "url": "https://github.com/higuzord/backdrop-studio",
+      "category": "desenvolvimento",
+      "description": "Ferramenta gratuita pra criar backdrops e capas.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Hookshot",
+      "url": "https://git.notrexed.dev/Hookshot/Hookshot",
+      "category": "desenvolvimento",
+      "description": "Projeto hospedado no Git de notrexed.dev (Hookshot).",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://csgo.exchange/",
       "url": "https://csgo.exchange/",
       "category": "desenvolvimento",
@@ -2265,26 +2274,6 @@
         "github",
         "jogos",
         "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://git.citron-emu.org/citron-emu/Citron/releases",
-      "url": "https://git.citron-emu.org/citron-emu/Citron/releases",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em git.citron-emu.org.",
-      "tags": [
-        "desenvolvimento"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://git.notrexed.dev/Hookshot/Hookshot",
-      "url": "https://git.notrexed.dev/Hookshot/Hookshot",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em git.notrexed.dev.",
-      "tags": [
-        "desenvolvimento"
       ],
       "added_at": "2026-12-22"
     },
@@ -2527,17 +2516,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Making sure you're not a bot!",
-      "url": "https://git.ryujinx.app/ryubing/ryujinx/-/releases",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em git.ryujinx.app.",
-      "tags": [
-        "automacao",
-        "desenvolvimento"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "MAME ROMS",
       "url": "https://gist.github.com/vmartins/b7217b5db318b3fa3687e5074fa6ca34",
       "category": "desenvolvimento",
@@ -2609,6 +2587,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "npm",
+      "url": "https://www.npmjs.com/",
+      "category": "desenvolvimento",
+      "description": "Registro oficial de pacotes e gerenciador de dependências para JavaScript e Node.js.",
+      "tags": [
+        "desenvolvimento",
+        "geral",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "OpenRCT2",
       "url": "https://github.com/OpenRCT2/OpenRCT2",
       "category": "desenvolvimento",
@@ -2676,6 +2666,18 @@
         "desenvolvimento",
         "geral",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ryujinx (Ryubing) Releases",
+      "url": "https://git.ryujinx.app/ryubing/ryujinx/-/releases",
+      "category": "desenvolvimento",
+      "description": "Página oficial de lançamentos do emulador Ryujinx (fork mantido pela comunidade Ryubing).",
+      "tags": [
+        "automacao",
+        "desenvolvimento",
+        "emulador"
       ],
       "added_at": "2026-12-22"
     },
