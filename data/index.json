@@ -1,13 +1,13 @@
 {
   "updated_at": "2026-12-22",
   "total_categories": 8,
-  "total_items": 661,
+  "total_items": 660,
   "categories": [
     {
       "category": "desenvolvimento",
       "name": "Desenvolvimento",
       "file": "data/categories/desenvolvimento.json",
-      "count": 253
+      "count": 252
     },
     {
       "category": "ferramentas-e-utilidades",
@@ -19,19 +19,19 @@
       "category": "geral",
       "name": "Geral",
       "file": "data/categories/geral.json",
-      "count": 163
+      "count": 147
     },
     {
       "category": "inteligencia-artificial",
       "name": "Inteligência Artificial",
       "file": "data/categories/inteligencia-artificial.json",
-      "count": 130
+      "count": 141
     },
     {
       "category": "jogos",
       "name": "Jogos",
       "file": "data/categories/jogos.json",
-      "count": 60
+      "count": 65
     },
     {
       "category": "midia-e-streaming",

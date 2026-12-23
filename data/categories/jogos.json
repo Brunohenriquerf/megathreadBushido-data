@@ -36,11 +36,34 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "boardgame-online.com",
+      "url": "https://www.boardgame-online.com/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "CD ROMANCE",
       "url": "https://cdromance.com/",
       "category": "jogos",
       "description": "",
       "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "crazygames.com",
+      "url": "https://www.crazygames.com/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -455,6 +478,17 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "lessgames.com",
+      "url": "https://lessgames.com/moreless?utm_source=listdle",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "LOL ROMS",
       "url": "https://lolroms.com/Arcade/MAME%20289",
       "category": "jogos",
@@ -465,11 +499,33 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "lostgamer.io",
+      "url": "https://lostgamer.io/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Myrient",
       "url": "https://myrient.erista.me/",
       "category": "jogos",
       "description": "",
       "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "nerdlegame.com",
+      "url": "https://nerdlegame.com/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"
