@@ -6,7 +6,7 @@
       "title": "AnkerGames",
       "url": "https://ankergames.net/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: AnkerGames (ankergames.net).",
       "tags": [
         "geral",
         "jogos"
@@ -17,7 +17,7 @@
       "title": "AstralGames",
       "url": "https://astral-games.xyz/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: AstralGames (astral-games.xyz).",
       "tags": [
         "jogos"
       ],
@@ -27,7 +27,7 @@
       "title": "BIOS, FIRMWARES E KEYS DE VIDEO GAMES",
       "url": "https://emulation.gametechwiki.com/index.php/Emulator_files",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: BIOS, FIRMWARES E KEYS DE VIDEO GAMES (emulation.gametechwiki.com).",
       "tags": [
         "emulador",
         "jogos",
@@ -39,7 +39,7 @@
       "title": "boardgame-online.com",
       "url": "https://www.boardgame-online.com/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em boardgame-online.com.",
       "tags": [
         "geral",
         "jogos",
@@ -51,7 +51,7 @@
       "title": "CD ROMANCE",
       "url": "https://cdromance.com/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: CD ROMANCE (cdromance.com).",
       "tags": [
         "jogos"
       ],
@@ -61,7 +61,7 @@
       "title": "codenames.game",
       "url": "https://codenames.game/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em codenames.game.",
       "tags": [
         "desenvolvimento",
         "jogos"
@@ -72,7 +72,7 @@
       "title": "crazygames.com",
       "url": "https://www.crazygames.com/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em crazygames.com.",
       "tags": [
         "geral",
         "jogos"
@@ -83,7 +83,7 @@
       "title": "DECOMPS FUN",
       "url": "https://decomps.fun/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: DECOMPS FUN (decomps.fun).",
       "tags": [
         "jogos"
       ],
@@ -93,7 +93,18 @@
       "title": "DLPSGAMES",
       "url": "https://dlpsgame.com/category/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: DLPSGAMES (dlpsgame.com).",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "echerryart.itch.io",
+      "url": "https://echerryart.itch.io/burrilka",
+      "category": "jogos",
+      "description": "Jogo ou coleção indie no itch.io (echerryart.itch.io).",
       "tags": [
         "geral",
         "jogos"
@@ -104,7 +115,7 @@
       "title": "EMULADORES SWITCH",
       "url": "https://emulation.gametechwiki.com/index.php/Nintendo_Switch_emulators",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: EMULADORES SWITCH (emulation.gametechwiki.com).",
       "tags": [
         "emulador",
         "jogos"
@@ -115,7 +126,7 @@
       "title": "EMULADORES SWITCH 2",
       "url": "https://emulation.gametechwiki.com/index.php/Nintendo_Switch_2_emulators",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: EMULADORES SWITCH 2 (emulation.gametechwiki.com).",
       "tags": [
         "emulador",
         "jogos"
@@ -126,7 +137,7 @@
       "title": "EMULAND",
       "url": "https://www.emu-land.net/en/arcade/mame/roms/rating",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: EMULAND (emu-land.net).",
       "tags": [
         "jogos"
       ],
@@ -136,7 +147,7 @@
       "title": "EMULATION WIKI",
       "url": "https://emulation.gametechwiki.com/index.php/Game_engine_recreations_and_source_ports",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: EMULATION WIKI (emulation.gametechwiki.com).",
       "tags": [
         "jogos"
       ],
@@ -146,7 +157,7 @@
       "title": "FMHY (FONTE)",
       "url": "https://fmhy.net/gaming#download-games",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: FMHY (FONTE) (fmhy.net).",
       "tags": [
         "jogos"
       ],
@@ -156,7 +167,7 @@
       "title": "FMHY DECOMPS (FONTE)",
       "url": "https://fmhy.net/gaming#decomps-ports",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: FMHY DECOMPS (FONTE) (fmhy.net).",
       "tags": [
         "jogos"
       ],
@@ -166,7 +177,7 @@
       "title": "FMHY GAMING (FONTE)",
       "url": "https://fmhy.net/gaming",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: FMHY GAMING (FONTE) (fmhy.net).",
       "tags": [
         "jogos"
       ],
@@ -176,7 +187,7 @@
       "title": "FONTE",
       "url": "https://fmhy.net/gaming#nintendo-roms",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: FONTE (fmhy.net).",
       "tags": [
         "jogos"
       ],
@@ -186,7 +197,7 @@
       "title": "GALAXY OF GAMES",
       "url": "https://galaxyofgames.neocities.org/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: GALAXY OF GAMES (galaxyofgames.neocities.org).",
       "tags": [
         "jogos"
       ],
@@ -196,7 +207,7 @@
       "title": "game.play-cs.com",
       "url": "https://game.play-cs.com/pt/de_inferno/27036/br",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em game.play-cs.com.",
       "tags": [
         "jogos"
       ],
@@ -206,7 +217,7 @@
       "title": "GameBounty",
       "url": "https://gamebounty.world/pt",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: GameBounty (gamebounty.world).",
       "tags": [
         "jogos"
       ],
@@ -216,7 +227,7 @@
       "title": "gamedle.wtf",
       "url": "https://www.gamedle.wtf/classic?lang=pt",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em gamedle.wtf.",
       "tags": [
         "jogos"
       ],
@@ -226,7 +237,7 @@
       "title": "GameStatus",
       "url": "https://gamestatus.info/en",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: GameStatus (gamestatus.info).",
       "tags": [
         "jogos"
       ],
@@ -236,7 +247,7 @@
       "title": "globle-game.com",
       "url": "https://globle-game.com/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em globle-game.com.",
       "tags": [
         "jogos"
       ],
@@ -246,7 +257,7 @@
       "title": "greatest.games",
       "url": "https://greatest.games/g/chroma?utm_source=listdle",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em greatest.games.",
       "tags": [
         "jogos"
       ],
@@ -256,7 +267,7 @@
       "title": "guessthe.game",
       "url": "https://guessthe.game/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em guessthe.game.",
       "tags": [
         "jogos"
       ],
@@ -266,7 +277,7 @@
       "title": "headlines.games",
       "url": "https://www.headlines.games/?utm_source=listdle",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em headlines.games.",
       "tags": [
         "jogos"
       ],
@@ -472,8 +483,31 @@
       "title": "https://www.youtube.com/watch?v=st_pZHmmHxY",
       "url": "https://www.youtube.com/watch?v=st_pZHmmHxY",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em youtube.com.",
       "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "itch.io",
+      "url": "https://itch.io/c/5636515/browser",
+      "category": "jogos",
+      "description": "Jogo ou coleção indie no itch.io (itch.io).",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "itch.io",
+      "url": "https://itch.io/c/2544353/marcbuttercheeses-collection",
+      "category": "jogos",
+      "description": "Jogo ou coleção indie no itch.io (itch.io).",
+      "tags": [
+        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -482,8 +516,19 @@
       "title": "itch.io",
       "url": "https://itch.io/games/free/platform-web",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou coleção indie no itch.io (itch.io).",
       "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "kenforest.itch.io",
+      "url": "https://kenforest.itch.io/liminal-gallery",
+      "category": "jogos",
+      "description": "Jogo ou coleção indie no itch.io (kenforest.itch.io).",
+      "tags": [
+        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -492,7 +537,7 @@
       "title": "lessgames.com",
       "url": "https://lessgames.com/moreless?utm_source=listdle",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em lessgames.com.",
       "tags": [
         "geral",
         "jogos"
@@ -503,7 +548,7 @@
       "title": "LOL ROMS",
       "url": "https://lolroms.com/Arcade/MAME%20289",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: LOL ROMS (lolroms.com).",
       "tags": [
         "jogos"
       ],
@@ -513,7 +558,7 @@
       "title": "lostgamer.io",
       "url": "https://lostgamer.io/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em lostgamer.io.",
       "tags": [
         "geral",
         "jogos"
@@ -524,7 +569,7 @@
       "title": "Myrient",
       "url": "https://myrient.erista.me/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: Myrient (myrient.erista.me).",
       "tags": [
         "jogos"
       ],
@@ -534,7 +579,7 @@
       "title": "nerdlegame.com",
       "url": "https://nerdlegame.com/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em nerdlegame.com.",
       "tags": [
         "geral",
         "jogos"
@@ -545,7 +590,7 @@
       "title": "NEXUS MODS",
       "url": "https://www.nexusmods.com/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: NEXUS MODS (nexusmods.com).",
       "tags": [
         "jogos"
       ],
@@ -555,7 +600,7 @@
       "title": "nytimes.com",
       "url": "https://www.nytimes.com/games/connections",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em nytimes.com.",
       "tags": [
         "jogos"
       ],
@@ -565,7 +610,7 @@
       "title": "nytimes.com",
       "url": "https://www.nytimes.com/games/strands",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em nytimes.com.",
       "tags": [
         "jogos"
       ],
@@ -575,7 +620,7 @@
       "title": "nytimes.com",
       "url": "https://www.nytimes.com/games/wordle/index.html",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em nytimes.com.",
       "tags": [
         "jogos"
       ],
@@ -585,7 +630,7 @@
       "title": "OpenTTD",
       "url": "http://www.openttd.org/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: OpenTTD (openttd.org).",
       "tags": [
         "jogos"
       ],
@@ -595,7 +640,7 @@
       "title": "PO.B.R.E",
       "url": "https://romhackers.org/traducoes/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: PO.B.R.E (romhackers.org).",
       "tags": [
         "jogos"
       ],
@@ -605,7 +650,7 @@
       "title": "RECOMENDAÇÃO DE ROMS (FONTE)",
       "url": "https://fmhy.net/gaming#emulation-roms",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: RECOMENDAÇÃO DE ROMS (FONTE) (fmhy.net).",
       "tags": [
         "jogos"
       ],
@@ -615,8 +660,19 @@
       "title": "RomHackingBR",
       "url": "https://www.romhacking.net.br/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: RomHackingBR (romhacking.net.br).",
       "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "rustltd.itch.io",
+      "url": "https://rustltd.itch.io/dunderbeck",
+      "category": "jogos",
+      "description": "Jogo ou coleção indie no itch.io (rustltd.itch.io).",
+      "tags": [
+        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -625,7 +681,7 @@
       "title": "spellcheck.xyz",
       "url": "https://spellcheck.xyz/mode_select",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em spellcheck.xyz.",
       "tags": [
         "jogos"
       ],
@@ -635,7 +691,7 @@
       "title": "steam.tools",
       "url": "https://steam.tools/emoticons/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos disponível em steam.tools.",
       "tags": [
         "design",
         "jogos"
@@ -646,7 +702,7 @@
       "title": "SteamRIP",
       "url": "https://steamrip.com/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: SteamRIP (steamrip.com).",
       "tags": [
         "jogos"
       ],
@@ -656,7 +712,7 @@
       "title": "SteamUnderground",
       "url": "https://steamunderground.net/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: SteamUnderground (steamunderground.net).",
       "tags": [
         "jogos"
       ],
@@ -666,7 +722,7 @@
       "title": "THE GAME EMPORIUM",
       "url": "https://thegamingemporium.com/categories/decompilations-recompilations/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: THE GAME EMPORIUM (thegamingemporium.com).",
       "tags": [
         "jogos"
       ],
@@ -676,7 +732,7 @@
       "title": "virgil - Buscador Games",
       "url": "https://virgil.samidy.com/Games/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: virgil - Buscador Games (virgil.samidy.com).",
       "tags": [
         "jogos"
       ],
@@ -686,7 +742,7 @@
       "title": "ZEIGAMES",
       "url": "https://zeigames.com/",
       "category": "jogos",
-      "description": "",
+      "description": "Jogo ou recurso relacionado a jogos: ZEIGAMES (zeigames.com).",
       "tags": [
         "geral",
         "jogos"

@@ -6,9 +6,10 @@
       "title": "7a0.com.br",
       "url": "https://7a0.com.br/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em 7a0.com.br.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -16,9 +17,10 @@
       "title": "anythinggrid.com",
       "url": "https://anythinggrid.com/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em anythinggrid.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -26,10 +28,11 @@
       "title": "aqui",
       "url": "https://marketplace.elgato.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: aqui (marketplace.elgato.com).",
       "tags": [
         "design",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -37,9 +40,10 @@
       "title": "backofyourhand.com",
       "url": "https://backofyourhand.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em backofyourhand.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -47,9 +51,10 @@
       "title": "bandle.app",
       "url": "https://bandle.app/menu",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em bandle.app.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -57,9 +62,10 @@
       "title": "brokenpicturephone.com",
       "url": "https://www.brokenpicturephone.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em brokenpicturephone.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -67,9 +73,10 @@
       "title": "Chocolatey",
       "url": "https://chocolatey.org/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: Chocolatey (chocolatey.org).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -77,9 +84,10 @@
       "title": "Colher",
       "url": "https://scoop.sh/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: Colher (scoop.sh).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -87,10 +95,11 @@
       "title": "confira O projeto Crowdin",
       "url": "https://crowdin.com/project/ludusavi",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: confira O projeto Crowdin (crowdin.com).",
       "tags": [
         "ferramentas-e-utilidades",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -98,9 +107,10 @@
       "title": "contexto.me",
       "url": "https://contexto.me/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em contexto.me.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -108,9 +118,10 @@
       "title": "costcodle.com",
       "url": "https://costcodle.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em costcodle.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -118,9 +129,10 @@
       "title": "CS.RIN.RU - Fórum",
       "url": "https://cs.rin.ru/forum/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: CS.RIN.RU - Fórum (cs.rin.ru).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -128,9 +140,10 @@
       "title": "deadshot.io",
       "url": "https://deadshot.io/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em deadshot.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -138,9 +151,10 @@
       "title": "deductionary.com",
       "url": "https://deductionary.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em deductionary.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -148,9 +162,10 @@
       "title": "drawbattle.io",
       "url": "https://drawbattle.io/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em drawbattle.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -158,19 +173,10 @@
       "title": "drive.google.com",
       "url": "https://drive.google.com/drive/folders/1--7SKq8hQrbIuo9CLta2zKr9ImAG6eiz",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em drive.google.com.",
       "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "echerryart.itch.io",
-      "url": "https://echerryart.itch.io/burrilka",
-      "category": "geral",
-      "description": "",
-      "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -178,9 +184,10 @@
       "title": "en.akinator.com",
       "url": "https://en.akinator.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em en.akinator.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -188,9 +195,10 @@
       "title": "ES-DE",
       "url": "https://es-de.org/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: ES-DE (es-de.org).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -198,10 +206,11 @@
       "title": "Ferrugem",
       "url": "https://www.rust-lang.org/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: Ferrugem (rust-lang.org).",
       "tags": [
         "ferramentas-e-utilidades",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -209,9 +218,10 @@
       "title": "filmlink.io",
       "url": "https://www.filmlink.io/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em filmlink.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -219,9 +229,10 @@
       "title": "FitGirl",
       "url": "https://fitgirl-repacks.site/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: FitGirl (fitgirl-repacks.site).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -229,9 +240,10 @@
       "title": "floor796.com",
       "url": "https://floor796.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em floor796.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -239,9 +251,10 @@
       "title": "foodguessr.com",
       "url": "https://www.foodguessr.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em foodguessr.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -249,9 +262,10 @@
       "title": "framed.wtf",
       "url": "https://framed.wtf/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em framed.wtf.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -259,9 +273,10 @@
       "title": "gta-geoguesser.com",
       "url": "https://gta-geoguesser.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em gta-geoguesser.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -374,9 +389,10 @@
       "title": "https://citron-emu.org/",
       "url": "https://citron-emu.org/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em citron-emu.org.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -427,9 +443,10 @@
       "title": "https://emuready.com",
       "url": "https://emuready.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: https://emuready.com (emuready.com).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -437,9 +454,10 @@
       "title": "https://emuready.com",
       "url": "https://emuready.com",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em emuready.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -447,9 +465,10 @@
       "title": "https://es-de.org/baseado",
       "url": "https://es-de.org/baseado",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em es-de.org.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -499,10 +518,11 @@
       "title": "https://gitlab.com/es-de",
       "url": "https://gitlab.com/es-de",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em gitlab.com.",
       "tags": [
         "desenvolvimento",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -601,11 +621,12 @@
       "title": "https://nousresearch.com/",
       "url": "https://nousresearch.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em nousresearch.com.",
       "tags": [
         "geral",
         "inteligencia-artificial",
-        "linux"
+        "linux",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -675,11 +696,12 @@
       "title": "https://stremio-addons.net/addons/fenixflix",
       "url": "https://stremio-addons.net/addons/fenixflix",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em stremio-addons.net.",
       "tags": [
         "extensao",
         "ferramentas-e-utilidades",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -758,9 +780,10 @@
       "title": "https://www.iloveimg.com/pt",
       "url": "https://www.iloveimg.com/pt",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em iloveimg.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -819,9 +842,10 @@
       "title": "https://www.reddit.com/r/ARVIO/",
       "url": "https://www.reddit.com/r/ARVIO/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em reddit.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -850,10 +874,11 @@
       "title": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
       "url": "https://www.youtube.com/watch?v=uQv7hSSCOGA",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em youtube.com.",
       "tags": [
         "ferramentas-e-utilidades",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -872,19 +897,10 @@
       "title": "instagram.com",
       "url": "https://www.instagram.com/atleticaodontomogi/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em instagram.com.",
       "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "itch.io",
-      "url": "https://itch.io/c/2544353/marcbuttercheeses-collection",
-      "category": "geral",
-      "description": "",
-      "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -892,9 +908,10 @@
       "title": "jklm.fun",
       "url": "https://jklm.fun/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em jklm.fun.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -902,9 +919,10 @@
       "title": "JOÃO 13 TRADUÇÕES",
       "url": "https://joao13traducoes.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: JOÃO 13 TRADUÇÕES (joao13traducoes.com).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -912,19 +930,10 @@
       "title": "JUMP MAN CLUB TRADUÇÕES",
       "url": "https://www.jumpmanclubbrasil.com.br/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: JUMP MAN CLUB TRADUÇÕES (jumpmanclubbrasil.com.br).",
       "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "kenforest.itch.io",
-      "url": "https://kenforest.itch.io/liminal-gallery",
-      "category": "geral",
-      "description": "",
-      "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -932,9 +941,10 @@
       "title": "Kryoto",
       "url": "https://kryo.to/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: Kryoto (kryo.to).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -942,9 +952,10 @@
       "title": "loldle.net",
       "url": "https://loldle.net/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em loldle.net.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -952,9 +963,10 @@
       "title": "lordz.io",
       "url": "https://lordz.io/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em lordz.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -962,9 +974,10 @@
       "title": "magnitudle.com",
       "url": "https://magnitudle.com/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em magnitudle.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -972,9 +985,10 @@
       "title": "maptap.gg",
       "url": "https://maptap.gg/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em maptap.gg.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -982,9 +996,10 @@
       "title": "midomi.com",
       "url": "https://www.midomi.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em midomi.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -992,7 +1007,7 @@
       "title": "monkepo.online",
       "url": "https://monkepo.online/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em monkepo.online.",
       "tags": [
         "geral",
         "web"
@@ -1003,9 +1018,10 @@
       "title": "moviegrid.io",
       "url": "https://moviegrid.io/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em moviegrid.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1013,9 +1029,10 @@
       "title": "murdle.com",
       "url": "https://murdle.com/index.html",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em murdle.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1023,10 +1040,11 @@
       "title": "NERD MALDITO",
       "url": "https://www.nerdmaldito.com/search/label/Recompila%C3%A7%C3%B5es?&max-results=5",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: NERD MALDITO (nerdmaldito.com).",
       "tags": [
         "geral",
-        "linux"
+        "linux",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1034,10 +1052,11 @@
       "title": "noclip.website",
       "url": "https://noclip.website/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em noclip.website.",
       "tags": [
         "automacao",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1045,9 +1064,10 @@
       "title": "Npm",
       "url": "https://www.npmjs.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: Npm (npmjs.com).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1055,9 +1075,10 @@
       "title": "NXBREW",
       "url": "https://nxbrew.net/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: NXBREW (nxbrew.net).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1065,9 +1086,10 @@
       "title": "nzp.gay",
       "url": "https://nzp.gay/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em nzp.gay.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1075,7 +1097,7 @@
       "title": "Online Fix",
       "url": "https://online-fix.me/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: Online Fix (online-fix.me).",
       "tags": [
         "geral",
         "web"
@@ -1086,11 +1108,12 @@
       "title": "outros",
       "url": "https://playnite.link/addons.html",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: outros (playnite.link).",
       "tags": [
         "extensao",
         "ferramentas-e-utilidades",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1098,10 +1121,11 @@
       "title": "PCGamingWiki",
       "url": "https://www.pcgamingwiki.com/wiki/Home",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: PCGamingWiki (pcgamingwiki.com).",
       "tags": [
         "ferramentas-e-utilidades",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1109,9 +1133,10 @@
       "title": "Pip",
       "url": "https://pypi.org/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: Pip (pypi.org).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1119,9 +1144,10 @@
       "title": "PKG TRADUÇÕES",
       "url": "https://pkgtraducoes.com.br/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: PKG TRADUÇÕES (pkgtraducoes.com.br).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1129,9 +1155,10 @@
       "title": "play-cs.com",
       "url": "https://play-cs.com/play/27049/br",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em play-cs.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1139,9 +1166,10 @@
       "title": "play.gidd.io",
       "url": "https://play.gidd.io/r?u=M8GT5G",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em play.gidd.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1149,9 +1177,10 @@
       "title": "playhopconnect.com",
       "url": "https://playhopconnect.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em playhopconnect.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1159,10 +1188,11 @@
       "title": "Playnite",
       "url": "https://playnite.link/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: Playnite (playnite.link).",
       "tags": [
         "ferramentas-e-utilidades",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1170,9 +1200,10 @@
       "title": "plot-hole.com",
       "url": "https://www.plot-hole.com/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em plot-hole.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1180,9 +1211,10 @@
       "title": "pokedle.com",
       "url": "https://pokedle.com/classic",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em pokedle.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1190,9 +1222,10 @@
       "title": "pokelike.xyz",
       "url": "https://pokelike.xyz/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em pokelike.xyz.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1200,9 +1233,10 @@
       "title": "r74n.com",
       "url": "https://r74n.com/cook/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em r74n.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1210,9 +1244,10 @@
       "title": "radio.garden",
       "url": "https://radio.garden/visit/mogi-das-cruzes-sp/KXtGCGHA",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em radio.garden.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1220,9 +1255,10 @@
       "title": "rankdle.com",
       "url": "https://rankdle.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em rankdle.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1230,9 +1266,10 @@
       "title": "RECOMP BOARD",
       "url": "https://recomp.fyi/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: RECOMP BOARD (recomp.fyi).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1240,9 +1277,10 @@
       "title": "RECOMP LAUNCHER",
       "url": "https://recomplauncher.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: RECOMP LAUNCHER (recomplauncher.com).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1250,19 +1288,10 @@
       "title": "RETROBAT",
       "url": "https://www.retrobat.org/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: RETROBAT (retrobat.org).",
       "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "rustltd.itch.io",
-      "url": "https://rustltd.itch.io/dunderbeck",
-      "category": "geral",
-      "description": "",
-      "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1270,9 +1299,10 @@
       "title": "sampledle.com",
       "url": "https://www.sampledle.com/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em sampledle.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1280,9 +1310,10 @@
       "title": "sandboxels.r74n.com",
       "url": "https://sandboxels.r74n.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em sandboxels.r74n.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1290,9 +1321,10 @@
       "title": "scaleofuniverse.com",
       "url": "https://scaleofuniverse.com/en",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em scaleofuniverse.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1300,9 +1332,10 @@
       "title": "shooterspool.net",
       "url": "https://www.shooterspool.net/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em shooterspool.net.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1310,10 +1343,11 @@
       "title": "SimHub",
       "url": "https://www.simhubdash.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: SimHub (simhubdash.com).",
       "tags": [
         "ferramentas-e-utilidades",
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1321,9 +1355,10 @@
       "title": "simulator.electude.com",
       "url": "https://simulator.electude.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em simulator.electude.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1331,9 +1366,10 @@
       "title": "sketchful.io",
       "url": "https://sketchful.io/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em sketchful.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1341,9 +1377,10 @@
       "title": "slowroads.io",
       "url": "https://slowroads.io/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em slowroads.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1351,9 +1388,10 @@
       "title": "songtosong.app",
       "url": "https://songtosong.app/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em songtosong.app.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1361,9 +1399,10 @@
       "title": "spotle.io",
       "url": "https://spotle.io/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em spotle.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1371,9 +1410,10 @@
       "title": "spotle.movie",
       "url": "https://spotle.movie/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em spotle.movie.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1381,9 +1421,10 @@
       "title": "statt-land-song.ch",
       "url": "https://statt-land-song.ch/songdle?utm_source=listdle&date=2026-06-17",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em statt-land-song.ch.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1391,9 +1432,10 @@
       "title": "sudoku.com",
       "url": "https://sudoku.com/pt",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em sudoku.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1401,9 +1443,10 @@
       "title": "tagpro.koalabeast.com",
       "url": "https://tagpro.koalabeast.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em tagpro.koalabeast.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1411,9 +1454,10 @@
       "title": "term.ooo",
       "url": "https://term.ooo/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em term.ooo.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1421,9 +1465,10 @@
       "title": "tetr.io",
       "url": "https://tetr.io/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em tetr.io.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1431,9 +1476,10 @@
       "title": "thingdle.app",
       "url": "https://thingdle.app/en/thingdle?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em thingdle.app.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1441,9 +1487,10 @@
       "title": "timeguessr.com",
       "url": "https://timeguessr.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em timeguessr.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1451,9 +1498,10 @@
       "title": "toughlovearena.com",
       "url": "https://toughlovearena.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em toughlovearena.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1461,9 +1509,10 @@
       "title": "travle.earth",
       "url": "https://travle.earth/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em travle.earth.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1471,9 +1520,10 @@
       "title": "unlimited-tiles.com",
       "url": "https://www.unlimited-tiles.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em unlimited-tiles.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1481,9 +1531,10 @@
       "title": "VuePress",
       "url": "https://vuepress.vuejs.org/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online: VuePress (vuepress.vuejs.org).",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1491,9 +1542,10 @@
       "title": "wallhaven.cc",
       "url": "https://wallhaven.cc/w/k83xvq",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em wallhaven.cc.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1501,9 +1553,10 @@
       "title": "wasthatbefore.com",
       "url": "https://www.wasthatbefore.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em wasthatbefore.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1511,9 +1564,10 @@
       "title": "withdiode.com",
       "url": "https://www.withdiode.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em withdiode.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1521,9 +1575,10 @@
       "title": "wordscoach.com",
       "url": "https://www.wordscoach.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em wordscoach.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1531,9 +1586,10 @@
       "title": "worldguessr.com",
       "url": "https://www.worldguessr.com/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em worldguessr.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1541,9 +1597,10 @@
       "title": "worldle.teuteuf.fr",
       "url": "https://worldle.teuteuf.fr/?utm_source=listdle",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em worldle.teuteuf.fr.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1551,9 +1608,10 @@
       "title": "ynoproject.net",
       "url": "https://ynoproject.net/",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em ynoproject.net.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1561,9 +1619,10 @@
       "title": "youtube.com",
       "url": "https://www.youtube.com/watch?v=7fP-QLtWQZs",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em youtube.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1571,9 +1630,10 @@
       "title": "youtube.com",
       "url": "https://www.youtube.com/watch?v=Lk_v6Q0YsNo&ab_channel=jdh",
       "category": "geral",
-      "description": "",
+      "description": "Recurso online disponível em youtube.com.",
       "tags": [
-        "geral"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     }

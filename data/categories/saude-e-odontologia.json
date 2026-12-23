@@ -6,9 +6,11 @@
       "title": "consultas.anvisa.gov.br",
       "url": "https://consultas.anvisa.gov.br/",
       "category": "saude-e-odontologia",
-      "description": "",
+      "description": "Recurso de saúde e odontologia disponível em consultas.anvisa.gov.br.",
       "tags": [
         "geral",
+        "odontologia",
+        "saude",
         "saude-e-odontologia"
       ],
       "added_at": "2026-12-22"
@@ -17,12 +19,13 @@
       "title": "estudantes.dentalcremer.com.br",
       "url": "https://estudantes.dentalcremer.com.br/?utm_source=dentalcremer.com.br&utm_medium=referral&utm_campaign=site_varejo&utm_content=link_menu_dce",
       "category": "saude-e-odontologia",
-      "description": "",
+      "description": "Recurso de saúde e odontologia disponível em estudantes.dentalcremer.com.br.",
       "tags": [
         "geral",
         "ia",
         "inteligencia-artificial",
         "odontologia",
+        "saude",
         "saude-e-odontologia"
       ],
       "added_at": "2026-12-22"

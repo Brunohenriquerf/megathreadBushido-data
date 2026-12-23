@@ -6,9 +6,10 @@
       "title": "Ferramenta. net",
       "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-tool-install",
       "category": "ferramentas-e-utilidades",
-      "description": "",
+      "description": "Ferramenta online ou utilitário: Ferramenta. net (learn.microsoft.com).",
       "tags": [
-        "ferramentas-e-utilidades"
+        "ferramentas-e-utilidades",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -26,9 +27,10 @@
       "title": "https://cobalt.tools/",
       "url": "https://cobalt.tools/",
       "category": "ferramentas-e-utilidades",
-      "description": "",
+      "description": "Ferramenta online ou utilitário disponível em cobalt.tools.",
       "tags": [
-        "ferramentas-e-utilidades"
+        "ferramentas-e-utilidades",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -66,9 +68,10 @@
       "title": "https://rea.tools",
       "url": "https://rea.tools",
       "category": "ferramentas-e-utilidades",
-      "description": "",
+      "description": "Ferramenta online ou utilitário disponível em rea.tools.",
       "tags": [
-        "ferramentas-e-utilidades"
+        "ferramentas-e-utilidades",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -135,23 +138,13 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "itch.io",
-      "url": "https://itch.io/c/5636515/browser",
-      "category": "ferramentas-e-utilidades",
-      "description": "",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "WinGet",
       "url": "https://learn.microsoft.com/en-us/windows/package-manager/",
       "category": "ferramentas-e-utilidades",
-      "description": "",
+      "description": "Ferramenta online ou utilitário: WinGet (learn.microsoft.com).",
       "tags": [
         "ferramentas-e-utilidades",
+        "web",
         "windows"
       ],
       "added_at": "2026-12-22"

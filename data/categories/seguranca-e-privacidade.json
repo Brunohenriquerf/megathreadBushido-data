@@ -6,7 +6,7 @@
       "title": "https://github.com/AdguardTeam/AdGuardHome",
       "url": "https://github.com/AdguardTeam/AdGuardHome",
       "category": "seguranca-e-privacidade",
-      "description": "",
+      "description": "Projeto no GitHub: AdguardTeam/AdGuardHome.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -19,7 +19,7 @@
       "title": "https://github.com/gorhill/uBlock",
       "url": "https://github.com/gorhill/uBlock",
       "category": "seguranca-e-privacidade",
-      "description": "",
+      "description": "Projeto no GitHub: gorhill/uBlock.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -32,7 +32,7 @@
       "title": "https://github.com/NationalSecurityAgency/ghidra",
       "url": "https://github.com/NationalSecurityAgency/ghidra",
       "category": "seguranca-e-privacidade",
-      "description": "",
+      "description": "Projeto no GitHub: NationalSecurityAgency/ghidra.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -82,8 +82,10 @@
       "title": "Torminatorr - Fórum",
       "url": "https://forum.torrminatorr.com/",
       "category": "seguranca-e-privacidade",
-      "description": "",
+      "description": "Ferramenta de segurança e privacidade: Torminatorr - Fórum (forum.torrminatorr.com).",
       "tags": [
+        "privacidade",
+        "seguranca",
         "seguranca-e-privacidade"
       ],
       "added_at": "2026-12-22"

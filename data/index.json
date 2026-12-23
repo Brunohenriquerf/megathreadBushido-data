@@ -13,13 +13,13 @@
       "category": "ferramentas-e-utilidades",
       "name": "Ferramentas e Utilidades",
       "file": "data/categories/ferramentas-e-utilidades.json",
-      "count": 15
+      "count": 14
     },
     {
       "category": "geral",
       "name": "Geral",
       "file": "data/categories/geral.json",
-      "count": 154
+      "count": 150
     },
     {
       "category": "inteligencia-artificial",
@@ -31,7 +31,7 @@
       "category": "jogos",
       "name": "Jogos",
       "file": "data/categories/jogos.json",
-      "count": 66
+      "count": 71
     },
     {
       "category": "midia-e-streaming",
