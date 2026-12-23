@@ -3,7 +3,7 @@
   "name": "Saúde e Odontologia",
   "items": [
     {
-      "title": "consultas.anvisa.gov.br",
+      "title": "Consultas - Agência Nacional de Vigilância Sanitária",
       "url": "https://consultas.anvisa.gov.br/",
       "category": "saude-e-odontologia",
       "description": "Recurso de saúde e odontologia disponível em consultas.anvisa.gov.br.",
@@ -199,6 +199,32 @@
       "tags": [
         "geral",
         "saude-e-odontologia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Livros odonto 1.0 - Google Drive",
+      "url": "https://drive.google.com/drive/folders/1--7SKq8hQrbIuo9CLta2zKr9ImAG6eiz",
+      "category": "saude-e-odontologia",
+      "description": "Recurso online disponível em drive.google.com.",
+      "tags": [
+        "geral",
+        "odontologia",
+        "saude-e-odontologia",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ODONTO MOGI (@atleticaodontomogi) • Instagram photos and videos",
+      "url": "https://www.instagram.com/atleticaodontomogi/",
+      "category": "saude-e-odontologia",
+      "description": "2,851 Followers, 511 Following, 314 Posts - See Instagram photos and videos from ODONTO MOGI (@atleticaodontomogi)",
+      "tags": [
+        "geral",
+        "odontologia",
+        "saude-e-odontologia",
+        "web"
       ],
       "added_at": "2026-12-22"
     }

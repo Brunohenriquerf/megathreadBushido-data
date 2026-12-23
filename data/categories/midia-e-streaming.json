@@ -3,12 +3,52 @@
   "name": "Mídia e Streaming",
   "items": [
     {
-      "title": "29a.ch",
-      "url": "https://29a.ch/photo-forensics/",
+      "title": "aqui",
+      "url": "https://marketplace.elgato.com/",
       "category": "midia-e-streaming",
-      "description": "Ferramenta ou plataforma de mídia e áudio/vídeo disponível em 29a.ch.",
+      "description": "Marketplace makes it easy to express yourself in a virtual world. Find what you need to record, stream, or share.",
+      "tags": [
+        "design",
+        "geral",
+        "midia-e-streaming",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Floor796",
+      "url": "https://floor796.com/",
+      "category": "midia-e-streaming",
+      "description": "A huge animation scene with many references to memes, games, films, series, anime, music groups",
       "tags": [
         "audio",
+        "geral",
+        "midia-e-streaming",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Forensically, free online photo forensics tools - 29a.ch",
+      "url": "https://29a.ch/photo-forensics/",
+      "category": "midia-e-streaming",
+      "description": "Forensically is a set of free tools for digital image forensics. It includes clone detection, error level analysis, meta data extraction and more.",
+      "tags": [
+        "audio",
+        "midia-e-streaming",
+        "video",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "g33kphr33k / MusicGrabber · GitLab",
+      "url": "https://gitlab.com/g33kphr33k/musicgrabber",
+      "category": "midia-e-streaming",
+      "description": "It started as the \"I want one song, not a commitment\" tool: Lidarr's great for albums, but grabbing a single track you heard on the radio shouldn't require...",
+      "tags": [
+        "audio",
+        "desenvolvimento",
         "midia-e-streaming",
         "video"
       ],
@@ -66,19 +106,6 @@
       "description": "Download de video ou audio",
       "tags": [
         "audio",
-        "midia-e-streaming",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://gitlab.com/g33kphr33k/musicgrabber",
-      "url": "https://gitlab.com/g33kphr33k/musicgrabber",
-      "category": "midia-e-streaming",
-      "description": "Ferramenta ou plataforma de mídia e áudio/vídeo disponível em gitlab.com.",
-      "tags": [
-        "audio",
-        "desenvolvimento",
         "midia-e-streaming",
         "video"
       ],
@@ -200,6 +227,32 @@
       "tags": [
         "design",
         "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Identify songs and play music with the SoundHound app",
+      "url": "https://www.midomi.com/",
+      "category": "midia-e-streaming",
+      "description": "Identify songs playing around you! Get artist and album information, listen to your favorite tracks, and get karaoke-style song lyrics in real-time.",
+      "tags": [
+        "audio",
+        "geral",
+        "midia-e-streaming",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Songdle - guess the song of the day | Statt Land, Song",
+      "url": "https://statt-land-song.ch/songdle?utm_source=listdle&date=2026-06-17",
+      "category": "midia-e-streaming",
+      "description": "One mystery song a day, the same for everyone: name its artist, title and year from a short clip. Free, no login needed. Like Wordle, but for music.",
+      "tags": [
+        "audio",
+        "geral",
+        "midia-e-streaming",
+        "web"
       ],
       "added_at": "2026-12-22"
     }

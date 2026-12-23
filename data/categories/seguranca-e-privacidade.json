@@ -3,10 +3,24 @@
   "name": "Segurança e Privacidade",
   "items": [
     {
-      "title": "https://github.com/AdguardTeam/AdGuardHome",
+      "title": "GitHub - ActivityWatch/activitywatch: The best free and open-source automated time tracker. Cross-platform, extensible, ",
+      "url": "https://github.com/ActivityWatch/activitywatch",
+      "category": "seguranca-e-privacidade",
+      "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. - ActivityWatch/activitywatch",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source",
+        "privacidade",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - AdguardTeam/AdGuardHome: Network-wide ads & trackers blocking DNS server · GitHub",
       "url": "https://github.com/AdguardTeam/AdGuardHome",
       "category": "seguranca-e-privacidade",
-      "description": "Projeto no GitHub: AdguardTeam/AdGuardHome.",
+      "description": "Network-wide ads & trackers blocking DNS server. Contribute to AdguardTeam/AdGuardHome development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -16,12 +30,13 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/gorhill/uBlock",
+      "title": "GitHub - gorhill/uBlock: uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. · GitHub",
       "url": "https://github.com/gorhill/uBlock",
       "category": "seguranca-e-privacidade",
-      "description": "Projeto no GitHub: gorhill/uBlock.",
+      "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. - gorhill/uBlock",
       "tags": [
         "desenvolvimento",
+        "extensao",
         "github",
         "privacidade",
         "seguranca-e-privacidade"
@@ -29,13 +44,29 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/NationalSecurityAgency/ghidra",
+      "title": "GitHub - NationalSecurityAgency/ghidra: Ghidra is a software reverse engineering (SRE) framework · GitHub",
       "url": "https://github.com/NationalSecurityAgency/ghidra",
       "category": "seguranca-e-privacidade",
-      "description": "Projeto no GitHub: NationalSecurityAgency/ghidra.",
+      "description": "Ghidra is a software reverse engineering (SRE) framework - NationalSecurityAgency/ghidra",
       "tags": [
         "desenvolvimento",
         "github",
+        "seguranca",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - pterodactyl/panel: Pterodactyl® is a free, open-source game server management panel built with PHP, React, and ",
+      "url": "https://github.com/pterodactyl/panel",
+      "category": "seguranca-e-privacidade",
+      "description": "Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI t...",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "jogos",
+        "open-source",
         "seguranca",
         "seguranca-e-privacidade"
       ],

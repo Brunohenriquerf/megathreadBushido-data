@@ -3,10 +3,32 @@
   "name": "Jogos",
   "items": [
     {
+      "title": "7a0 (Sete a Zero) — jogo de draft de futebol: monte sua seleção dos sonhos",
+      "url": "https://7a0.com.br/",
+      "category": "jogos",
+      "description": "Jogo de draft de futebol grátis: role o dado, monte sua seleção dos sonhos com craques das Copas do Mundo e tente fazer 7 a 0. Sem cadastro.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Adivinhe o videogame pela capa | Gamedle",
+      "url": "https://www.gamedle.wtf/classic?lang=pt",
+      "category": "jogos",
+      "description": "Adivinhe o videogame pela capa no Gamedle. Jogue um novo desafio diário, revele mais da capa a cada tentativa e compartilhe seu resultado.",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "AnkerGames",
       "url": "https://ankergames.net/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: AnkerGames (ankergames.net).",
+      "description": "Free pre-installed PC games with direct downloads. Every game is kept at its latest Steam build, checked against SteamDB, and ready to play after extracting.",
       "tags": [
         "geral",
         "jogos"
@@ -14,12 +36,37 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Anything Grid — Daily Trivia Grid Game",
+      "url": "https://anythinggrid.com/?utm_source=listdle",
+      "category": "jogos",
+      "description": "Play Anything Grid, a free daily trivia grid. Match both categories with anything in the universe — the more niche your guess, the better your score.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "AstralGames",
       "url": "https://astral-games.xyz/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: AstralGames (astral-games.xyz).",
+      "description": "Browse and download pre-installed PC & Mac games with fast direct links.",
       "tags": [
         "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Bandle - Guess the song, one instrument at a time",
+      "url": "https://bandle.app/menu",
+      "category": "jogos",
+      "description": "Bandle is the daily music guessing game where you guess the song with the fewest instruments. Play the latest songs for free, themed packs and bonus rounds on web or mobile.",
+      "tags": [
+        "audio",
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -36,10 +83,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "boardgame-online.com",
+      "title": "Board Game Online",
       "url": "https://www.boardgame-online.com/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em boardgame-online.com.",
+      "description": "Board Game Online -",
       "tags": [
         "geral",
         "jogos",
@@ -48,33 +95,67 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "browser - Collection by 17ch10 - itch.io",
+      "url": "https://itch.io/c/5636515/browser",
+      "category": "jogos",
+      "description": "Jogo ou coleção indie no itch.io (itch.io).",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "burrilka by echerry",
+      "url": "https://echerryart.itch.io/burrilka",
+      "category": "jogos",
+      "description": "Short experience managing the control panel of an old drill with a dispatcher on call",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "CD ROMANCE",
       "url": "https://cdromance.com/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: CD ROMANCE (cdromance.com).",
+      "description": "Retro gaming news: new decompilations, PC ports, recompilations, fan translations and ROM hacks, with screenshots. We link only to the creators' own pages.",
       "tags": [
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "codenames.game",
+      "title": "Chroma: free daily color guessing game — Greatest Games",
+      "url": "https://greatest.games/g/chroma?utm_source=listdle",
+      "category": "jogos",
+      "description": "Play Chroma: Match the color in 6 tries. A free daily puzzle in your browser — a new one every day, no download.",
+      "tags": [
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Codenames Online",
       "url": "https://codenames.game/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em codenames.game.",
+      "description": "Play the award-winning party game Codenames online with friends!",
       "tags": [
         "desenvolvimento",
-        "jogos"
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "crazygames.com",
-      "url": "https://www.crazygames.com/",
+      "title": "Connections — The New York Times",
+      "url": "https://www.nytimes.com/games/connections",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em crazygames.com.",
+      "description": "Group words that share a common thread. A new puzzle is available each day.",
       "tags": [
-        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -83,9 +164,21 @@
       "title": "DECOMPS FUN",
       "url": "https://decomps.fun/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: DECOMPS FUN (decomps.fun).",
+      "description": "A list Of Game Decompilations, One of the biggest on the internet.",
       "tags": [
         "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "DEDUCTIONARY — Daily Logic Puzzle",
+      "url": "https://deductionary.com/",
+      "category": "jogos",
+      "description": "Play the daily deduction puzzle. A game of logic and clues. Can you solve today",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -101,10 +194,22 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "echerryart.itch.io",
-      "url": "https://echerryart.itch.io/burrilka",
+      "title": "draw battle! a competitive team drawing game",
+      "url": "https://drawbattle.io/",
       "category": "jogos",
-      "description": "Jogo ou coleção indie no itch.io (echerryart.itch.io).",
+      "description": "draw battle is a free online multiplayer drawing game where two teams face off with a frantic final round. Grab your phone, tablet, or computer and draw & guess words faster than the other team to win!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Dunderbeck by RUSTLTD",
+      "url": "https://rustltd.itch.io/dunderbeck",
+      "category": "jogos",
+      "description": "Transform magical creatures into sausages in Dunderbeck, a frantic inventory-management RPG set in a fantasy Cincinnati.",
       "tags": [
         "geral",
         "jogos"
@@ -154,10 +259,37 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "ES-DE",
+      "url": "https://es-de.org/",
+      "category": "jogos",
+      "description": "ES-DE (EmulationStation Desktop Edition) is a gaming frontend for Linux, macOS, Windows and Android",
+      "tags": [
+        "android",
+        "geral",
+        "jogos",
+        "linux",
+        "web",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "FilmLink · The Daily Movie Connection Game",
+      "url": "https://www.filmlink.io/?utm_source=listdle",
+      "category": "jogos",
+      "description": "FilmLink is a free daily movie connection game. Connect two movies through their cast and crew, play past puzzles, or challenge a friend.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "FMHY (FONTE)",
       "url": "https://fmhy.net/gaming#download-games",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: FMHY (FONTE) (fmhy.net).",
+      "description": "Download Games, ROMs, Gaming Tools",
       "tags": [
         "jogos"
       ],
@@ -167,7 +299,7 @@
       "title": "FMHY DECOMPS (FONTE)",
       "url": "https://fmhy.net/gaming#decomps-ports",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: FMHY DECOMPS (FONTE) (fmhy.net).",
+      "description": "Download Games, ROMs, Gaming Tools",
       "tags": [
         "jogos"
       ],
@@ -177,7 +309,7 @@
       "title": "FMHY GAMING (FONTE)",
       "url": "https://fmhy.net/gaming",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: FMHY GAMING (FONTE) (fmhy.net).",
+      "description": "Download Games, ROMs, Gaming Tools",
       "tags": [
         "jogos"
       ],
@@ -187,9 +319,33 @@
       "title": "FONTE",
       "url": "https://fmhy.net/gaming#nintendo-roms",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: FONTE (fmhy.net).",
+      "description": "Download Games, ROMs, Gaming Tools",
       "tags": [
         "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Framed - The daily movie guessing game",
+      "url": "https://framed.wtf/",
+      "category": "jogos",
+      "description": "Guess the movie from 6 frames. Come back each day to see if you can guess the daily movie, or visit the archive to answer the days that you missed!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Free Online Games, No Download | Play Now!",
+      "url": "https://www.crazygames.com/",
+      "category": "jogos",
+      "description": "4,500+ Free Online Games With New Ones Added Every Day. No Download Needed, Just Click And Play Instantly On CrazyGames.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -217,17 +373,7 @@
       "title": "GameBounty",
       "url": "https://gamebounty.world/pt",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: GameBounty (gamebounty.world).",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "gamedle.wtf",
-      "url": "https://www.gamedle.wtf/classic?lang=pt",
-      "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em gamedle.wtf.",
+      "description": "Free pre-installed PC games with direct downloads. Every game is kept at its latest build, includes all DLC, and is ready to play after extracting. New releases daily.",
       "tags": [
         "jogos"
       ],
@@ -237,49 +383,100 @@
       "title": "GameStatus",
       "url": "https://gamestatus.info/en",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: GameStatus (gamestatus.info).",
+      "description": "Don",
       "tags": [
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "globle-game.com",
+      "title": "Gidd.io - Gaming Lobby",
+      "url": "https://play.gidd.io/r?u=M8GT5G",
+      "category": "jogos",
+      "description": "Gaming Room with social multiplayer games. Play Capitalista, Crazy Eights, GeoClash, Categories and Yatzy.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Globle",
       "url": "https://globle-game.com/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em globle-game.com.",
+      "description": "Use your geography knowledge to figure out the mystery country in as few guesses as possible!",
       "tags": [
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "greatest.games",
-      "url": "https://greatest.games/g/chroma?utm_source=listdle",
-      "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em greatest.games.",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "guessthe.game",
+      "title": "GuessThe.Game - Your daily video game guessing puzzle!",
       "url": "https://guessthe.game/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em guessthe.game.",
+      "description": "Try to name the game shown in the screenshots in 6 guesses or less!",
+      "tags": [
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Headlines | Guess the Year | Daily History Game",
+      "url": "https://www.headlines.games/?utm_source=listdle",
+      "category": "jogos",
+      "description": "A daily history game in the Wordle format: read five headlines about real events and guess the year each happened. Same five for everyone. Free, no sign-up.",
       "tags": [
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "headlines.games",
-      "url": "https://www.headlines.games/?utm_source=listdle",
+      "title": "Home",
+      "url": "https://emuready.com/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em headlines.games.",
+      "description": "Discover game compatibility reports for thousands of games across various emulators and devices. Find the perfect settings for your favorite games.",
       "tags": [
-        "jogos"
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Home",
+      "url": "https://emuready.com",
+      "category": "jogos",
+      "description": "Discover game compatibility reports for thousands of games across various emulators and devices. Find the perfect settings for your favorite games.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Home | GTA GeoGuesser",
+      "url": "https://gta-geoguesser.com/",
+      "category": "jogos",
+      "description": "For people that know the GTA World better than the Real World - A free game in which you are dropped into a random location on the GTA 5 map and must figure out your location using screenshots from the game!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Hop Connect — Daily Word Connection Game",
+      "url": "https://playhopconnect.com/",
+      "category": "jogos",
+      "description": "New word challenge every day. Connect two completely unrelated words in as few steps as possible.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -490,54 +687,34 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "itch.io",
-      "url": "https://itch.io/c/5636515/browser",
+      "title": "Jogue Sudoku Gratuitamente Agora!",
+      "url": "https://sudoku.com/pt",
       "category": "jogos",
-      "description": "Jogo ou coleção indie no itch.io (itch.io).",
+      "description": "Jogue Sudoku online do nível Fácil ao Especialista em Sudoku.com. O nosso sudoku online é compatível com todos os navegadores e com todos os tipos comuns de dispositivos móveis. Selecione um puzzle por dificuldade e desfrute do jogo!",
       "tags": [
-        "ferramentas-e-utilidades",
+        "geral",
         "jogos",
         "web"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "itch.io",
-      "url": "https://itch.io/c/2544353/marcbuttercheeses-collection",
+      "title": "JUMP MAN CLUB TRADUÇÕES",
+      "url": "https://www.jumpmanclubbrasil.com.br/",
       "category": "jogos",
-      "description": "Jogo ou coleção indie no itch.io (itch.io).",
+      "description": "Somos a equipe JumpManClub Brasil, um grupo independente de tradução de games! Traduzimos pra PT-BR jogos que nativamente não têm idioma PT-BR, de fã pra fã!",
       "tags": [
         "geral",
-        "jogos"
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "itch.io",
-      "url": "https://itch.io/games/free/platform-web",
-      "category": "jogos",
-      "description": "Jogo ou coleção indie no itch.io (itch.io).",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "kenforest.itch.io",
+      "title": "Liminal Gallery by kenforest",
       "url": "https://kenforest.itch.io/liminal-gallery",
       "category": "jogos",
-      "description": "Jogo ou coleção indie no itch.io (kenforest.itch.io).",
-      "tags": [
-        "geral",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "lessgames.com",
-      "url": "https://lessgames.com/moreless?utm_source=listdle",
-      "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em lessgames.com.",
+      "description": "Gallery where pictures become reality",
       "tags": [
         "geral",
         "jogos"
@@ -548,17 +725,41 @@
       "title": "LOL ROMS",
       "url": "https://lolroms.com/Arcade/MAME%20289",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: LOL ROMS (lolroms.com).",
+      "description": "Retro ROMs",
       "tags": [
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "lostgamer.io",
+      "title": "Lostgamer - Guess Where You Are in Your Favourite Games",
       "url": "https://lostgamer.io/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em lostgamer.io.",
+      "description": "A GeoGuessr-style game for video games: get dropped into Fortnite, Genshin Impact, Grand Theft Auto V and more, then guess where you are on the map. Free, with daily challenges, duels and interactive maps.",
+      "tags": [
+        "geral",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "MapTap.gg - Daily Geography Game",
+      "url": "https://maptap.gg/?utm_source=listdle",
+      "category": "jogos",
+      "description": "Play MapTap - the daily geography game! Find 5 world locations on a 3D globe with historical stories. Free browser-based daily game for geography lovers.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "marcbuttercheese's Collection - Collection by marcbuttercheese - itch.io",
+      "url": "https://itch.io/c/2544353/marcbuttercheeses-collection",
+      "category": "jogos",
+      "description": "Jogo ou coleção indie no itch.io (itch.io).",
       "tags": [
         "geral",
         "jogos"
@@ -566,20 +767,57 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Myrient",
-      "url": "https://myrient.erista.me/",
+      "title": "More/less",
+      "url": "https://lessgames.com/moreless?utm_source=listdle",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: Myrient (myrient.erista.me).",
+      "description": "Which is higher, which is lower. Don't over think it.",
       "tags": [
+        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "nerdlegame.com",
+      "title": "Movie Grid",
+      "url": "https://moviegrid.io/",
+      "category": "jogos",
+      "description": "How well do you know movies? Movie Grid is a daily trivia game where you use the clues to pick a movie for each spot on the grid. Come back every day for a new puzzle!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Myrient",
+      "url": "https://myrient.erista.me/",
+      "category": "jogos",
+      "description": "Experience an unmatched video game archive with fast downloads and no ads.",
+      "tags": [
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "NERD MALDITO",
+      "url": "https://www.nerdmaldito.com/search/label/Recompila%C3%A7%C3%B5es?&max-results=5",
+      "category": "jogos",
+      "description": "Blog de videogames à moda antiga! Jogos indie, retro, terror analógico, além de filmes, séries, histórias em quadrinhos e cultura pop em geral.",
+      "tags": [
+        "geral",
+        "jogos",
+        "linux",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Nerdle - the daily numbers game",
       "url": "https://nerdlegame.com/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em nerdlegame.com.",
+      "description": "Nerdle - guess the solution in 6 tries - try classic, mini, speed and pro",
       "tags": [
         "geral",
         "jogos"
@@ -597,32 +835,16 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "nytimes.com",
-      "url": "https://www.nytimes.com/games/connections",
+      "title": "noclip",
+      "url": "https://noclip.website/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em nytimes.com.",
+      "description": "A digital museum of video game levels",
       "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "nytimes.com",
-      "url": "https://www.nytimes.com/games/strands",
-      "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em nytimes.com.",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "nytimes.com",
-      "url": "https://www.nytimes.com/games/wordle/index.html",
-      "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em nytimes.com.",
-      "tags": [
-        "jogos"
+        "automacao",
+        "geral",
+        "jogos",
+        "video",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -630,19 +852,56 @@
       "title": "OpenTTD",
       "url": "http://www.openttd.org/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: OpenTTD (openttd.org).",
+      "description": "An open source simulator based on the classic game Transport Tycoon Deluxe. It attempts to mimic the original game as closely as possible while extending it with new features.",
+      "tags": [
+        "jogos",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Plot-hole: The Movie Wordle | Daily Movie Guessing Game",
+      "url": "https://www.plot-hole.com/?utm_source=listdle",
+      "category": "jogos",
+      "description": "Plot-hole is the movie Wordle — a free daily movie guessing game. Five clues go from vague to obvious. Guess the film, score points, build a streak. A new puzzle every day, no sign-up needed.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "PO.B.R.E - Portal Brasileiro de Romhacking e Emulação - Traduções",
+      "url": "https://romhackers.org/traducoes/",
+      "category": "jogos",
+      "description": "Portal Brasileiro de Romhacking e Emulação",
       "tags": [
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "PO.B.R.E",
-      "url": "https://romhackers.org/traducoes/",
+      "title": "Pokedle — A Visual Pokémon Wordle Game",
+      "url": "https://pokedle.com/classic",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: PO.B.R.E (romhackers.org).",
+      "description": "Daily Pokémon guessing game. Identify hidden Pokémon by silhouette, stats, flavor text, or zoomed-in image. Free unlimited modes and 1v1 versus.",
       "tags": [
-        "jogos"
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Rankdle - The daily Guess the Rank Game",
+      "url": "https://rankdle.com/",
+      "category": "jogos",
+      "description": "Guess the Rank or Guess the Elo for League of Legends, Chess, Valorant, Apex Legends, CS:GO, Rocket League, Overwatch 2 and more! Come back everyday for brand new clips and highlights!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -650,7 +909,7 @@
       "title": "RECOMENDAÇÃO DE ROMS (FONTE)",
       "url": "https://fmhy.net/gaming#emulation-roms",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: RECOMENDAÇÃO DE ROMS (FONTE) (fmhy.net).",
+      "description": "Download Games, ROMs, Gaming Tools",
       "tags": [
         "jogos"
       ],
@@ -660,20 +919,60 @@
       "title": "RomHackingBR",
       "url": "https://www.romhacking.net.br/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: RomHackingBR (romhacking.net.br).",
+      "description": "Fórum Unificado de Romhacking e Tradução - Índice",
       "tags": [
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "rustltd.itch.io",
-      "url": "https://rustltd.itch.io/dunderbeck",
+      "title": "Sampledle - The Daily Sample Game",
+      "url": "https://www.sampledle.com/?utm_source=listdle",
       "category": "jogos",
-      "description": "Jogo ou coleção indie no itch.io (rustltd.itch.io).",
+      "description": "Guess the hit song from its samples. A daily music puzzle for crate diggers and music fans.",
+      "tags": [
+        "audio",
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Shooterspool | Realistic Billiards Simulator for PC",
+      "url": "https://www.shooterspool.net/",
+      "category": "jogos",
+      "description": "Shooterspool is a realistic billiards simulator for Windows PC. Play Pool, Snooker and Carom online, join tournaments and improve your game.",
       "tags": [
         "geral",
-        "jogos"
+        "jogos",
+        "web",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Sketchful.io - Multiplayer Drawing and Guessing Pictionary Game",
+      "url": "https://sketchful.io/",
+      "category": "jogos",
+      "description": "Sketchful.io is a free online drawing and guessing game. Play pictionary with anyone in the world! Be the fastest to guess and earn the most points to win!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "SongToSong | Daily Music Connection Puzzle Game",
+      "url": "https://songtosong.app/?utm_source=listdle",
+      "category": "jogos",
+      "description": "SongToSong is the ultimate daily music game. Connect two artists through their collaborations in as few steps as possible. A fun daily puzzle for music fans.",
+      "tags": [
+        "audio",
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -688,10 +987,35 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "steam.tools",
+      "title": "Spotle Movies",
+      "url": "https://spotle.movie/?utm_source=listdle",
+      "category": "jogos",
+      "description": "Play Spotle Movies, the daily movie guessing game. Guess the movie in 10 tries!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Spotle: Music Wordle Game",
+      "url": "https://spotle.io/?utm_source=listdle",
+      "category": "jogos",
+      "description": "Play Spotle, the daily music artist guessing game. Guess the artist in 10 tries!",
+      "tags": [
+        "audio",
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Steam Emoticons Gallery & Color Search — steam.tools",
       "url": "https://steam.tools/emoticons/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em steam.tools.",
+      "description": "Browse, search, and filter thousands of Steam emoticons by color, hue, brightness, market price, and owned status.",
       "tags": [
         "design",
         "jogos"
@@ -702,7 +1026,7 @@
       "title": "SteamRIP",
       "url": "https://steamrip.com/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: SteamRIP (steamrip.com).",
+      "description": "Get Pre-installed Steam Games with direct download link - SteamRiP let you access all gaming genre for free with latest Updates & Multiplayer",
       "tags": [
         "jogos"
       ],
@@ -712,9 +1036,56 @@
       "title": "SteamUnderground",
       "url": "https://steamunderground.net/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: SteamUnderground (steamunderground.net).",
+      "description": "Get Top Trending PC games, reviews and DLCs with direct download and torrent links from SteamUnderground for free",
       "tags": [
         "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Strands: Uncover Words. — The New York Times",
+      "url": "https://www.nytimes.com/games/strands",
+      "category": "jogos",
+      "description": "Find hidden words and uncover the day’s theme.",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "TagPro Capture the Flag",
+      "url": "https://tagpro.koalabeast.com/",
+      "category": "jogos",
+      "description": "TagPro is a free-to-play online multiplayer capture the flag video game with servers in North America, Europe, and Australia that runs through all mainstream browsers!",
+      "tags": [
+        "geral",
+        "jogos",
+        "video",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "term.ooo",
+      "url": "https://term.ooo/",
+      "category": "jogos",
+      "description": "Jogo de palavras",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "TETR.IO",
+      "url": "https://tetr.io/",
+      "category": "jogos",
+      "description": "Play TETR.IO, the free-to-win online stacker game in the same genre as Tetris. Face off against the world in multiplayer, or claim a spot on the leaderboards!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -722,9 +1093,58 @@
       "title": "THE GAME EMPORIUM",
       "url": "https://thegamingemporium.com/categories/decompilations-recompilations/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: THE GAME EMPORIUM (thegamingemporium.com).",
+      "description": "Explore video game decompilations, static recompilations and projects that bring classic games to new platforms.",
       "tags": [
-        "jogos"
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "TimeGuessr",
+      "url": "https://timeguessr.com/",
+      "category": "jogos",
+      "description": "TimeGuessr - the game that tests both your geography and history knowledge. Guess where and when historic photos were taken.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Tough Love Arena",
+      "url": "https://toughlovearena.com/",
+      "category": "jogos",
+      "description": "Tough Love Arena is a web-based, indie fighting game with rollback netcode that",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "travle",
+      "url": "https://travle.earth/",
+      "category": "jogos",
+      "description": "Travle: A daily game, get between countries in as few guesses as possible!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Unlimited Tiles - Free Tiles Game",
+      "url": "https://www.unlimited-tiles.com/",
+      "category": "jogos",
+      "description": "Play Unlimited Tiles, a free tile game online. Match tiles that share a part, build the longest combo and enjoy calming tile games. No sign-up.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -739,13 +1159,60 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "WasThatBefore - Daily Timeline Game",
+      "url": "https://www.wasthatbefore.com/",
+      "category": "jogos",
+      "description": "5 historical events. Put them in order. Most people get it wrong. A free daily timeline puzzle.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Wordle — The New York Times",
+      "url": "https://www.nytimes.com/games/wordle/index.html",
+      "category": "jogos",
+      "description": "Guess the hidden word in 6 tries. A new puzzle is available each day.",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "WorldGuessr - Play GeoGuessr for free",
+      "url": "https://www.worldguessr.com/",
+      "category": "jogos",
+      "description": "Free Geoguessr alternative with unlimited rounds and fun multiplayer modes. Discover new places and learn geography in this game.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Worldle - Guess the Country",
+      "url": "https://worldle.teuteuf.fr/?utm_source=listdle",
+      "category": "jogos",
+      "description": "A daily geography game where you guess the country from its shape and get clues with every attempt. Play daily or explore the archive.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "ZEIGAMES",
       "url": "https://zeigames.com/",
       "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos: ZEIGAMES (zeigames.com).",
+      "description": "Download the latest PC games from ZeiGames with fast direct links, pre-installed editions, online multiplayer support, and regular updates.",
       "tags": [
         "geral",
-        "jogos"
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     }

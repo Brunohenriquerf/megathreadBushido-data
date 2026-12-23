@@ -20,7 +20,7 @@
       "title": "`DeepSeek`",
       "url": "https://lmstudio.ai/models/deepseek-r1",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: `DeepSeek` (lmstudio.ai).",
+      "description": "Distilled version of the DeepSeek-R1-0528 model, created by continuing the post-training process on the Qwen3 8B Base model using Chain-of-Thought (CoT) from DeepSeek-R1-0528.",
       "tags": [
         "ia",
         "inteligencia-artificial",
@@ -32,7 +32,7 @@
       "title": "`Gemma3`",
       "url": "https://lmstudio.ai/models/gemma-3n",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: `Gemma3` (lmstudio.ai).",
+      "description": "Gemma 3n is a generative AI model optimized for use in everyday devices, such as phones, laptops, and tablets.",
       "tags": [
         "ia",
         "inteligencia-artificial",
@@ -44,7 +44,7 @@
       "title": "`gpt-oss`",
       "url": "https://lmstudio.ai/models/gpt-oss",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: `gpt-oss` (lmstudio.ai).",
+      "description": "OpenAI's first open source LLM. Comes in 2 sizes: 20B and 120B. Supports configurable reasoning effort (low, medium, high). Trained for tool use. Apache 2.0 licensed.",
       "tags": [
         "ia",
         "inteligencia-artificial",
@@ -57,7 +57,7 @@
       "title": "`Qwen3`",
       "url": "https://lmstudio.ai/models/qwen3",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: `Qwen3` (lmstudio.ai).",
+      "description": "The latest version of the Qwen3 model family, featuring 4B, 30B, and 235B dense and MoE models, both thinking and non-thinking variants.",
       "tags": [
         "ia",
         "inteligencia-artificial",
@@ -69,7 +69,7 @@
       "title": "A Jellyfin Plugin",
       "url": "https://github.com/IAmParadox27/jellyfin-plugin-media-bar",
       "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: IAmParadox27/jellyfin-plugin-media-bar.",
+      "description": "A Jellyfin Featured Content Bar to show off your media collection - IAmParadox27/jellyfin-plugin-media-bar",
       "tags": [
         "desenvolvimento",
         "extensao",
@@ -83,75 +83,54 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "aimtrainer.io",
-      "url": "https://aimtrainer.io/",
+      "title": "Contexto",
+      "url": "https://contexto.me/",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em aimtrainer.io.",
-      "tags": [
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "cardsagainsthumanity.com",
-      "url": "https://www.cardsagainsthumanity.com/",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em cardsagainsthumanity.com.",
+      "description": "Can you guess the secret word with the help of AI? At each guess it will tell you how close you are to the answer.",
       "tags": [
         "geral",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "CS.RIN.RU GUIDE",
-      "url": "https://gitlab.com/ZediAlreadyTaken/guides/-/blob/main/rin-guide.md",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: CS.RIN.RU GUIDE (gitlab.com).",
-      "tags": [
-        "desenvolvimento",
-        "design",
         "ia",
         "inteligencia-artificial",
-        "tutorial"
+        "web"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "dailydozentrivia.com",
-      "url": "https://dailydozentrivia.com/",
+      "title": "Daily Games",
+      "url": "https://playdaily.org/?utm_source=listdle",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em dailydozentrivia.com.",
+      "description": "Free daily games in your browser, with no download or sign-up. A new challenge waits every day, and you can keep playing for as long as you like.",
       "tags": [
         "geral",
         "ia",
-        "inteligencia-artificial"
+        "inteligencia-artificial",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "dailyjig.com",
-      "url": "https://dailyjig.com/?utm_source=listdle",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em dailyjig.com.",
-      "tags": [
-        "geral",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "dailyunfold.com",
+      "title": "Daily Unfold — Paper Folding Puzzle",
       "url": "https://www.dailyunfold.com/?utm_source=listdle",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em dailyunfold.com.",
+      "description": "A free daily puzzle game like Wordle for spatial reasoning. Paper is folded and hole-punched — predict where all the holes appear when unfolded. 3 new puzzles every day: easy, medium, and hard.",
       "tags": [
         "geral",
         "ia",
-        "inteligencia-artificial"
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "DAILYJIG | A list of all the daily games like Wordle",
+      "url": "https://dailyjig.com/?utm_source=listdle",
+      "category": "inteligencia-artificial",
+      "description": "Find your next daily game. Explore word games, geography, trivia and logic puzzles, or play DAILYJIG originals: Critz, Capybas, Memory and Jigsaw.",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -159,7 +138,7 @@
       "title": "DevilutionX",
       "url": "https://github.com/diasurgical/devilutionx",
       "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: diasurgical/devilutionx.",
+      "description": "Diablo build for modern operating systems. Contribute to diasurgical/DevilutionX development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -172,10 +151,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "dialed.gg",
+      "title": "Dialed.gg: Free Memory Games",
       "url": "https://dialed.gg/?utm_source=listdle",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em dialed.gg.",
+      "description": "How good is your memory? Seven free games put it to the test: Color, Color-Toon, Sound, Time, Shape, Pattern, and Tempo. Daily challenges, head-to-head battles, no downloads.",
       "tags": [
         "geral",
         "ia",
@@ -187,12 +166,39 @@
       "title": "FBNEO ROMS",
       "url": "https://archive.org/details/fbneo_1003_bestset",
       "category": "inteligencia-artificial",
-      "description": "Acervo digital no Internet Archive: FBNEO ROMS.",
+      "description": "ABOUT This is a hand-curated set containing the best (in my opinion) 550 FBNeo Arcade games based on the FBNEO 1.0.0.3 romset. All games in this set are...",
       "tags": [
         "ia",
         "inteligencia-artificial",
         "jogos",
         "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Free AI Background Remover | NoBG.space",
+      "url": "https://nobg.space/",
+      "category": "inteligencia-artificial",
+      "description": "Remove image backgrounds for free in your browser. No uploads, no account, and no loss in image quality. Download transparent PNGs in seconds.",
+      "tags": [
+        "automacao",
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Free Aim Trainer for FPS Games - Aim Trainer",
+      "url": "https://aimtrainer.io/",
+      "category": "inteligencia-artificial",
+      "description": "Sharpen your aim, reflexes, and focus with free browser-based training games and tests for FPS players.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -206,6 +212,634 @@
         "ia",
         "inteligencia-artificial",
         "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - 78/xiaozhi-esp32: An MCP-based chatbot | 一个基于MCP的聊天机器人 · GitHub",
+      "url": "https://github.com/78/xiaozhi-esp32",
+      "category": "inteligencia-artificial",
+      "description": "An MCP-based chatbot | 一个基于MCP的聊天机器人. Contribute to 78/xiaozhi-esp32 development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - ai-job-search-dev/ai-job-search: The job search that runs on your machine. AI job application framework built o",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "category": "inteligencia-artificial",
+      "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it. - ai-job-search-dev/ai-job-search",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/screenpipe: YC (S26) | AI that knows what you've seen, said, or heard. Records everything you do, say, ",
+      "url": "https://github.com/alazter/screenpipe",
+      "category": "inteligencia-artificial",
+      "description": "YC (S26) | AI that knows what you've seen, said, or heard. Records everything you do, say, hear 24/7, local, private, secure. Connect to OpenClaw, Hermes agent and 100+ apps - alazter/screenpipe",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Alishahryar1/free-claude-code: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "category": "inteligencia-artificial",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model...",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - chidiwilliams/buzz: Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI'",
+      "url": "https://github.com/chidiwilliams/buzz",
+      "category": "inteligencia-artificial",
+      "description": "Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. - chidiwilliams/buzz",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - codexu/note-gen: Capture first. Organize later. A local-first Markdown app that turns scattered records into cl",
+      "url": "https://github.com/codexu/note-gen",
+      "category": "inteligencia-artificial",
+      "description": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI. - codexu/note-gen",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - cranebeaker/coop-anything: Co-op Anything: point your AI agent at any single-player game and play it with frien",
+      "url": "https://github.com/cranebeaker/coop-anything",
+      "category": "inteligencia-artificial",
+      "description": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns. - cranebeaker/coop-anything",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - dani-garcia/vaultwarden: Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "category": "inteligencia-artificial",
+      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs - dani-garcia/vaultwarden",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - deepseek-ai/Janus: Janus-Series: Unified Multimodal Understanding and Generation Models · GitHub",
+      "url": "https://github.com/deepseek-ai/Janus",
+      "category": "inteligencia-artificial",
+      "description": "Janus-Series: Unified Multimodal Understanding and Generation Models - deepseek-ai/Janus",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is th",
+      "url": "https://github.com/dietrichgebert/ponytail",
+      "category": "inteligencia-artificial",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. - DietrichGebert/ponytail",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Donchitos/Claude-Code-Game-Studios: Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow sk",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "category": "inteligencia-artificial",
+      "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy. - Donchitos/Claude-Code-Game-Studios",
+      "tags": [
+        "automacao",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - faisalkindi/CrimsonDesert-UltimateModsManager: Crimson Desert Ultimate Mods Manager — Delta-based PAZ/PAMT patc",
+      "url": "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
+      "category": "inteligencia-artificial",
+      "description": "Crimson Desert Ultimate Mods Manager — Delta-based PAZ/PAMT patching, script mod support, conflict detection, drag-and-drop import - faisalkindi/CrimsonDesert-UltimateModsManager",
+      "tags": [
+        "automacao",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - faisalkindi/DLSS5oneclick: One-click setup of the leaked DLSS 5 neural-rendering build for any DX11/DX12 game o",
+      "url": "https://github.com/faisalkindi/DLSS5oneclick",
+      "category": "inteligencia-artificial",
+      "description": "One-click setup of the leaked DLSS 5 neural-rendering build for any DX11/DX12 game on RTX 20–50, with or without DLSS. ReShade + RenoDX add-on (or OptiScaler engine); DLSS5-Feeder + LumeniteFX for games without DLSS; dlss5-bridge for DX1...",
+      "tags": [
+        "automacao",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - h4ckf0r0day/obscura: The headless browser for AI agents and web scraping · GitHub",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "category": "inteligencia-artificial",
+      "description": "The headless browser for AI agents and web scraping - h4ckf0r0day/obscura",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "video",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - henriquesebastiao/downtify: Download and listen to your music, playlists, and podcasts, along with album art an",
+      "url": "https://github.com/henriquesebastiao/downtify",
+      "category": "inteligencia-artificial",
+      "description": "Download and listen to your music, playlists, and podcasts, along with album art and metadata - henriquesebastiao/downtify",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - hugohe3/ppt-master: AI turns documents or topics into real, native PowerPoint decks—with native shapes, transit",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "category": "inteligencia-artificial",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by H...",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - jamiepine/voicebox: The open-source AI voice studio. Clone, dictate, create. · GitHub",
+      "url": "https://github.com/jamiepine/voicebox",
+      "category": "inteligencia-artificial",
+      "description": "The open-source AI voice studio. Clone, dictate, create. - jamiepine/voicebox",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - janhq/jan: Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. · GitHub",
+      "url": "https://github.com/janhq/jan",
+      "category": "inteligencia-artificial",
+      "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. - janhq/jan",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - JCodesMore/ai-website-cloner-template: Clone any website with one command using AI coding agents · GitHub",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "category": "inteligencia-artificial",
+      "description": "Clone any website with one command using AI coding agents - JCodesMore/ai-website-cloner-template",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - KenshiReclaimer/KenshiLib: Reconstruction of game structures and methods for Kenshi · GitHub",
+      "url": "https://github.com/KenshiReclaimer/KenshiLib",
+      "category": "inteligencia-artificial",
+      "description": "Reconstruction of game structures and methods for Kenshi - KenshiReclaimer/KenshiLib",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - lmstudio-ai/lmstudio-js: LM Studio TypeScript SDK · GitHub",
+      "url": "https://github.com/lmstudio-ai/lmstudio-js",
+      "category": "inteligencia-artificial",
+      "description": "LM Studio TypeScript SDK. Contribute to lmstudio-ai/lmstudio-js development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Mintplex-Labs/anything-llm: Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a ",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "category": "inteligencia-artificial",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience - GitHub - Mintplex-Labs/anything-llm: Stop renting your intelligence. Own it with AnythingLLM. Everything you need...",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - NousResearch/hermes-agent: The agent that grows with you · GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "inteligencia-artificial",
+      "description": "The agent that grows with you. Contribute to NousResearch/hermes-agent development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - NuvioMedia/NuvioDesktop: ⚠️ Beta Software - Testers Only · GitHub",
+      "url": "https://github.com/NuvioMedia/NuvioDesktop",
+      "category": "inteligencia-artificial",
+      "description": "⚠️ Beta Software - Testers Only. Contribute to NuvioMedia/NuvioDesktop development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - NuvioMedia/NuvioTV: Official Nuvio Android TV Repository · GitHub",
+      "url": "https://github.com/NuvioMedia/NuvioTV",
+      "category": "inteligencia-artificial",
+      "description": "Official Nuvio Android TV Repository. Contribute to NuvioMedia/NuvioTV development by creating an account on GitHub.",
+      "tags": [
+        "android",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - open-webui/open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) · GitHub",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "inteligencia-artificial",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...) - open-webui/open-webui",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision · GitHub",
+      "url": "https://github.com/openai/whisper",
+      "category": "inteligencia-artificial",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision - openai/whisper",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 · GitHub",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "inteligencia-artificial",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 - GitHub - openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - openinterpreter/openinterpreter: A coding agent for open models like Kimi K3.1 and GLM 5.3 · GitHub",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "category": "inteligencia-artificial",
+      "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3 - openinterpreter/openinterpreter",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - openobserve/openobserve: Open source observability platform for logs, metrics, traces, RUM (web, android, ios),",
+      "url": "https://github.com/openobserve/openobserve",
+      "category": "inteligencia-artificial",
+      "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch...",
+      "tags": [
+        "android",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "open-source",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Orbmu2k/nvidiaProfileInspector · GitHub",
+      "url": "https://github.com/Orbmu2k/nvidiaProfileInspector",
+      "category": "inteligencia-artificial",
+      "description": "Contribute to Orbmu2k/nvidiaProfileInspector development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - PaddlePaddle/PaddleOCR: Turn any PDF or image document into structured data for your AI. A powerful, lightweigh",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "category": "inteligencia-artificial",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. - PaddlePaddle/PaddleOCR",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - pinokiocomputer/pinokio: AI Browser · GitHub",
+      "url": "https://github.com/pinokiocomputer/pinokio",
+      "category": "inteligencia-artificial",
+      "description": "AI Browser. Contribute to pinokiocomputer/pinokio development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - piratarialink/megathread_pirata: Esta megathread tem como objetivo atuar como uma valiosa fonte para explorar u",
+      "url": "https://github.com/piratarialink/megathread_pirata",
+      "category": "inteligencia-artificial",
+      "description": "Esta megathread tem como objetivo atuar como uma valiosa fonte para explorar uma ampla gama de recursos excepcionais, incluindo sites, aplicativos, ferramentas, etc. - piratarialink/megathread_pirata",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - QuiverLauncher/quiver-launcher: A modern launcher for downloading, installing, and running apps from GitHub and",
+      "url": "https://github.com/tgeorgiadis/quiver-launcher",
+      "category": "inteligencia-artificial",
+      "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering. - QuiverLauncher/quiver-launcher",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - QwenLM/Qwen-Agent: Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code",
+      "url": "https://github.com/QwenLM/Qwen-Agent",
+      "category": "inteligencia-artificial",
+      "description": "Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc. - QwenLM/Qwen-Agent",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - QwenLM/Qwen3-Omni: Qwen3-omni is a natively end-to-end, omni-modal LLM developed by the Qwen team at Alibaba Gr",
+      "url": "https://github.com/QwenLM/Qwen3-Omni",
+      "category": "inteligencia-artificial",
+      "description": "Qwen3-omni is a natively end-to-end, omni-modal LLM developed by the Qwen team at Alibaba Group, capable of understanding text, audio, images, and video, as well as generating speech in real time. - QwenLM/Qwen3-Omni",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - saimuelbr/saimuel-nuvio-repo: Primeiro Repositório Brasiliero do Nuvio · GitHub",
+      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo",
+      "category": "inteligencia-artificial",
+      "description": "Primeiro Repositório Brasiliero do Nuvio. Contribute to saimuelbr/saimuel-nuvio-repo development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - saimuelbr/saimuel-nuvio-repo: Primeiro Repositório Brasiliero do Nuvio · GitHub",
+      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
+      "category": "inteligencia-artificial",
+      "description": "Primeiro Repositório Brasiliero do Nuvio. Contribute to saimuelbr/saimuel-nuvio-repo development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Sebastrion/awesome-unofficial-pc-ports: A curated list of awesome unoffical PC Ports. · GitHub",
+      "url": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
+      "category": "inteligencia-artificial",
+      "description": "A curated list of awesome unoffical PC Ports. Contribute to Sebastrion/awesome-unofficial-pc-ports development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - siamekanto19/rivlet · GitHub",
+      "url": "https://github.com/siamekanto19/rivlet",
+      "category": "inteligencia-artificial",
+      "description": "Contribute to siamekanto19/rivlet development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - SigNoz/signoz: SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI",
+      "url": "https://github.com/SigNoz/signoz",
+      "category": "inteligencia-artificial",
+      "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combin...",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - trycompai/crm: Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM. · GitHub",
+      "url": "https://github.com/trycompai/crm",
+      "category": "inteligencia-artificial",
+      "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM. - trycompai/crm",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Viren070/AIOStreams: AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, ",
+      "url": "https://github.com/Viren070/AIOStreams",
+      "category": "inteligencia-artificial",
+      "description": "AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in Stremio or in its own apps for every screen. - Viren070/AIOStreams",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Zagitta/gpu-unlock: Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 ",
+      "url": "https://github.com/Zagitta/gpu-unlock",
+      "category": "inteligencia-artificial",
+      "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput - Zagitta/gpu-unlock",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Home - Cards Against Humanity",
+      "url": "https://www.cardsagainsthumanity.com/",
+      "category": "inteligencia-artificial",
+      "description": "Cards Against Humanity is a party game for horrible people.",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -415,406 +1049,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/78/xiaozhi-esp32",
-      "url": "https://github.com/78/xiaozhi-esp32",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: 78/xiaozhi-esp32.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: Alishahryar1/free-claude-code.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/chidiwilliams/buzz",
-      "url": "https://github.com/chidiwilliams/buzz",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: chidiwilliams/buzz.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/dani-garcia/vaultwarden",
-      "url": "https://github.com/dani-garcia/vaultwarden",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: dani-garcia/vaultwarden.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/deepseek-ai/Janus",
-      "url": "https://github.com/deepseek-ai/Janus",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: deepseek-ai/Janus.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/dietrichgebert/ponytail",
-      "url": "https://github.com/dietrichgebert/ponytail",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: dietrichgebert/ponytail.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: Donchitos/Claude-Code-Game-Studios.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
-      "url": "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: faisalkindi/CrimsonDesert-UltimateModsManager.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/faisalkindi/DLSS5oneclick",
-      "url": "https://github.com/faisalkindi/DLSS5oneclick",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: faisalkindi/DLSS5oneclick.",
-      "tags": [
-        "automacao",
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/henriquesebastiao/downtify",
-      "url": "https://github.com/henriquesebastiao/downtify",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: henriquesebastiao/downtify.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/JCodesMore/ai-website-cloner-template",
-      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: JCodesMore/ai-website-cloner-template.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/KenshiReclaimer/KenshiLib",
-      "url": "https://github.com/KenshiReclaimer/KenshiLib",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: KenshiReclaimer/KenshiLib.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/lmstudio-ai/lmstudio-js",
-      "url": "https://github.com/lmstudio-ai/lmstudio-js",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: lmstudio-ai/lmstudio-js.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/MadsLorentzen/ai-job-search",
-      "url": "https://github.com/MadsLorentzen/ai-job-search",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: MadsLorentzen/ai-job-search.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Mintplex-Labs/anything-llm",
-      "url": "https://github.com/Mintplex-Labs/anything-llm",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: Mintplex-Labs/anything-llm.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: NousResearch/hermes-agent.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/NuvioMedia/NuvioDesktop",
-      "url": "https://github.com/NuvioMedia/NuvioDesktop",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: NuvioMedia/NuvioDesktop.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/NuvioMedia/NuvioTV",
-      "url": "https://github.com/NuvioMedia/NuvioTV",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: NuvioMedia/NuvioTV.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/openai/whisper",
-      "url": "https://github.com/openai/whisper",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: openai/whisper.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Orbmu2k/nvidiaProfileInspector",
-      "url": "https://github.com/Orbmu2k/nvidiaProfileInspector",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: Orbmu2k/nvidiaProfileInspector.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/piratarialink/megathread_pirata",
-      "url": "https://github.com/piratarialink/megathread_pirata",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: piratarialink/megathread_pirata.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
-      "url": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: qbittorrent/search-plugins.",
-      "tags": [
-        "desenvolvimento",
-        "extensao",
-        "github",
-        "ia",
-        "inteligencia-artificial",
-        "linux",
-        "plugin",
-        "seguranca-e-privacidade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/QwenLM/Qwen-Agent",
-      "url": "https://github.com/QwenLM/Qwen-Agent",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: QwenLM/Qwen-Agent.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/saimuelbr/saimuel-nuvio-repo",
-      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: saimuelbr/saimuel-nuvio-repo.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
-      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: saimuelbr/saimuel-nuvio-repo.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
-      "url": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: Sebastrion/awesome-unofficial-pc-ports.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/siamekanto19/rivlet",
-      "url": "https://github.com/siamekanto19/rivlet",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: siamekanto19/rivlet.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/tgeorgiadis/quiver-launcher",
-      "url": "https://github.com/tgeorgiadis/quiver-launcher",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: tgeorgiadis/quiver-launcher.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/trycompai/crm",
-      "url": "https://github.com/trycompai/crm",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: trycompai/crm.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Viren070/AIOStreams",
-      "url": "https://github.com/Viren070/AIOStreams",
-      "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: Viren070/AIOStreams.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://gmt-max.info/",
       "url": "https://gmt-max.info/",
       "category": "inteligencia-artificial",
@@ -909,17 +1143,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://lmstudio.ai/",
-      "url": "https://lmstudio.ai/",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em lmstudio.ai.",
-      "tags": [
-        "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://magnetbr.flixbr.online/",
       "url": "https://magnetbr.flixbr.online/",
       "category": "inteligencia-artificial",
@@ -961,20 +1184,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://nobg.space/",
-      "url": "https://nobg.space/",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta web gratuita que remove o fundo de imagens diretamente\n no navegador com IA local (100% no client-side sem enviar dados a servidores).",
-      "tags": [
-        "automacao",
-        "design",
-        "ia",
-        "inteligencia-artificial",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://nswgf.com/",
       "url": "https://nswgf.com/",
       "category": "inteligencia-artificial",
@@ -1009,17 +1218,6 @@
         "ia",
         "inteligencia-artificial",
         "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://openclaw.ai/",
-      "url": "https://openclaw.ai/",
-      "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em openclaw.ai.",
-      "tags": [
-        "ia",
-        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -1630,10 +1828,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "instagram.com",
+      "title": "Liga De Ortodontia UMC (@ligaortodontiaumc) • Instagram photos and videos",
       "url": "https://www.instagram.com/ligaortodontiaumc/",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em instagram.com.",
+      "description": "518 Followers, 332 Following, 97 Posts - See Instagram photos and videos from Liga De Ortodontia UMC (@ligaortodontiaumc)",
       "tags": [
         "geral",
         "ia",
@@ -1642,7 +1840,19 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "lockbuilder.io",
+      "title": "LM Studio Bionic - Agent for Work and Code",
+      "url": "https://lmstudio.ai/",
+      "category": "inteligencia-artificial",
+      "description": "Bionic is LM Studio's agent for work and code. Create documents, slides, PDFs, and software with local or frontier open models.",
+      "tags": [
+        "desenvolvimento",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Lock Builder",
       "url": "https://lockbuilder.io/?c=%5B%27MWd6DWsr5qsr5U%5fW%28JApointsJI%5B%5B0-bTLTL1b1b15L1cb2b2cc999-Y956CPFPY086V45jV6Y894CQFQFfY832CfjCRFR%2a0SS%2a1SSGRlCRBO68CfGfGQBO06CQlV6ZO4V45GPZ044CPZC2999N2X2X2N2N1X1X1N1NT-GT-%2a1--%5DKJApinHeightJI6%29atA%29%27%5fk5Eg7agA%29%27~Mk5Es6Dtm5DWd8qd9U%5D%2aK%5B-%2C0A%5C%27B%2a0.C-.DU~MEA%2CAF%2a0CG%2a1CI%5C%21J%5C%5CK%5D%2CL-B1CM%5BAN-ZCO91P8009Q8834R9565S%2C1T0501UA%5D%27VC84Wk6EX5-GYB0ZB9%5f~%28ApIMaAKAmIAb-Fc5L2fOOjY925lZ075qDk7E%01qljfcba%5fZYXWVUTSRQPONMLKJIGFEDCBA-%2a%5f",
       "category": "inteligencia-artificial",
       "description": "Ferramenta ou recurso de inteligência artificial disponível em lockbuilder.io.",
@@ -1659,7 +1869,7 @@
       "title": "MODS PARA ROMS DE SWITCH",
       "url": "https://github.com/theboy181/switch-ptchtxt-mods/tree/main/ARMS",
       "category": "inteligencia-artificial",
-      "description": "Projeto no GitHub: theboy181/switch-ptchtxt-mods.",
+      "description": "Contribute to theboy181/switch-ptchtxt-mods development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -1670,14 +1880,41 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Nous Research",
+      "url": "https://nousresearch.com/",
+      "category": "inteligencia-artificial",
+      "description": "Nous Research is a pioneer in open AI training and research. We created Hermes Agent, the most widely used open source agent harness in the world. We are on a mission to create and proliferate open access to intelligence.",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "linux",
+        "open-source",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "o Claude Code",
       "url": "https://claude.com/claude-code",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: o Claude Code (claude.com).",
+      "description": "Claude Code understands your codebase, edits files, runs commands, and helps you ship faster. It’s Anthropic’s agentic coding tool for your terminal and IDE.",
       "tags": [
         "desenvolvimento",
         "ia",
         "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "OpenClaw — Open-Source AI Assistant",
+      "url": "https://openclaw.ai/",
+      "category": "inteligencia-artificial",
+      "description": "OpenClaw is an open-source AI agent that uses a computer to get work done. Build websites, automate your work and collaborate with your team from the app or a chat.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "open-source"
       ],
       "added_at": "2026-12-22"
     },
@@ -1706,14 +1943,30 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "playdaily.org",
-      "url": "https://playdaily.org/?utm_source=listdle",
+      "title": "Qwen",
+      "url": "https://github.com/QwenLM",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em playdaily.org.",
+      "description": "Alibaba Group's general-purpose AI models. Qwen has 62 repositories available. Follow their code on GitHub.",
       "tags": [
-        "geral",
+        "desenvolvimento",
+        "github",
         "ia",
         "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "REA: Reverse Engineer Anything, Reimagine Everything",
+      "url": "https://rea.tools",
+      "category": "inteligencia-artificial",
+      "description": "Reverse engineer anything, reimagine everything. REA lets your AI agent understand how any app, game or website works, no source code needed. Free.",
+      "tags": [
+        "desenvolvimento",
+        "ferramentas-e-utilidades",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1721,9 +1974,48 @@
       "title": "RETRO REVERSING",
       "url": "https://www.retroreversing.com/source-code/decompiled-retail-console-games",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial: RETRO REVERSING (retroreversing.com).",
+      "description": "RetroReversing, the home of retro game reverse engineering. Get resources, tutorials, and tools for analyzing video games and join the community today!",
       "tags": [
         "desenvolvimento",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "rin-guide.md · main · Zedi / guides · GitLab",
+      "url": "https://gitlab.com/ZediAlreadyTaken/guides/-/blob/main/rin-guide.md",
+      "category": "inteligencia-artificial",
+      "description": "A collection of some simple guides I made.",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "tutorial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "The Dozen: Daily Trivia",
+      "url": "https://dailydozentrivia.com/",
+      "category": "inteligencia-artificial",
+      "description": "A daily trivia challenge inspired by The Dozen: Trivia Competition. Come back each day for a new round of trivia!",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Top free games for Web - itch.io",
+      "url": "https://itch.io/games/free/platform-web",
+      "category": "inteligencia-artificial",
+      "description": "Find games for Web like The MachinEGG, FEED THE AI, The Freak Circus, Skittering Pines, Amber Forest on itch.io, the indie game hosting marketplace",
+      "tags": [
         "ia",
         "inteligencia-artificial",
         "jogos"
@@ -1731,14 +2023,32 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "wigglypaint.net",
+      "title": "Unofficial search plugins · qbittorrent/search-plugins Wiki · GitHub",
+      "url": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
+      "category": "inteligencia-artificial",
+      "description": "Search plugins for qBittorrent search feature. Contribute to qbittorrent/search-plugins development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "linux",
+        "plugin",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Wigglypaint – Free Online Drawing Tool with Animated Brushes",
       "url": "https://wigglypaint.net/",
       "category": "inteligencia-artificial",
-      "description": "Ferramenta ou recurso de inteligência artificial disponível em wigglypaint.net.",
+      "description": "Use Wigglypaint to draw animated sketches online. Try various unique brushes, export to GIF, and enjoy a playful art experience — all for free.",
       "tags": [
         "geral",
         "ia",
-        "inteligencia-artificial"
+        "inteligencia-artificial",
+        "web"
       ],
       "added_at": "2026-12-22"
     }

@@ -6,7 +6,29 @@
       "title": "**Linkle**",
       "url": "https://github.com/HamzaYslmn/LinkleV3.0.1/releases",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: HamzaYslmn/LinkleV3.0.1.",
+      "description": "For Yuzu. Contribute to HamzaYslmn/LinkleV3.0.1 development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "/r/freemediaheckyeah · GitHub",
+      "url": "https://github.com/fmhy",
+      "category": "desenvolvimento",
+      "description": "The Largest Collection of Free Stuff On The Internet! - /r/freemediaheckyeah",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Active GitHub Forks",
+      "url": "https://techgaun.github.io/active-forks/index.html",
+      "category": "desenvolvimento",
+      "description": "Ferramenta ou recurso para desenvolvimento disponível em techgaun.github.io.",
       "tags": [
         "desenvolvimento",
         "github"
@@ -17,7 +39,7 @@
       "title": "Ascendara",
       "url": "https://github.com/ascendara/ascendara",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ascendara/ascendara.",
+      "description": "Skip extracting files, navigating setup processes, or any unnecessary hassles. - Ascendara/ascendara",
       "tags": [
         "desenvolvimento",
         "github",
@@ -41,7 +63,7 @@
       "title": "Checkpoint",
       "url": "https://github.com/FlagBrew/Checkpoint",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: FlagBrew/Checkpoint.",
+      "description": "Fast and simple homebrew save management framework for 3DS and Switch. - BernardoGiordano/Checkpoint",
       "tags": [
         "desenvolvimento",
         "github"
@@ -52,14 +74,39 @@
       "title": "CorsixTH",
       "url": "https://github.com/CorsixTH/CorsixTH",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: CorsixTH/CorsixTH.",
+      "description": "Open source clone of Theme Hospital. Contribute to CorsixTH/CorsixTH development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github",
         "jogos",
         "linux",
         "mod",
+        "open-source",
         "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "dotnet tool install command - .NET CLI | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-tool-install",
+      "category": "desenvolvimento",
+      "description": "The dotnet tool install command installs the specified .NET tool on your machine.",
+      "tags": [
+        "automacao",
+        "desenvolvimento",
+        "ferramentas-e-utilidades",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "eden-emu/eden: The Eden Nintendo Switch Emulator - Eden: A Community Emulator",
+      "url": "https://git.eden-emu.dev/eden-emu/eden",
+      "category": "desenvolvimento",
+      "description": "eden - The Eden Nintendo Switch Emulator",
+      "tags": [
+        "desenvolvimento",
+        "emulador"
       ],
       "added_at": "2026-12-22"
     },
@@ -67,8 +114,9 @@
       "title": "Elgato Downloader",
       "url": "https://github.com/lufton/elgato-downloader",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: lufton/elgato-downloader.",
+      "description": "CLI tool to download and deploy Elgato Stream Deck Marketplace extensions. - lufton/elgato-downloader",
       "tags": [
+        "automacao",
         "desenvolvimento",
         "github",
         "script"
@@ -79,23 +127,2080 @@
       "title": "Gameyfin",
       "url": "https://github.com/gameyfin/gameyfin",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: gameyfin/gameyfin.",
+      "description": "Manage your video games. Contribute to gameyfin/gameyfin development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github",
         "jogos",
         "launcher",
         "software",
+        "video",
         "windows"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "github.com",
+      "title": "GitHub - Aegisub/Aegisub: Cross-platform advanced subtitle editor · GitHub",
+      "url": "https://github.com/Aegisub/Aegisub",
+      "category": "desenvolvimento",
+      "description": "Cross-platform advanced subtitle editor. Contribute to Aegisub/Aegisub development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/assembly-tool-SPT · GitHub",
+      "url": "https://github.com/alazter/assembly-tool-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/assembly-tool-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/bento-SPT: Builds and packages a Single Player Tarkov release. · GitHub",
+      "url": "https://github.com/alazter/bento-SPT",
+      "category": "desenvolvimento",
+      "description": "Builds and packages a Single Player Tarkov release. - alazter/bento-SPT",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/Borderless-Gaming: Play your favorite games in a borderless window; no more time-consuming Alt-Tabs! (F",
+      "url": "https://github.com/alazter/Borderless-Gaming",
+      "category": "desenvolvimento",
+      "description": "Play your favorite games in a borderless window; no more time-consuming Alt-Tabs! (Fixed 'UI Translations are missing from disk' error + Added pt-BR translation) - alazter/Borderless-Gaming",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/bot-generator-SPT · GitHub",
+      "url": "https://github.com/alazter/bot-generator-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/bot-generator-SPT development by creating an account on GitHub.",
+      "tags": [
+        "automacao",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/build-SPT · GitHub",
+      "url": "https://github.com/alazter/build-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/build-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/db-website · GitHub",
+      "url": "https://github.com/alazter/db-website",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/db-website development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/EftPatchHelper-SPT · GitHub",
+      "url": "https://github.com/alazter/EftPatchHelper-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/EftPatchHelper-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/forge-SPT: The greatest resource available for Single Player Tarkov modifications. Where modding legend",
+      "url": "https://github.com/alazter/forge-SPT",
+      "category": "desenvolvimento",
+      "description": "The greatest resource available for Single Player Tarkov modifications. Where modding legends are made. Discover powerful tools, expert-written guides, and exclusive mods. Craft your vision. Transform the game. - alazter/forge-SPT",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/GhostGamesLauncher: A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS. · Git",
+      "url": "https://github.com/alazter/GhostGamesLauncher",
+      "category": "desenvolvimento",
+      "description": "A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS. - alazter/GhostGamesLauncher",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "linux",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/installer-SPT · GitHub",
+      "url": "https://github.com/alazter/installer-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/installer-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/launcher-patchgen-SPT: A utility for generating patches used by the SPT Launcher · GitHub",
+      "url": "https://github.com/alazter/launcher-patchgen-SPT",
+      "category": "desenvolvimento",
+      "description": "A utility for generating patches used by the SPT Launcher - alazter/launcher-patchgen-SPT",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/launcherTarkov · GitHub",
+      "url": "https://github.com/alazter/launcherTarkov",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/launcherTarkov development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/loot-dump-processor-SPT · GitHub",
+      "url": "https://github.com/alazter/loot-dump-processor-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/loot-dump-processor-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/mod-examples-SPT · GitHub",
+      "url": "https://github.com/alazter/mod-examples-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/mod-examples-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/modulesSPT · GitHub",
+      "url": "https://github.com/alazter/modulesSPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/modulesSPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/myrient-downloader: A Desktop Application to simplify the download of files from the various repositori",
+      "url": "https://github.com/alazter/myrient-downloader",
+      "category": "desenvolvimento",
+      "description": "A Desktop Application to simplify the download of files from the various repositories on Myrient. - alazter/myrient-downloader",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/Nexus-Downloader · GitHub",
+      "url": "https://github.com/alazter/nexus-downloader",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/Nexus-Downloader development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/patcher-SPT · GitHub",
+      "url": "https://github.com/alazter/patcher-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/patcher-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/PatcherPizza-SPT · GitHub",
+      "url": "https://github.com/alazter/PatcherPizza-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/PatcherPizza-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/server-csharp-SPT: A C# rewrite of the SPT server project. · GitHub",
+      "url": "https://github.com/alazter/server-csharp-SPT",
+      "category": "desenvolvimento",
+      "description": "A C# rewrite of the SPT server project. Contribute to alazter/server-csharp-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/server-mod-examplesSPT: Examples mods for the server · GitHub",
+      "url": "https://github.com/alazter/server-mod-examplesSPT",
+      "category": "desenvolvimento",
+      "description": "Examples mods for the server. Contribute to alazter/server-mod-examplesSPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/serverSPT: The Server project for Single Player Tarkov. It can be run locally to replicate responses to",
+      "url": "https://github.com/alazter/serverSPT",
+      "category": "desenvolvimento",
+      "description": "The Server project for Single Player Tarkov. It can be run locally to replicate responses to the modified Escape From Tarkov client. - alazter/serverSPT",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/sp-tarkov-website-SPT: The contents of the main informational website sp-tarkov.com · GitHub",
+      "url": "https://github.com/alazter/sp-tarkov-website-SPT",
+      "category": "desenvolvimento",
+      "description": "The contents of the main informational website sp-tarkov.com - alazter/sp-tarkov-website-SPT",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/spt-item-finder-SPT · GitHub",
+      "url": "https://github.com/alazter/spt-item-finder-SPT",
+      "category": "desenvolvimento",
+      "description": "Contribute to alazter/spt-item-finder-SPT development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alazter/wiki-SPT: Your community-driven resource for everything related to SPT. Whether you’re new to SPT or a ",
+      "url": "https://github.com/alazter/wiki-SPT",
+      "category": "desenvolvimento",
+      "description": "Your community-driven resource for everything related to SPT. Whether you’re new to SPT or a seasoned modder, this wiki aims to be your central hub for information. - alazter/wiki-SPT",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Aleksoid1978/MPC-BE: MPC-BE – универсальный проигрыватель аудио и видеофайлов для операционной системы Windows.",
+      "url": "https://github.com/Aleksoid1978/MPC-BE",
+      "category": "desenvolvimento",
+      "description": "MPC-BE – универсальный проигрыватель аудио и видеофайлов для операционной системы Windows. - Aleksoid1978/MPC-BE",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - alexandrewillame/Attack-Shark-Profile-Switcher: Automatic Profile Switcher for Attack Shark V8 mouse · GitHub",
+      "url": "https://github.com/alexandrewillame/Attack-Shark-Profile-Switcher",
+      "category": "desenvolvimento",
+      "description": "Automatic Profile Switcher for Attack Shark V8 mouse - alexandrewillame/Attack-Shark-Profile-Switcher",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - amir1376/ab-download-manager: A Download Manager that speeds up your downloads · GitHub",
+      "url": "https://github.com/amir1376/ab-download-manager",
+      "category": "desenvolvimento",
+      "description": "A Download Manager that speeds up your downloads. Contribute to amir1376/ab-download-manager development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - anthonycaccese/art-book-next-es-de: A simple theme for ES-DE v3.0 based on the look of a coffee table book · Gi",
+      "url": "https://github.com/anthonycaccese/art-book-next-es-de",
+      "category": "desenvolvimento",
+      "description": "A simple theme for ES-DE v3.0 based on the look of a coffee table book - anthonycaccese/art-book-next-es-de",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - beeradmoore/dlss-swapper · GitHub",
+      "url": "https://github.com/beeradmoore/dlss-swapper",
+      "category": "desenvolvimento",
+      "description": "Contribute to beeradmoore/dlss-swapper development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - betorbr/betor-catalog: Agregador de agregadores ;) · GitHub",
+      "url": "https://github.com/betorbr/betor-catalog",
+      "category": "desenvolvimento",
+      "description": "Agregador de agregadores ;). Contribute to betorbr/betor-catalog development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - blakeblackshear/frigate: NVR with realtime local object detection for IP cameras · GitHub",
+      "url": "https://github.com/blakeblackshear/frigate",
+      "category": "desenvolvimento",
+      "description": "NVR with realtime local object detection for IP cameras - blakeblackshear/frigate",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - bottlesdevs/Bottles: Run Windows software and games on Linux · GitHub",
+      "url": "https://github.com/bottlesdevs/bottles",
+      "category": "desenvolvimento",
+      "description": "Run Windows software and games on Linux. Contribute to bottlesdevs/Bottles development by creating an account on GitHub.",
+      "tags": [
+        "automacao",
+        "desenvolvimento",
+        "github",
+        "linux",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - boykopovar/AnyPS5: Tool for automatic PS5 executables porting to Linux and Windows · GitHub",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "category": "desenvolvimento",
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows - boykopovar/AnyPS5",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "linux",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - bradrevans/myrient-downloader: A Desktop Application to simplify the download of files from the various reposit",
+      "url": "https://github.com/bradrevans/myrient-downloader",
+      "category": "desenvolvimento",
+      "description": "A Desktop Application to simplify the download of files from the various repositories on Myrient. - bradrevans/myrient-downloader",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - brahmkshatriya/echo: Just a music player. · GitHub",
+      "url": "https://github.com/brahmkshatriya/echo",
+      "category": "desenvolvimento",
+      "description": "Just a music player. Contribute to brahmkshatriya/echo development by creating an account on GitHub.",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - browser-use/video-use: Edit videos with coding agents · GitHub",
+      "url": "https://github.com/browser-use/video-use",
+      "category": "desenvolvimento",
+      "description": "Edit videos with coding agents. Contribute to browser-use/video-use development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "video",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - ChaoticSi1ence/SlimBrave-Neo: Debloat and harden Brave Browser on Linux, macOS, and Windows using Chromium ente",
+      "url": "https://github.com/ChaoticSi1ence/SlimBrave-Neo",
+      "category": "desenvolvimento",
+      "description": "Debloat and harden Brave Browser on Linux, macOS, and Windows using Chromium enterprise policies. Curses TUI on Linux/macOS, native GUI on Windows. 79 policies, 6 presets, zero dependencies. - ChaoticSi1ence/SlimBrave-Neo",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "linux",
+        "web",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - CharlotteCross1998/awesome-game-decompilations: A curated list of awesome game decompilations, recompilations a",
+      "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
+      "category": "desenvolvimento",
+      "description": "A curated list of awesome game decompilations, recompilations and disassemblies. - CharlotteCross1998/awesome-game-decompilations",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - clshortfuse/renodx: Renovation Engine for DirectX Games · GitHub",
+      "url": "https://github.com/clshortfuse/renodx",
+      "category": "desenvolvimento",
+      "description": "Renovation Engine for DirectX Games. Contribute to clshortfuse/renodx development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - codecrafters-io/build-your-own-x: Master programming by recreating your favorite technologies from scratch. · G",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "category": "desenvolvimento",
+      "description": "Master programming by recreating your favorite technologies from scratch. - codecrafters-io/build-your-own-x",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - codiren/KServerMod: kenshi multiplayer mod · GitHub",
+      "url": "https://github.com/codiren/KServerMod",
+      "category": "desenvolvimento",
+      "description": "kenshi multiplayer mod. Contribute to codiren/KServerMod development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - crmne/spotifast: Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and",
+      "url": "https://github.com/crmne/fastpotify",
+      "category": "desenvolvimento",
+      "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows. - crmne/spotifast",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "linux",
+        "música",
+        "rust",
+        "software",
+        "sound",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - CubE135/hyperx-cloud-flight-s-battery-monitor: A tiny electron app, that displays the battery percentage of the",
+      "url": "https://github.com/CubE135/hyperx-cloud-flight-s-battery-monitor",
+      "category": "desenvolvimento",
+      "description": "A tiny electron app, that displays the battery percentage of the HyperX Cloud Flight S Headset via a tray icon - CubE135/hyperx-cloud-flight-s-battery-monitor",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - D4Vinci/Scrapling: 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-s",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "category": "desenvolvimento",
+      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev - D4Vin...",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - DaniilSokolyuk/video2dlssnr · GitHub",
+      "url": "https://github.com/DaniilSokolyuk/video2dlssnr",
+      "category": "desenvolvimento",
+      "description": "Contribute to DaniilSokolyuk/video2dlssnr development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Davidona/StreamVault-IPTV: StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack",
+      "url": "https://github.com/Davidona/StreamVault-IPTV",
+      "category": "desenvolvimento",
+      "description": "StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack Compose, Room, Hilt, and Media3. - Davidona/StreamVault-IPTV",
+      "tags": [
+        "android",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voic",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "category": "desenvolvimento",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. - debpalash/VoiceStudio",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "inteligencia-artificial",
+        "open-source",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - dgtlmoon/changedetection.io: Best and simplest tool for website change detection, web page monitoring, and webs",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "category": "desenvolvimento",
+      "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjo...",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Dingo-Shenanigans/ReSkate · GitHub",
+      "url": "https://github.com/Dingo-Shenanigans/ReSkate",
+      "category": "desenvolvimento",
+      "description": "Contribute to Dingo-Shenanigans/ReSkate development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Doezer/Questarr: Questarr is an *Arr-inspired game manager that helps you discover, track, and automatically do",
+      "url": "https://github.com/Doezer/Questarr",
+      "category": "desenvolvimento",
+      "description": "Questarr is an *Arr-inspired game manager that helps you discover, track, and automatically download the games you want. - Doezer/Questarr",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - elripalda/RecompLauncher: PC recomps, all in one place. Find, install, update and play PC recomps from one laun",
+      "url": "https://github.com/elripalda/RecompLauncher",
+      "category": "desenvolvimento",
+      "description": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher. - elripalda/RecompLauncher",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - elripalda/RecompStore: RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recomp",
+      "url": "https://github.com/elripalda/RecompStore",
+      "category": "desenvolvimento",
+      "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc. - elripalda/RecompStore",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - EpicenterHQ/epicenter: Build and run personal apps in TypeScript on your own computer. · GitHub",
+      "url": "https://github.com/EpicenterHQ/epicenter",
+      "category": "desenvolvimento",
+      "description": "Build and run personal apps in TypeScript on your own computer. - EpicenterHQ/epicenter",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - every-app/open-seo: Open source alternative to Semrush and Ahrefs · GitHub",
+      "url": "https://github.com/every-app/open-seo",
+      "category": "desenvolvimento",
+      "description": "Open source alternative to Semrush and Ahrefs. Contribute to every-app/open-seo development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - exefer/ns-emu-mod-downloader: A cross-platform command-line Switch emulator mod downloader. · GitHub",
+      "url": "https://github.com/exefer/ns-emu-mod-downloader",
+      "category": "desenvolvimento",
+      "description": "A cross-platform command-line Switch emulator mod downloader. - exefer/ns-emu-mod-downloader",
+      "tags": [
+        "desenvolvimento",
+        "emulador",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - File-New-Project/EarTrumpet: EarTrumpet - Volume Control for Windows · GitHub",
+      "url": "https://github.com/File-New-Project/EarTrumpet",
+      "category": "desenvolvimento",
+      "description": "EarTrumpet - Volume Control for Windows. Contribute to File-New-Project/EarTrumpet development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - FilipePS/Traduzir-paginas-web: Translate your page in real time using Google, Bing or Yandex · GitHub",
+      "url": "https://github.com/FilipePS/Traduzir-paginas-web",
+      "category": "desenvolvimento",
+      "description": "Translate your page in real time using Google, Bing or Yandex - FilipePS/Traduzir-paginas-web",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Fredolx/open-tv: Ultra-fast, simple and powerful cross-platform IPTV app · GitHub",
+      "url": "https://github.com/fredolx/open-tv",
+      "category": "desenvolvimento",
+      "description": "Ultra-fast, simple and powerful cross-platform IPTV app - Fredolx/open-tv",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "iptv",
+        "software",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Freminet/ScarlettX: Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows",
+      "url": "https://github.com/Freminet/ScarlettX",
+      "category": "desenvolvimento",
+      "description": "Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows x64. - Freminet/ScarlettX",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Geomitron/Bridge: A rhythm game chart searching and downloading tool. · GitHub",
+      "url": "https://github.com/Geomitron/Bridge",
+      "category": "desenvolvimento",
+      "description": "A rhythm game chart searching and downloading tool. - Geomitron/Bridge",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - github/spec-kit: 💫 Toolkit to help you get started with SDD or any other process! · GitHub",
+      "url": "https://github.com/github/spec-kit",
+      "category": "desenvolvimento",
+      "description": "💫 Toolkit to help you get started with SDD or any other process! - github/spec-kit",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - gorilla-devs/GDLauncher: [ARCHIVED - CHECK OUT THE NEW GDLAUNCHER CARBON] GDLauncher is a simple, yet powerful ",
+      "url": "https://github.com/gorilla-devs/GDLauncher",
+      "category": "desenvolvimento",
+      "description": "[ARCHIVED - CHECK OUT THE NEW GDLAUNCHER CARBON] GDLauncher is a simple, yet powerful Minecraft custom launcher with a strong focus on the user experience - gorilla-devs/GDLauncher",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - GosuDRM/TTV-AB: Twitch Adblocker for Chromium browsers. Blocks preroll & midroll ads on Twitch.tv live streams.",
+      "url": "https://github.com/GosuDRM/TTV-AB",
+      "category": "desenvolvimento",
+      "description": "Twitch Adblocker for Chromium browsers. Blocks preroll & midroll ads on Twitch.tv live streams. - GitHub - GosuDRM/TTV-AB: Twitch Adblocker for Chromium browsers. Blocks preroll & midroll ads on Twitch.tv live streams.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - GustavoReset/ResetExplode · GitHub",
+      "url": "https://github.com/GustavoReset/ResetExplode",
+      "category": "desenvolvimento",
+      "description": "Contribute to GustavoReset/ResetExplode development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - GyulyVGC/sniffnet: Comfortably monitor your network traffic 🕵️‍♂️ · GitHub",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "category": "desenvolvimento",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️. Contribute to GyulyVGC/sniffnet development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - HDInnovations/UNIT3D: UNIT3D is a private torrent tracker built using Laravel, Livewire and AlpineJS. · GitHub",
+      "url": "https://github.com/HDInnovations/UNIT3D",
+      "category": "desenvolvimento",
+      "description": "UNIT3D is a private torrent tracker built using Laravel, Livewire and AlpineJS. - HDInnovations/UNIT3D",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - HemantKArya/BloomeeTunes: 🌸Bloomee is a cross-platform music app designed to bring you ad-free tunes from vario",
+      "url": "https://github.com/HemantKArya/BloomeeTunes",
+      "category": "desenvolvimento",
+      "description": "🌸Bloomee is a cross-platform music app designed to bring you ad-free tunes from various sources. 🌼🎵 - HemantKArya/BloomeeTunes",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - higuzord/backdrop-studio: Ferramenta gratuita pra criar backdrops e capas. · GitHub",
+      "url": "https://github.com/higuzord/backdrop-studio",
+      "category": "desenvolvimento",
+      "description": "Ferramenta gratuita pra criar backdrops e capas. Contribute to higuzord/backdrop-studio development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - hiz0147/HizSteamButton: HizSearch Steam Button · GitHub",
+      "url": "https://github.com/hiz0147/HizSteamButton",
+      "category": "desenvolvimento",
+      "description": "HizSearch Steam Button . Contribute to hiz0147/HizSteamButton development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - hluk/CopyQ: Clipboard manager with advanced features · GitHub",
+      "url": "https://github.com/hluk/CopyQ",
+      "category": "desenvolvimento",
+      "description": "Clipboard manager with advanced features. Contribute to hluk/CopyQ development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - HyperFinal/Twitch-Retold-Desktop-Android-ad-block: Twitch Retold is a desktop/android version of Twitch that in",
+      "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block",
+      "category": "desenvolvimento",
+      "description": "Twitch Retold is a desktop/android version of Twitch that includes all the features(AD-Free, SubVod unlocked) needed to provide the best possible user experience - HyperFinal/Twitch-Retold-Desktop-Android-ad-block",
+      "tags": [
+        "android",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - iptv-org/awesome-iptv: A curated list of resources related to IPTV · GitHub",
+      "url": "https://github.com/iptv-org/awesome-iptv",
+      "category": "desenvolvimento",
+      "description": "A curated list of resources related to IPTV. Contribute to iptv-org/awesome-iptv development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Jaggernaut555/midi-mixer-voicemeeter: A Voicemeeter plugin for Midi Mixer · GitHub",
+      "url": "https://github.com/Jaggernaut555/midi-mixer-voicemeeter",
+      "category": "desenvolvimento",
+      "description": "A Voicemeeter plugin for Midi Mixer. Contribute to Jaggernaut555/midi-mixer-voicemeeter development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - jdsgnrinfo/OpenShark: Configurador abierto para ratones Attack Shark (probado con el X6). Interfaz en español. ",
+      "url": "https://github.com/jdsgnrinfo/OpenShark",
+      "category": "desenvolvimento",
+      "description": "Configurador abierto para ratones Attack Shark (probado con el X6). Interfaz en español. - jdsgnrinfo/OpenShark",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - jojodogm-ctrl/emufii: One code, and you're in the same room. Remote multiplayer between Android emulators: 3DS,",
+      "url": "https://github.com/jojodogm-ctrl/emufii",
+      "category": "desenvolvimento",
+      "description": "One code, and you're in the same room. Remote multiplayer between Android emulators: 3DS, Switch, PSP, PS2, DS and WII. - jojodogm-ctrl/emufii",
+      "tags": [
+        "android",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - JosefNemec/Playnite: Video game library manager with support for wide range of 3rd party libraries and game emu",
+      "url": "https://github.com/JosefNemec/Playnite",
+      "category": "desenvolvimento",
+      "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games. - JosefNemec/Playnite",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - jub0t/Concat: The open-source CapCut alternative (with MCP). · GitHub",
+      "url": "https://github.com/jub0t/concat",
+      "category": "desenvolvimento",
+      "description": "The open-source CapCut alternative (with MCP). Contribute to jub0t/Concat development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - JunkFood02/Seal: 🦭 Video/Audio Downloader for Android, based on yt-dlp · GitHub",
+      "url": "https://github.com/JunkFood02/Seal",
+      "category": "desenvolvimento",
+      "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp - JunkFood02/Seal",
+      "tags": [
+        "android",
+        "audio",
+        "desenvolvimento",
+        "github",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - kando-menu/kando: 🌸 Do things with utmost efficiency. · GitHub",
+      "url": "https://github.com/kando-menu/kando",
+      "category": "desenvolvimento",
+      "description": "🌸 Do things with utmost efficiency. Contribute to kando-menu/kando development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - KenneyNL/Adobe-Alternatives: A list of alternatives for Adobe software · GitHub",
+      "url": "https://github.com/KenneyNL/Adobe-Alternatives",
+      "category": "desenvolvimento",
+      "description": "A list of alternatives for Adobe software. Contribute to KenneyNL/Adobe-Alternatives development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - KittenML/KittenTTS: Open-source Frontier TTS and ASR 😻 · GitHub",
+      "url": "https://github.com/KittenML/KittenTTS",
+      "category": "desenvolvimento",
+      "description": "Open-source Frontier TTS and ASR 😻 . Contribute to KittenML/KittenTTS development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - KuroLabs/stegcloak: Hide secrets with invisible characters in plain text securely using passwords 🧙🏻‍♂️⭐ · GitH",
+      "url": "https://github.com/KuroLabs/stegcloak",
+      "category": "desenvolvimento",
+      "description": "Hide secrets with invisible characters in plain text securely using passwords 🧙🏻‍♂️⭐ - KuroLabs/stegcloak",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - kwsch/PKHeX: Pokémon Save File Editor · GitHub",
+      "url": "https://github.com/kwsch/PKHeX",
+      "category": "desenvolvimento",
+      "description": "Pokémon Save File Editor. Contribute to kwsch/PKHeX development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - KytyPS5/KytyPS5: PlayStation 5 translation layer for Windows, Linux and macOS · GitHub",
+      "url": "https://github.com/KytyPS5/KytyPS5",
+      "category": "desenvolvimento",
+      "description": "PlayStation 5 translation layer for Windows, Linux and macOS - KytyPS5/KytyPS5",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "linux",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - LANCommander/LANCommander · GitHub",
+      "url": "https://github.com/LANCommander/LANCommander",
+      "category": "desenvolvimento",
+      "description": "Contribute to LANCommander/LANCommander development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - localsend/localsend: An open-source cross-platform alternative to AirDrop · GitHub",
+      "url": "https://github.com/localsend/localsend",
+      "category": "desenvolvimento",
+      "description": "An open-source cross-platform alternative to AirDrop - localsend/localsend",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - louislam/dockge: A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager · Git",
+      "url": "https://github.com/louislam/dockge",
+      "category": "desenvolvimento",
+      "description": "A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager - louislam/dockge",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - louislam/uptime-kuma: A fancy self-hosted monitoring tool · GitHub",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "category": "desenvolvimento",
+      "description": "A fancy self-hosted monitoring tool. Contribute to louislam/uptime-kuma development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Lovely-Sim-Racing/lovely-dashboard: A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stre",
+      "url": "https://github.com/Lovely-Sim-Racing/lovely-dashboard",
+      "category": "desenvolvimento",
+      "description": "A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay. - Lovely-Sim-Racing/lovely-dashboard",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Lysagxra/BunkrDownloader: Efficient downloader for Bunkr · GitHub",
+      "url": "https://github.com/Lysagxra/BunkrDownloader",
+      "category": "desenvolvimento",
+      "description": "Efficient downloader for Bunkr. Contribute to Lysagxra/BunkrDownloader development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - madoiscool/LuaTools: AppID Manager for ST · GitHub",
+      "url": "https://github.com/madoiscool/LuaTools",
+      "category": "desenvolvimento",
+      "description": "AppID Manager for ST. Contribute to madoiscool/LuaTools development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - MaxLastBreath/nx-optimizer · GitHub",
+      "url": "https://github.com/MaxLastBreath/nx-optimizer",
+      "category": "desenvolvimento",
+      "description": "Contribute to MaxLastBreath/nx-optimizer development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - maxrave-dev/SimpMusic: A cross-platform music app using YouTube Music for backend · GitHub",
+      "url": "https://github.com/maxrave-dev/SimpMusic",
+      "category": "desenvolvimento",
+      "description": "A cross-platform music app using YouTube Music for backend - maxrave-dev/SimpMusic",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Merserk/dlss5-visual-enhancer: DLSS 5 Neural Rendering for Images & Video with Frame Generation, RTX Video Supe",
+      "url": "https://github.com/Merserk/dlss5-visual-enhancer",
+      "category": "desenvolvimento",
+      "description": "DLSS 5 Neural Rendering for Images & Video with Frame Generation, RTX Video Super Resolution, HDR, and Color Grading - Merserk/dlss5-visual-enhancer",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - MetrolistGroup/Metrolist: Material Design YouTube Music client for Android, iOS and desktop · GitHub",
+      "url": "https://github.com/MetrolistGroup/Metrolist",
+      "category": "desenvolvimento",
+      "description": "Material Design YouTube Music client for Android, iOS and desktop - MetrolistGroup/Metrolist",
+      "tags": [
+        "android",
+        "audio",
+        "desenvolvimento",
+        "design",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - mgth/LittleBigMouse: DPI Aware mouse move across screens · GitHub",
       "url": "https://github.com/mgth/littlebigmouse",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: mgth/littlebigmouse.",
+      "description": "DPI Aware mouse move across screens. Contribute to mgth/LittleBigMouse development by creating an account on GitHub.",
       "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - microsoft/PowerToys: Microsoft PowerToys is a collection of utilities that supercharge productivity and customi",
+      "url": "https://github.com/microsoft/PowerToys",
+      "category": "desenvolvimento",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows - microsoft/PowerToys",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - microsoft/windows-rs: Rust for Windows · GitHub",
+      "url": "https://github.com/microsoft/windows-rs",
+      "category": "desenvolvimento",
+      "description": "Rust for Windows. Contribute to microsoft/windows-rs development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - mifi/lossless-cut: The swiss army knife of lossless video/audio editing · GitHub",
+      "url": "https://github.com/mifi/lossless-cut",
+      "category": "desenvolvimento",
+      "description": "The swiss army knife of lossless video/audio editing - mifi/lossless-cut",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github",
+        "open-source",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - MiraboxSpace/StreamDock-Plugin-SDK: StreamDock plugin SDK template, which can be used to develop StreamDock plu",
+      "url": "https://github.com/MiraboxSpace/StreamDock-Plugin-SDK",
+      "category": "desenvolvimento",
+      "description": "StreamDock plugin SDK template, which can be used to develop StreamDock plugins. - MiraboxSpace/StreamDock-Plugin-SDK",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - ModernFlyouts-Community/ModernFlyouts: A modern Fluent Design replacement for the old Metro themed flyouts pres",
+      "url": "https://github.com/ModernFlyouts-Community/ModernFlyouts",
+      "category": "desenvolvimento",
+      "description": "A modern Fluent Design replacement for the old Metro themed flyouts present in Windows. - ModernFlyouts-Community/ModernFlyouts",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "jogos",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native bina",
+      "url": "https://github.com/morluto/rea",
+      "category": "desenvolvimento",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools - morluto/rea",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - mtkennerly/ludusavi-playnite: Playnite plugin for save backups via Ludusavi · GitHub",
+      "url": "https://github.com/mtkennerly/ludusavi-playnite",
+      "category": "desenvolvimento",
+      "description": "Playnite plugin for save backups via Ludusavi. Contribute to mtkennerly/ludusavi-playnite development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - mtkennerly/ludusavi: Backup tool for PC game saves · GitHub",
+      "url": "https://github.com/mtkennerly/ludusavi",
+      "category": "desenvolvimento",
+      "description": "Backup tool for PC game saves. Contribute to mtkennerly/ludusavi development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Myster-Tee/NxFileViewer: Tool to view Nintendo Switch file · GitHub",
+      "url": "https://github.com/Myster-Tee/NxFileViewer",
+      "category": "desenvolvimento",
+      "description": "Tool to view Nintendo Switch file. Contribute to Myster-Tee/NxFileViewer development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - nathanael540/nuvio-fontes-ptbr-plugin: Plugin de séries e filmes dublados e legendados para Nuvio - PT-BR · Git",
+      "url": "https://github.com/nathanael540/nuvio-fontes-ptbr-plugin",
+      "category": "desenvolvimento",
+      "description": "Plugin de séries e filmes dublados e legendados para Nuvio - PT-BR - nathanael540/nuvio-fontes-ptbr-plugin",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - OpenLoco/OpenLoco: An open source re-implementation of Chris Sawyer's Locomotion · GitHub",
+      "url": "https://github.com/OpenLoco/OpenLoco/",
+      "category": "desenvolvimento",
+      "description": "An open source re-implementation of Chris Sawyer's Locomotion - OpenLoco/OpenLoco",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "mod",
+        "open-source",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - optiscaler/OptiScaler: OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, r",
+      "url": "https://github.com/optiscaler/OptiScaler",
+      "category": "desenvolvimento",
+      "description": "OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG. - optiscaler/OptiScaler",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - OuterTune/OuterTune: A Material 3 Music Player for Android with local file & YouTube Music support. Forked from",
+      "url": "https://github.com/OuterTune/OuterTune",
+      "category": "desenvolvimento",
+      "description": "A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune - OuterTune/OuterTune",
+      "tags": [
+        "android",
+        "audio",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - pabloviniciustbbt/LegendaLivre: Baixe legendas pelo botão direito do mouse no Windows. Leve, gratuito e de códi",
+      "url": "https://github.com/pabloviniciustbbt/LegendaLivre",
+      "category": "desenvolvimento",
+      "description": "Baixe legendas pelo botão direito do mouse no Windows. Leve, gratuito e de código aberto. - pabloviniciustbbt/LegendaLivre",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - PathOfBuildingCommunity/PathOfBuilding-PoE2 · GitHub",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "category": "desenvolvimento",
+      "description": "Contribute to PathOfBuildingCommunity/PathOfBuilding-PoE2 development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - pear-devs/pear-desktop: Pear 🍐 is extension for music player · GitHub",
+      "url": "https://github.com/pear-devs/pear-desktop",
+      "category": "desenvolvimento",
+      "description": "Pear 🍐 is extension for music player. Contribute to pear-devs/pear-desktop development by creating an account on GitHub.",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - pelican/panel: Free, open source game server management panel built on Laravel and Docker. · GitHub",
+      "url": "https://github.com/pelican-dev/panel",
+      "category": "desenvolvimento",
+      "description": "Free, open source game server management panel built on Laravel and Docker. - pelican/panel",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - plaramee1/laptrace: Sim-racing telemetry, coaching and lap analysis for Assetto Corsa, ACC and AC EVO — Linux (",
+      "url": "https://github.com/plaramee1/laptrace",
+      "category": "desenvolvimento",
+      "description": "Sim-racing telemetry, coaching and lap analysis for Assetto Corsa, ACC and AC EVO — Linux (Proton) and Windows - plaramee1/laptrace",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "linux",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - pre-martin/SimHubPropertyServer: Offers access to SimHub properties via a tcp socket / Create your own properti",
+      "url": "https://github.com/pre-martin/SimHubPropertyServer",
+      "category": "desenvolvimento",
+      "description": "Offers access to SimHub properties via a tcp socket / Create your own properties with \"Computed Properties\" - pre-martin/SimHubPropertyServer",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - ProdigyV21/ARVIO: ARVIO - A poweful All-In-One mediahub with a modern and beautiful interface. · GitHub",
+      "url": "https://github.com/ProdigyV21/ARVIO",
+      "category": "desenvolvimento",
+      "description": "ARVIO - A poweful All-In-One mediahub with a modern and beautiful interface. - ProdigyV21/ARVIO",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Producdevity/EmuReady: A community-driven platform for tracking emulation compatibility across different device",
+      "url": "https://github.com/Producdevity/EmuReady",
+      "category": "desenvolvimento",
+      "description": "A community-driven platform for tracking emulation compatibility across different devices and emulators. - Producdevity/EmuReady",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - qbittorrent/qBittorrent: qBittorrent BitTorrent client · GitHub",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "category": "desenvolvimento",
+      "description": "qBittorrent BitTorrent client. Contribute to qbittorrent/qBittorrent development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - qmk/qmk_firmware: Open-source keyboard firmware for Atmel AVR and Arm USB families · GitHub",
+      "url": "https://github.com/qmk/qmk_firmware",
+      "category": "desenvolvimento",
+      "description": "Open-source keyboard firmware for Atmel AVR and Arm USB families - qmk/qmk_firmware",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - QwenLM/Qwen-Image: Qwen-Image is a powerful image generation foundation model capable of complex text rendering",
+      "url": "https://github.com/QwenLM/Qwen-Image",
+      "category": "desenvolvimento",
+      "description": "Qwen-Image is a powerful image generation foundation model capable of complex text rendering and precise image editing. - QwenLM/Qwen-Image",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - QwenLM/Qwen3-Coder: Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen",
+      "url": "https://github.com/QwenLM/Qwen3-Coder",
+      "category": "desenvolvimento",
+      "description": "Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team. - QwenLM/Qwen3-Coder",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - QwenLM/Qwen3-VL: Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group. ",
+      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "category": "desenvolvimento",
+      "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group. - QwenLM/Qwen3-VL",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - QwenLM/Qwen3.8: Qwen3.8 is the large language model series developed by Qwen team, Alibaba Group. · GitHub",
+      "url": "https://github.com/QwenLM/Qwen3.6",
+      "category": "desenvolvimento",
+      "description": "Qwen3.8 is the large language model series developed by Qwen team, Alibaba Group. - QwenLM/Qwen3.8",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Ramys/Iptv-Brasil-2026: Canais , Filmes e Séries · GitHub",
+      "url": "https://github.com/Ramys/Iptv-Brasil-2026",
+      "category": "desenvolvimento",
+      "description": "Canais , Filmes e Séries. Contribute to Ramys/Iptv-Brasil-2026 development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - rashevskyv/dbi: Author is duckbill · GitHub",
+      "url": "https://github.com/rashevskyv/dbi",
+      "category": "desenvolvimento",
+      "description": "Author is duckbill . Contribute to rashevskyv/dbi development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Regncreative/PulseDiagnostics: Read-only Windows diagnostics: the Event Log in plain language, blue screens exp",
+      "url": "https://github.com/Regncreative/Pulse",
+      "category": "desenvolvimento",
+      "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source. - Regncreative/PulseDiagnostics",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Rgosh/ac-pro-engineer: Lightweight Rust-based Race Engineer and Telemetry tool for Assetto Corsa. Zero lag, TUI",
+      "url": "https://github.com/Rgosh/ac-pro-engineer",
+      "category": "desenvolvimento",
+      "description": "Lightweight Rust-based Race Engineer and Telemetry tool for Assetto Corsa. Zero lag, TUI & Lua overlay, Linux/Steam Deck native support. - Rgosh/ac-pro-engineer",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - rukamori/ArchiveTune: 🌸 The Cutest Music Player With Support Local File and Youtube Music for Android! · GitHub",
+      "url": "https://github.com/koiverse/ArchiveTune",
+      "category": "desenvolvimento",
+      "description": "🌸 The Cutest Music Player With Support Local File and Youtube Music for Android! - rukamori/ArchiveTune",
+      "tags": [
+        "android",
+        "audio",
+        "desenvolvimento",
+        "github",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - rustdesk/rustdesk: An open-source remote desktop application designed for self-hosting, as an alternative to Te",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "category": "desenvolvimento",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. - rustdesk/rustdesk",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - ryanbr/TwitchAdSolutions · GitHub",
+      "url": "https://github.com/ryanbr/TwitchAdSolutions",
+      "category": "desenvolvimento",
+      "description": "Contribute to ryanbr/TwitchAdSolutions development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - RyGT-Team/rygt7: Mirror of https://gitlab.com/rygt-team/rygt7 · GitHub",
+      "url": "https://github.com/RyGT-Team/rygt7",
+      "category": "desenvolvimento",
+      "description": "Mirror of https://gitlab.com/rygt-team/rygt7. Contribute to RyGT-Team/rygt7 development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - safing/portmaster: 🏔 Love Freedom - ❌ Block Mass Surveillance · GitHub",
+      "url": "https://github.com/safing/portmaster",
+      "category": "desenvolvimento",
+      "description": "🏔 Love Freedom - ❌ Block Mass Surveillance. Contribute to safing/portmaster development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - SamidyFR/Virgil: Up-To-Date Search Engine For Games & Software · GitHub",
+      "url": "https://github.com/SamidyFR/Virgil",
+      "category": "desenvolvimento",
+      "description": "Up-To-Date Search Engine For Games & Software. Contribute to SamidyFR/Virgil development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Samuel-SSLabs/Port-Integration: Buscador e catálogo unificado de ports nativos, decompilações e recompilações e",
+      "url": "https://github.com/Samuel-SSLabs/Port-Integration",
+      "category": "desenvolvimento",
+      "description": "Buscador e catálogo unificado de ports nativos, decompilações e recompilações estáticas de consoles para PC (PS5, PS4, Switch, Xbox 360, N64 e clássicos), com rastreamento em tempo real de releases do GitHub. - Samuel-SSLabs/Port-Integra...",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - ShareX/ShareX: ShareX is a free and open-source application that enables users to capture or record any area of",
+      "url": "https://github.com/ShareX/ShareX",
+      "category": "desenvolvimento",
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations. - Sha...",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Sidekick-Poe/Sidekick: The main repository for the Sidekick project, a companion trade tool for Path of Exile a",
+      "url": "https://github.com/Sidekick-Poe/Sidekick",
+      "category": "desenvolvimento",
+      "description": "The main repository for the Sidekick project, a companion trade tool for Path of Exile and Path of Exile 2. - Sidekick-Poe/Sidekick",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - sindresorhus/awesome: 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporaril",
+      "url": "https://github.com/sindresorhus/awesome",
+      "category": "desenvolvimento",
+      "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] - sindresorhus/awesome",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - SpikeHD/Dorion: Tiny alternative Discord client with a smaller footprint, snappier startup, themes, plugins and",
+      "url": "https://github.com/SpikeHD/Dorion",
+      "category": "desenvolvimento",
+      "description": "Tiny alternative Discord client with a smaller footprint, snappier startup, themes, plugins and more! - SpikeHD/Dorion",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - spocky/miproja1 · GitHub",
+      "url": "https://github.com/spocky/miproja1",
+      "category": "desenvolvimento",
+      "description": "Contribute to spocky/miproja1 development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - steveseguin/vdo.ninja: VDO.Ninja is a powerful tool that lets you bring remote video feeds into OBS or other st",
+      "url": "https://github.com/steveseguin/vdo.ninja",
+      "category": "desenvolvimento",
+      "description": "VDO.Ninja is a powerful tool that lets you bring remote video feeds into OBS or other studio software via WebRTC. - steveseguin/vdo.ninja",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Stirling-Tools/Stirling-PDF: #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere · GitH",
+      "url": "https://github.com/Stirling-Tools/stirling-pdf",
+      "category": "desenvolvimento",
+      "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere - Stirling-Tools/Stirling-PDF",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/artcraft: ArtCraft is an intentional crafting engine for artists, designers, and filmmakers · GitHub",
+      "url": "https://github.com/storytold/artcraft",
+      "category": "desenvolvimento",
+      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers - storytold/artcraft",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/craft-anything: Craft Anything: understand how any software works, and craft your own. · GitHub",
+      "url": "https://github.com/storytold/craft-anything",
+      "category": "desenvolvimento",
+      "description": "Craft Anything: understand how any software works, and craft your own. - storytold/craft-anything",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/designcraft: DesignCraft: An open-source page and layout design editor written from scratch in pure R",
+      "url": "https://github.com/storytold/designcraft",
+      "category": "desenvolvimento",
+      "description": "DesignCraft: An open-source page and layout design editor written from scratch in pure Rust - storytold/designcraft",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/effectcraft: EffectCraft: An open-source motion graphics and compositing tool written from scratch in",
+      "url": "https://github.com/storytold/effectcraft",
+      "category": "desenvolvimento",
+      "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust - storytold/effectcraft",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/filmcraft: FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust · GitH",
+      "url": "https://github.com/storytold/filmcraft",
+      "category": "desenvolvimento",
+      "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust - storytold/filmcraft",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/lightcraft: LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+      "url": "https://github.com/storytold/lightcraft",
+      "category": "desenvolvimento",
+      "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust - storytold/lightcraft",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/pdfcraft: PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust · GitHub",
+      "url": "https://github.com/storytold/pdfcraft",
+      "category": "desenvolvimento",
+      "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust - storytold/pdfcraft",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source",
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/photocraft: PhotoCraft: An open-source photo editor written from scratch in pure Rust · GitHub",
+      "url": "https://github.com/storytold/photocraft",
+      "category": "desenvolvimento",
+      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust - storytold/photocraft",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/soundcraft: SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust · Git",
+      "url": "https://github.com/storytold/soundcraft",
+      "category": "desenvolvimento",
+      "description": "SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust - storytold/soundcraft",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - storytold/vectorcraft: VectorCraft: An open-source vector art tool written from scratch in pure Rust · GitHub",
+      "url": "https://github.com/storytold/vectorcraft",
+      "category": "desenvolvimento",
+      "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust - storytold/vectorcraft",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - SubmitGame/awesome-decomp-games: Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered game",
+      "url": "https://github.com/SubmitGame/awesome-decomp-games",
+      "category": "desenvolvimento",
+      "description": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports. - SubmitGame/awesome-decomp-games",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - SunshineStream/Sunshine: Self-hosted game stream host for Moonlight. · GitHub",
+      "url": "https://github.com/LizardByte/Sunshine",
+      "category": "desenvolvimento",
+      "description": "Self-hosted game stream host for Moonlight. Contribute to SunshineStream/Sunshine development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos",
+        "linux",
+        "nvidia",
+        "self-hosted",
+        "software",
+        "streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - system32developer/StreamDockPluginSync · GitHub",
+      "url": "https://github.com/system32developer/StreamDockPluginSync",
+      "category": "desenvolvimento",
+      "description": "Contribute to system32developer/StreamDockPluginSync development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - TCNOco/TcNo-Acc-Switcher: A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisof",
+      "url": "https://github.com/TCNOco/TcNo-Acc-Switcher",
+      "category": "desenvolvimento",
+      "description": "A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others! - TCNOco/TcNo-Acc-Switcher",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - techgaun/active-forks: Find active github forks of a repo https://git.io/vSnrC · GitHub",
+      "url": "https://github.com/techgaun/active-forks",
+      "category": "desenvolvimento",
+      "description": "Find active github forks of a repo https://git.io/vSnrC - techgaun/active-forks",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - tkashkin/GameHub: All your games in one place · GitHub",
+      "url": "https://github.com/tkashkin/GameHub",
+      "category": "desenvolvimento",
+      "description": "All your games in one place. Contribute to tkashkin/GameHub development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - transmute-app/transmute: Self hosted file converter and compression tool for images, video, audio, json, excel ",
+      "url": "https://github.com/transmute-app/transmute",
+      "category": "desenvolvimento",
+      "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions! - transmute-app/transmute",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "produtividade",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - UmbraProjects/Nuvio-HTPC: Nuvio HTPC is a fork of Nuvio desktop with TV mode, adaptive hero and lots, lots more",
+      "url": "https://github.com/UmbraProjects/NuvioDesktop",
+      "category": "desenvolvimento",
+      "description": "Nuvio HTPC is a fork of Nuvio desktop with TV mode, adaptive hero and lots, lots more. - UmbraProjects/Nuvio-HTPC",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - UnderFusion/GameHQ: Controller-first Windows game capture with instant screenshots, replay clips, in-game galle",
+      "url": "https://github.com/underfusion/GameHQ",
+      "category": "desenvolvimento",
+      "description": "Controller-first Windows game capture with instant screenshots, replay clips, in-game gallery, 16-language UI, themes, and DualSense/XInput support. - UnderFusion/GameHQ",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "jogos",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - vguasta/hyperx-cloud-flight-battery-tray: Windows tray app for HyperX Cloud Flight Wireless — shows battery/mut",
+      "url": "https://github.com/vguasta/hyperx-cloud-flight-battery-tray",
+      "category": "desenvolvimento",
+      "description": "Windows tray app for HyperX Cloud Flight Wireless — shows battery/mute/charging. Based on srn/hyperx-cloud-flight-wireless. Battery % is an estimate. - vguasta/hyperx-cloud-flight-battery-tray",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - vinnyoliveira/epg-br · GitHub",
+      "url": "https://github.com/vinnyoliveira/epg-br",
+      "category": "desenvolvimento",
+      "description": "Contribute to vinnyoliveira/epg-br development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - VitorVilela7/wide-snes: Super Mario World (SNES) Widescreen Project · GitHub",
+      "url": "https://github.com/VitorVilela7/wide-snes",
+      "category": "desenvolvimento",
+      "description": "Super Mario World (SNES) Widescreen Project. Contribute to VitorVilela7/wide-snes development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - vivizzz007/vivi-music: Vivi-Music is an expressive Material 3–based YouTube Music client for Android. · GitHub",
+      "url": "https://github.com/vivizzz007/vivi-music",
+      "category": "desenvolvimento",
+      "description": "Vivi-Music is an expressive Material 3–based YouTube Music client for Android. - vivizzz007/vivi-music",
+      "tags": [
+        "android",
+        "audio",
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - vuejs/vitepress: Vite & Vue powered static site generator. · GitHub",
+      "url": "https://github.com/vuejs/vitepress",
+      "category": "desenvolvimento",
+      "description": "Vite & Vue powered static site generator. Contribute to vuejs/vitepress development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - wled/WLED: Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi! · GitHub",
+      "url": "https://github.com/wled/WLED",
+      "category": "desenvolvimento",
+      "description": "Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi! - wled/WLED",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - xKzin/IPTV-Brazuka · GitHub",
+      "url": "https://github.com/xKzin/IPTV-Brazuka",
+      "category": "desenvolvimento",
+      "description": "Contribute to xKzin/IPTV-Brazuka development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - Y0URD34TH/Project-GLD: Project GLD is a game library and download manager, which supports community made Lua sc",
+      "url": "https://github.com/Y0URD34TH/Project-GLD",
+      "category": "desenvolvimento",
+      "description": "Project GLD is a game library and download manager, which supports community made Lua scripts for downloading and searching games. - Y0URD34TH/Project-GLD",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - ycarofguth/obs-powergrid: Monitoramento de energia de tomadas inteligentes Tuya como overlay no OBS Studio · Gi",
+      "url": "https://github.com/ycarofguth/obs-powergrid",
+      "category": "desenvolvimento",
+      "description": "Monitoramento de energia de tomadas inteligentes Tuya como overlay no OBS Studio - ycarofguth/obs-powergrid",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - yungsamd17/Twitch-Live: 🎮🕹️👾 Sam's Twitch Live is your ultimate companion for staying connected with your favor",
+      "url": "https://github.com/yungsamd17/Twitch-Live",
+      "category": "desenvolvimento",
+      "description": "🎮🕹️👾 Sam's Twitch Live is your ultimate companion for staying connected with your favorite Twitch streams - yungsamd17/Twitch-Live",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "GitHub - z-huang/InnerTune: A Material 3 YouTube Music client for Android · GitHub",
+      "url": "https://github.com/z-huang/InnerTune",
+      "category": "desenvolvimento",
+      "description": "A Material 3 YouTube Music client for Android. Contribute to z-huang/InnerTune development by creating an account on GitHub.",
+      "tags": [
+        "android",
+        "audio",
         "desenvolvimento",
         "github"
       ],
@@ -105,7 +2210,7 @@
       "title": "gogdl",
       "url": "https://github.com/Heroic-Games-Launcher/heroic-gogdl",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Heroic-Games-Launcher/heroic-gogdl.",
+      "description": "GOG Downloading module for Heroic Games Launcher. Contribute to Heroic-Games-Launcher/heroic-gogdl development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -114,10 +2219,21 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Helix api support by zm3y · Pull Request #267 · Ndragomirov/twitch-now · GitHub",
+      "url": "https://github.com/Ndragomirov/twitch-now/pull/267",
+      "category": "desenvolvimento",
+      "description": "twitch now extension. Contribute to Ndragomirov/twitch-now development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Heroic Games Launcher",
       "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Heroic-Games-Launcher/HeroicGamesLauncher.",
+      "description": "A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS. - Heroic-Games-Launcher/HeroicGamesLauncher",
       "tags": [
         "desenvolvimento",
         "github",
@@ -163,424 +2279,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://git.eden-emu.dev/eden-emu/eden",
-      "url": "https://git.eden-emu.dev/eden-emu/eden",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em git.eden-emu.dev.",
-      "tags": [
-        "desenvolvimento"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://git.magicbean.dev/MagicBeanDev",
-      "url": "https://git.magicbean.dev/MagicBeanDev",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em git.magicbean.dev.",
-      "tags": [
-        "desenvolvimento"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://git.notrexed.dev/Hookshot/Hookshot",
       "url": "https://git.notrexed.dev/Hookshot/Hookshot",
       "category": "desenvolvimento",
       "description": "Ferramenta ou recurso para desenvolvimento disponível em git.notrexed.dev.",
       "tags": [
         "desenvolvimento"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://git.ryujinx.app/ryubing/ryujinx/-/releases",
-      "url": "https://git.ryujinx.app/ryubing/ryujinx/-/releases",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em git.ryujinx.app.",
-      "tags": [
-        "desenvolvimento"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/ActivityWatch/activitywatch",
-      "url": "https://github.com/ActivityWatch/activitywatch",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ActivityWatch/activitywatch.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Aegisub/Aegisub",
-      "url": "https://github.com/Aegisub/Aegisub",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Aegisub/Aegisub.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/assembly-tool-SPT",
-      "url": "https://github.com/alazter/assembly-tool-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/assembly-tool-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/bento-SPT",
-      "url": "https://github.com/alazter/bento-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/bento-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/Borderless-Gaming",
-      "url": "https://github.com/alazter/Borderless-Gaming",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/Borderless-Gaming.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/bot-generator-SPT",
-      "url": "https://github.com/alazter/bot-generator-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/bot-generator-SPT.",
-      "tags": [
-        "automacao",
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/build-SPT",
-      "url": "https://github.com/alazter/build-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/build-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/db-website",
-      "url": "https://github.com/alazter/db-website",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/db-website.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/EftPatchHelper-SPT",
-      "url": "https://github.com/alazter/EftPatchHelper-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/EftPatchHelper-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/forge-SPT",
-      "url": "https://github.com/alazter/forge-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/forge-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/GhostGamesLauncher",
-      "url": "https://github.com/alazter/GhostGamesLauncher",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/GhostGamesLauncher.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/installer-SPT",
-      "url": "https://github.com/alazter/installer-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/installer-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/launcher-patchgen-SPT",
-      "url": "https://github.com/alazter/launcher-patchgen-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/launcher-patchgen-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/launcherTarkov",
-      "url": "https://github.com/alazter/launcherTarkov",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/launcherTarkov.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/loot-dump-processor-SPT",
-      "url": "https://github.com/alazter/loot-dump-processor-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/loot-dump-processor-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/mod-examples-SPT",
-      "url": "https://github.com/alazter/mod-examples-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/mod-examples-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/modulesSPT",
-      "url": "https://github.com/alazter/modulesSPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/modulesSPT.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/myrient-downloader",
-      "url": "https://github.com/alazter/myrient-downloader",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/myrient-downloader.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/nexus-downloader",
-      "url": "https://github.com/alazter/nexus-downloader",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/nexus-downloader.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/patcher-SPT",
-      "url": "https://github.com/alazter/patcher-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/patcher-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/PatcherPizza-SPT",
-      "url": "https://github.com/alazter/PatcherPizza-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/PatcherPizza-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/screenpipe",
-      "url": "https://github.com/alazter/screenpipe",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/screenpipe.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/server-csharp-SPT",
-      "url": "https://github.com/alazter/server-csharp-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/server-csharp-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/server-mod-examplesSPT",
-      "url": "https://github.com/alazter/server-mod-examplesSPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/server-mod-examplesSPT.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/serverSPT",
-      "url": "https://github.com/alazter/serverSPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/serverSPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/sp-tarkov-website-SPT",
-      "url": "https://github.com/alazter/sp-tarkov-website-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/sp-tarkov-website-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/spt-item-finder-SPT",
-      "url": "https://github.com/alazter/spt-item-finder-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/spt-item-finder-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/wiki-SPT",
-      "url": "https://github.com/alazter/wiki-SPT",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alazter/wiki-SPT.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Aleksoid1978/MPC-BE",
-      "url": "https://github.com/Aleksoid1978/MPC-BE",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Aleksoid1978/MPC-BE.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alexandrewillame/Attack-Shark-Profile-Switcher",
-      "url": "https://github.com/alexandrewillame/Attack-Shark-Profile-Switcher",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: alexandrewillame/Attack-Shark-Profile-Switcher.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/amir1376/ab-download-manager",
-      "url": "https://github.com/amir1376/ab-download-manager",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: amir1376/ab-download-manager.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/anthonycaccese/art-book-next-es-de",
-      "url": "https://github.com/anthonycaccese/art-book-next-es-de",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: anthonycaccese/art-book-next-es-de.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/beeradmoore/dlss-swapper",
-      "url": "https://github.com/beeradmoore/dlss-swapper",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: beeradmoore/dlss-swapper.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/betorbr/betor-catalog",
-      "url": "https://github.com/betorbr/betor-catalog",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: betorbr/betor-catalog.",
-      "tags": [
-        "desenvolvimento",
-        "github"
       ],
       "added_at": "2026-12-22"
     },
@@ -596,558 +2300,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/blakeblackshear/frigate",
-      "url": "https://github.com/blakeblackshear/frigate",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: blakeblackshear/frigate.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/bottlesdevs/bottles",
-      "url": "https://github.com/bottlesdevs/bottles",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: bottlesdevs/bottles.",
-      "tags": [
-        "automacao",
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/boykopovar/AnyPS5",
-      "url": "https://github.com/boykopovar/AnyPS5",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: boykopovar/AnyPS5.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/bradrevans/myrient-downloader",
-      "url": "https://github.com/bradrevans/myrient-downloader",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: bradrevans/myrient-downloader.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/brahmkshatriya/echo",
-      "url": "https://github.com/brahmkshatriya/echo",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: brahmkshatriya/echo.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/browser-use/video-use",
-      "url": "https://github.com/browser-use/video-use",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: browser-use/video-use.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial",
-        "video",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/ChaoticSi1ence/SlimBrave-Neo",
-      "url": "https://github.com/ChaoticSi1ence/SlimBrave-Neo",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ChaoticSi1ence/SlimBrave-Neo.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
-      "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: CharlotteCross1998/awesome-game-decompilations.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos",
-        "open-source"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/clshortfuse/renodx",
-      "url": "https://github.com/clshortfuse/renodx",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: clshortfuse/renodx.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/codecrafters-io/build-your-own-x",
-      "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: codecrafters-io/build-your-own-x.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/codexu/note-gen",
-      "url": "https://github.com/codexu/note-gen",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: codexu/note-gen.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/codiren/KServerMod",
-      "url": "https://github.com/codiren/KServerMod",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: codiren/KServerMod.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/cranebeaker/coop-anything",
-      "url": "https://github.com/cranebeaker/coop-anything",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: cranebeaker/coop-anything.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/crmne/fastpotify",
-      "url": "https://github.com/crmne/fastpotify",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: crmne/fastpotify.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "linux",
-        "música",
-        "rust",
-        "software",
-        "sound",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/CubE135/hyperx-cloud-flight-s-battery-monitor",
-      "url": "https://github.com/CubE135/hyperx-cloud-flight-s-battery-monitor",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: CubE135/hyperx-cloud-flight-s-battery-monitor.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/D4Vinci/Scrapling",
-      "url": "https://github.com/D4Vinci/Scrapling",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: D4Vinci/Scrapling.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/DaniilSokolyuk/video2dlssnr",
-      "url": "https://github.com/DaniilSokolyuk/video2dlssnr",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: DaniilSokolyuk/video2dlssnr.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial",
-        "jogos",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Davidona/StreamVault-IPTV",
-      "url": "https://github.com/Davidona/StreamVault-IPTV",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Davidona/StreamVault-IPTV.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: debpalash/VoiceStudio.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/dgtlmoon/changedetection.io",
-      "url": "https://github.com/dgtlmoon/changedetection.io",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: dgtlmoon/changedetection.io.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Dingo-Shenanigans/ReSkate",
-      "url": "https://github.com/Dingo-Shenanigans/ReSkate",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Dingo-Shenanigans/ReSkate.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Doezer/Questarr",
-      "url": "https://github.com/Doezer/Questarr",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Doezer/Questarr.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/elripalda/RecompLauncher",
-      "url": "https://github.com/elripalda/RecompLauncher",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: elripalda/RecompLauncher.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/elripalda/RecompStore",
-      "url": "https://github.com/elripalda/RecompStore",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: elripalda/RecompStore.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/EpicenterHQ/epicenter",
-      "url": "https://github.com/EpicenterHQ/epicenter",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: EpicenterHQ/epicenter.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/every-app/open-seo",
-      "url": "https://github.com/every-app/open-seo",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: every-app/open-seo.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/exefer/ns-emu-mod-downloader",
-      "url": "https://github.com/exefer/ns-emu-mod-downloader",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: exefer/ns-emu-mod-downloader.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/File-New-Project/EarTrumpet",
-      "url": "https://github.com/File-New-Project/EarTrumpet",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: File-New-Project/EarTrumpet.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/FilipePS/Traduzir-paginas-web",
-      "url": "https://github.com/FilipePS/Traduzir-paginas-web",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: FilipePS/Traduzir-paginas-web.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/fmhy",
-      "url": "https://github.com/fmhy",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em github.com.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/fredolx/open-tv",
-      "url": "https://github.com/fredolx/open-tv",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: fredolx/open-tv.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "iptv",
-        "software",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Freminet/ScarlettX",
-      "url": "https://github.com/Freminet/ScarlettX",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Freminet/ScarlettX.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Geomitron/Bridge",
-      "url": "https://github.com/Geomitron/Bridge",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Geomitron/Bridge.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/github/spec-kit",
-      "url": "https://github.com/github/spec-kit",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: github/spec-kit.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/go-forgejo/forgejo",
       "url": "https://github.com/go-forgejo/forgejo",
       "category": "desenvolvimento",
       "description": "Projeto no GitHub: go-forgejo/forgejo.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/gorilla-devs/GDLauncher",
-      "url": "https://github.com/gorilla-devs/GDLauncher",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: gorilla-devs/GDLauncher.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/GosuDRM/TTV-AB",
-      "url": "https://github.com/GosuDRM/TTV-AB",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: GosuDRM/TTV-AB.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/GustavoReset/ResetExplode",
-      "url": "https://github.com/GustavoReset/ResetExplode",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: GustavoReset/ResetExplode.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/GyulyVGC/sniffnet",
-      "url": "https://github.com/GyulyVGC/sniffnet",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: GyulyVGC/sniffnet.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/h4ckf0r0day/obscura",
-      "url": "https://github.com/h4ckf0r0day/obscura",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: h4ckf0r0day/obscura.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/HDInnovations/UNIT3D",
-      "url": "https://github.com/HDInnovations/UNIT3D",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: HDInnovations/UNIT3D.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/HemantKArya/BloomeeTunes",
-      "url": "https://github.com/HemantKArya/BloomeeTunes",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: HemantKArya/BloomeeTunes.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/higuzord/backdrop-studio",
-      "url": "https://github.com/higuzord/backdrop-studio",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: higuzord/backdrop-studio.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/hiz0147/HizSteamButton",
-      "url": "https://github.com/hiz0147/HizSteamButton",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: hiz0147/HizSteamButton.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/hluk/CopyQ",
-      "url": "https://github.com/hluk/CopyQ",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: hluk/CopyQ.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/hugohe3/ppt-master",
-      "url": "https://github.com/hugohe3/ppt-master",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: hugohe3/ppt-master.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block",
-      "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: HyperFinal/Twitch-Retold-Desktop-Android-ad-block.",
-      "tags": [
-        "android",
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/iptv-org/awesome-iptv",
-      "url": "https://github.com/iptv-org/awesome-iptv",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: iptv-org/awesome-iptv.",
       "tags": [
         "desenvolvimento",
         "github"
@@ -1166,214 +2322,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/Jaggernaut555/midi-mixer-voicemeeter",
-      "url": "https://github.com/Jaggernaut555/midi-mixer-voicemeeter",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Jaggernaut555/midi-mixer-voicemeeter.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/jamiepine/voicebox",
-      "url": "https://github.com/jamiepine/voicebox",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: jamiepine/voicebox.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/janhq/jan",
-      "url": "https://github.com/janhq/jan",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: janhq/jan.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/jdsgnrinfo/OpenShark",
-      "url": "https://github.com/jdsgnrinfo/OpenShark",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: jdsgnrinfo/OpenShark.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/jojodogm-ctrl/emufii",
-      "url": "https://github.com/jojodogm-ctrl/emufii",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: jojodogm-ctrl/emufii.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/JosefNemec/Playnite",
-      "url": "https://github.com/JosefNemec/Playnite",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: JosefNemec/Playnite.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/jub0t/concat",
-      "url": "https://github.com/jub0t/concat",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: jub0t/concat.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/JunkFood02/Seal",
-      "url": "https://github.com/JunkFood02/Seal",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: JunkFood02/Seal.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/kando-menu/kando",
-      "url": "https://github.com/kando-menu/kando",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: kando-menu/kando.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/KenneyNL/Adobe-Alternatives",
-      "url": "https://github.com/KenneyNL/Adobe-Alternatives",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: KenneyNL/Adobe-Alternatives.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/KittenML/KittenTTS",
-      "url": "https://github.com/KittenML/KittenTTS",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: KittenML/KittenTTS.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/koiverse/ArchiveTune",
-      "url": "https://github.com/koiverse/ArchiveTune",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: koiverse/ArchiveTune.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/KuroLabs/stegcloak",
-      "url": "https://github.com/KuroLabs/stegcloak",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: KuroLabs/stegcloak.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/kwsch/PKHeX",
-      "url": "https://github.com/kwsch/PKHeX",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: kwsch/PKHeX.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/KytyPS5/KytyPS5",
-      "url": "https://github.com/KytyPS5/KytyPS5",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: KytyPS5/KytyPS5.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/LANCommander/LANCommander",
-      "url": "https://github.com/LANCommander/LANCommander",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: LANCommander/LANCommander.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/LizardByte/Sunshine",
-      "url": "https://github.com/LizardByte/Sunshine",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: LizardByte/Sunshine.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos",
-        "linux",
-        "nvidia",
-        "self-hosted",
-        "software",
-        "streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/localsend/localsend",
-      "url": "https://github.com/localsend/localsend",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: localsend/localsend.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/LooperSalty/AnyXboxX",
       "url": "https://github.com/LooperSalty/AnyXboxX",
       "category": "desenvolvimento",
@@ -1381,168 +2329,6 @@
       "tags": [
         "desenvolvimento",
         "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/louislam/dockge",
-      "url": "https://github.com/louislam/dockge",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: louislam/dockge.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/louislam/uptime-kuma",
-      "url": "https://github.com/louislam/uptime-kuma",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: louislam/uptime-kuma.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Lovely-Sim-Racing/lovely-dashboard",
-      "url": "https://github.com/Lovely-Sim-Racing/lovely-dashboard",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Lovely-Sim-Racing/lovely-dashboard.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Lysagxra/BunkrDownloader",
-      "url": "https://github.com/Lysagxra/BunkrDownloader",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Lysagxra/BunkrDownloader.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/madoiscool/LuaTools",
-      "url": "https://github.com/madoiscool/LuaTools",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: madoiscool/LuaTools.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/MaxLastBreath/nx-optimizer",
-      "url": "https://github.com/MaxLastBreath/nx-optimizer",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: MaxLastBreath/nx-optimizer.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/maxrave-dev/SimpMusic",
-      "url": "https://github.com/maxrave-dev/SimpMusic",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: maxrave-dev/SimpMusic.",
-      "tags": [
-        "audio",
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Merserk/dlss5-visual-enhancer",
-      "url": "https://github.com/Merserk/dlss5-visual-enhancer",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Merserk/dlss5-visual-enhancer.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/MetrolistGroup/Metrolist",
-      "url": "https://github.com/MetrolistGroup/Metrolist",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: MetrolistGroup/Metrolist.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/microsoft/PowerToys",
-      "url": "https://github.com/microsoft/PowerToys",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: microsoft/PowerToys.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/microsoft/windows-rs",
-      "url": "https://github.com/microsoft/windows-rs",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: microsoft/windows-rs.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/mifi/lossless-cut",
-      "url": "https://github.com/mifi/lossless-cut",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: mifi/lossless-cut.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "open-source"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/MiraboxSpace/StreamDock-Plugin-SDK",
-      "url": "https://github.com/MiraboxSpace/StreamDock-Plugin-SDK",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: MiraboxSpace/StreamDock-Plugin-SDK.",
-      "tags": [
-        "desenvolvimento",
-        "extensao",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/ModernFlyouts-Community/ModernFlyouts",
-      "url": "https://github.com/ModernFlyouts-Community/ModernFlyouts",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ModernFlyouts-Community/ModernFlyouts.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -1555,376 +2341,6 @@
         "audio",
         "desenvolvimento",
         "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: morluto/rea.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/MorpheApp",
-      "url": "https://github.com/MorpheApp",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em github.com.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/mtkennerly/ludusavi",
-      "url": "https://github.com/mtkennerly/ludusavi",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: mtkennerly/ludusavi.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/mtkennerly/ludusavi-playnite",
-      "url": "https://github.com/mtkennerly/ludusavi-playnite",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: mtkennerly/ludusavi-playnite.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Myster-Tee/NxFileViewer",
-      "url": "https://github.com/Myster-Tee/NxFileViewer",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Myster-Tee/NxFileViewer.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/nathanael540/nuvio-fontes-ptbr-plugin",
-      "url": "https://github.com/nathanael540/nuvio-fontes-ptbr-plugin",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: nathanael540/nuvio-fontes-ptbr-plugin.",
-      "tags": [
-        "desenvolvimento",
-        "extensao",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Ndragomirov/twitch-now/pull/267",
-      "url": "https://github.com/Ndragomirov/twitch-now/pull/267",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Ndragomirov/twitch-now.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/open-webui/open-webui",
-      "url": "https://github.com/open-webui/open-webui",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: open-webui/open-webui.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/openclaw/openclaw",
-      "url": "https://github.com/openclaw/openclaw",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: openclaw/openclaw.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/openinterpreter/openinterpreter",
-      "url": "https://github.com/openinterpreter/openinterpreter",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: openinterpreter/openinterpreter.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/OpenLoco/OpenLoco/",
-      "url": "https://github.com/OpenLoco/OpenLoco/",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: OpenLoco/OpenLoco.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos",
-        "mod",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/openobserve/openobserve",
-      "url": "https://github.com/openobserve/openobserve",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: openobserve/openobserve.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/optiscaler/OptiScaler",
-      "url": "https://github.com/optiscaler/OptiScaler",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: optiscaler/OptiScaler.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/OuterTune/OuterTune",
-      "url": "https://github.com/OuterTune/OuterTune",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: OuterTune/OuterTune.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/pabloviniciustbbt/LegendaLivre",
-      "url": "https://github.com/pabloviniciustbbt/LegendaLivre",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: pabloviniciustbbt/LegendaLivre.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/PaddlePaddle/PaddleOCR",
-      "url": "https://github.com/PaddlePaddle/PaddleOCR",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: PaddlePaddle/PaddleOCR.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: PathOfBuildingCommunity/PathOfBuilding-PoE2.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/pear-devs/pear-desktop",
-      "url": "https://github.com/pear-devs/pear-desktop",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: pear-devs/pear-desktop.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/pelican-dev/panel",
-      "url": "https://github.com/pelican-dev/panel",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: pelican-dev/panel.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/pinokiocomputer/pinokio",
-      "url": "https://github.com/pinokiocomputer/pinokio",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: pinokiocomputer/pinokio.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/plaramee1/laptrace",
-      "url": "https://github.com/plaramee1/laptrace",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: plaramee1/laptrace.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/pre-martin/SimHubPropertyServer",
-      "url": "https://github.com/pre-martin/SimHubPropertyServer",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: pre-martin/SimHubPropertyServer.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/ProdigyV21/ARVIO",
-      "url": "https://github.com/ProdigyV21/ARVIO",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ProdigyV21/ARVIO.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Producdevity/EmuReady",
-      "url": "https://github.com/Producdevity/EmuReady",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Producdevity/EmuReady.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/pterodactyl/panel",
-      "url": "https://github.com/pterodactyl/panel",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: pterodactyl/panel.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/qbittorrent/qBittorrent",
-      "url": "https://github.com/qbittorrent/qBittorrent",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: qbittorrent/qBittorrent.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/qmk/qmk_firmware",
-      "url": "https://github.com/qmk/qmk_firmware",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: qmk/qmk_firmware.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/QwenLM/Qwen-Image",
-      "url": "https://github.com/QwenLM/Qwen-Image",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: QwenLM/Qwen-Image.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/QwenLM/Qwen3-Coder",
-      "url": "https://github.com/QwenLM/Qwen3-Coder",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: QwenLM/Qwen3-Coder.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/QwenLM/Qwen3-Omni",
-      "url": "https://github.com/QwenLM/Qwen3-Omni",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: QwenLM/Qwen3-Omni.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/QwenLM/Qwen3-VL",
-      "url": "https://github.com/QwenLM/Qwen3-VL",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: QwenLM/Qwen3-VL.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/QwenLM/Qwen3.6",
-      "url": "https://github.com/QwenLM/Qwen3.6",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: QwenLM/Qwen3.6.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -1949,548 +2365,6 @@
         "desenvolvimento",
         "github",
         "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Ramys/Iptv-Brasil-2026",
-      "url": "https://github.com/Ramys/Iptv-Brasil-2026",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Ramys/Iptv-Brasil-2026.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/rashevskyv/dbi",
-      "url": "https://github.com/rashevskyv/dbi",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: rashevskyv/dbi.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Regncreative/Pulse",
-      "url": "https://github.com/Regncreative/Pulse",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Regncreative/Pulse.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Rgosh/ac-pro-engineer",
-      "url": "https://github.com/Rgosh/ac-pro-engineer",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Rgosh/ac-pro-engineer.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/rustdesk/rustdesk",
-      "url": "https://github.com/rustdesk/rustdesk",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: rustdesk/rustdesk.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/ryanbr/TwitchAdSolutions",
-      "url": "https://github.com/ryanbr/TwitchAdSolutions",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ryanbr/TwitchAdSolutions.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/RyGT-Team/rygt7",
-      "url": "https://github.com/RyGT-Team/rygt7",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: RyGT-Team/rygt7.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/safing/portmaster",
-      "url": "https://github.com/safing/portmaster",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: safing/portmaster.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/SamidyFR/Virgil",
-      "url": "https://github.com/SamidyFR/Virgil",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: SamidyFR/Virgil.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Samuel-SSLabs/Port-Integration",
-      "url": "https://github.com/Samuel-SSLabs/Port-Integration",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Samuel-SSLabs/Port-Integration.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/ShareX/ShareX",
-      "url": "https://github.com/ShareX/ShareX",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ShareX/ShareX.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Sidekick-Poe/Sidekick",
-      "url": "https://github.com/Sidekick-Poe/Sidekick",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Sidekick-Poe/Sidekick.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/SigNoz/signoz",
-      "url": "https://github.com/SigNoz/signoz",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: SigNoz/signoz.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/sindresorhus/awesome",
-      "url": "https://github.com/sindresorhus/awesome",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: sindresorhus/awesome.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/SpikeHD/Dorion",
-      "url": "https://github.com/SpikeHD/Dorion",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: SpikeHD/Dorion.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/spocky/miproja1",
-      "url": "https://github.com/spocky/miproja1",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: spocky/miproja1.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/steveseguin/vdo.ninja",
-      "url": "https://github.com/steveseguin/vdo.ninja",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: steveseguin/vdo.ninja.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Stirling-Tools/stirling-pdf",
-      "url": "https://github.com/Stirling-Tools/stirling-pdf",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Stirling-Tools/stirling-pdf.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/artcraft",
-      "url": "https://github.com/storytold/artcraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/artcraft.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/craft-anything",
-      "url": "https://github.com/storytold/craft-anything",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/craft-anything.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/designcraft",
-      "url": "https://github.com/storytold/designcraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/designcraft.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/effectcraft",
-      "url": "https://github.com/storytold/effectcraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/effectcraft.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/filmcraft",
-      "url": "https://github.com/storytold/filmcraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/filmcraft.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/lightcraft",
-      "url": "https://github.com/storytold/lightcraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/lightcraft.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/pdfcraft",
-      "url": "https://github.com/storytold/pdfcraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/pdfcraft.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/photocraft",
-      "url": "https://github.com/storytold/photocraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/photocraft.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/soundcraft",
-      "url": "https://github.com/storytold/soundcraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/soundcraft.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/vectorcraft",
-      "url": "https://github.com/storytold/vectorcraft",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: storytold/vectorcraft.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/SubmitGame/awesome-decomp-games",
-      "url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: SubmitGame/awesome-decomp-games.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/system32developer/StreamDockPluginSync",
-      "url": "https://github.com/system32developer/StreamDockPluginSync",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: system32developer/StreamDockPluginSync.",
-      "tags": [
-        "desenvolvimento",
-        "extensao",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/TCNOco/TcNo-Acc-Switcher",
-      "url": "https://github.com/TCNOco/TcNo-Acc-Switcher",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: TCNOco/TcNo-Acc-Switcher.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/techgaun/active-forks",
-      "url": "https://github.com/techgaun/active-forks",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: techgaun/active-forks.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/tkashkin/GameHub",
-      "url": "https://github.com/tkashkin/GameHub",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: tkashkin/GameHub.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/transmute-app/transmute",
-      "url": "https://github.com/transmute-app/transmute",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: transmute-app/transmute.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/UmbraProjects/NuvioDesktop",
-      "url": "https://github.com/UmbraProjects/NuvioDesktop",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: UmbraProjects/NuvioDesktop.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/underfusion/GameHQ",
-      "url": "https://github.com/underfusion/GameHQ",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: underfusion/GameHQ.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/vguasta/hyperx-cloud-flight-battery-tray",
-      "url": "https://github.com/vguasta/hyperx-cloud-flight-battery-tray",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: vguasta/hyperx-cloud-flight-battery-tray.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/vinnyoliveira/epg-br",
-      "url": "https://github.com/vinnyoliveira/epg-br",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: vinnyoliveira/epg-br.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/VitorVilela7/wide-snes",
-      "url": "https://github.com/VitorVilela7/wide-snes",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: VitorVilela7/wide-snes.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/vivizzz007/vivi-music",
-      "url": "https://github.com/vivizzz007/vivi-music",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: vivizzz007/vivi-music.",
-      "tags": [
-        "audio",
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/vuejs/vitepress",
-      "url": "https://github.com/vuejs/vitepress",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: vuejs/vitepress.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/wled/WLED",
-      "url": "https://github.com/wled/WLED",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: wled/WLED.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/xKzin/IPTV-Brazuka",
-      "url": "https://github.com/xKzin/IPTV-Brazuka",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: xKzin/IPTV-Brazuka.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Y0URD34TH/Project-GLD",
-      "url": "https://github.com/Y0URD34TH/Project-GLD",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Y0URD34TH/Project-GLD.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/ycarofguth/obs-powergrid",
-      "url": "https://github.com/ycarofguth/obs-powergrid",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ycarofguth/obs-powergrid.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/yungsamd17/Twitch-Live",
-      "url": "https://github.com/yungsamd17/Twitch-Live",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: yungsamd17/Twitch-Live.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/z-huang/InnerTune",
-      "url": "https://github.com/z-huang/InnerTune",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: z-huang/InnerTune.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/Zagitta/gpu-unlock",
-      "url": "https://github.com/Zagitta/gpu-unlock",
-      "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Zagitta/gpu-unlock.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -2540,17 +2414,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://techgaun.github.io/active-forks/index.html",
-      "url": "https://techgaun.github.io/active-forks/index.html",
-      "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em techgaun.github.io.",
-      "tags": [
-        "desenvolvimento",
-        "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.pythonanywhere.com/",
       "url": "https://www.pythonanywhere.com/",
       "category": "desenvolvimento",
@@ -2574,12 +2437,13 @@
       "title": "Hydra Launcher",
       "url": "https://github.com/hydralauncher/hydra",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: hydralauncher/hydra.",
+      "description": "Hydra Launcher is an open-source gaming platform created to be the single tool that you need - hydralauncher/hydra",
       "tags": [
         "desenvolvimento",
         "github",
         "jogos",
         "launcher",
+        "open-source",
         "software",
         "windows"
       ],
@@ -2589,7 +2453,7 @@
       "title": "IPTV-org",
       "url": "https://github.com/iptv-org/iptv",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: iptv-org/iptv.",
+      "description": "Collection of publicly available IPTV channels from all over the world - iptv-org/iptv",
       "tags": [
         "desenvolvimento",
         "github",
@@ -2601,7 +2465,7 @@
       "title": "Jellyfin",
       "url": "https://github.com/jellyfin/jellyfin",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: jellyfin/jellyfin.",
+      "description": "The Free Software Media System - Server Backend & API - jellyfin/jellyfin",
       "tags": [
         "desenvolvimento",
         "github",
@@ -2618,7 +2482,7 @@
       "title": "JKSM",
       "url": "https://github.com/J-D-K/JKSM",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: J-D-K/JKSM.",
+      "description": "JK's Save Manager for 3DS. Contribute to J-D-K/JKSM development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github"
@@ -2629,10 +2493,11 @@
       "title": "Legendary",
       "url": "https://github.com/derrod/legendary",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: derrod/legendary.",
+      "description": "Legendary - A free and open-source replacement for the Epic Games Launcher - legendary-gl/legendary",
       "tags": [
         "desenvolvimento",
-        "github"
+        "github",
+        "open-source"
       ],
       "added_at": "2026-12-22"
     },
@@ -2640,7 +2505,7 @@
       "title": "Lutris",
       "url": "https://github.com/lutris/lutris",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: lutris/lutris.",
+      "description": "Lutris desktop client. Contribute to lutris/lutris development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -2652,10 +2517,31 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Magic Bean - Magic Bean",
+      "url": "https://git.magicbean.dev/MagicBeanDev",
+      "category": "desenvolvimento",
+      "description": "Magic Bean code",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Making sure you're not a bot!",
+      "url": "https://git.ryujinx.app/ryubing/ryujinx/-/releases",
+      "category": "desenvolvimento",
+      "description": "Ferramenta ou recurso para desenvolvimento disponível em git.ryujinx.app.",
+      "tags": [
+        "automacao",
+        "desenvolvimento"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "MAME ROMS",
       "url": "https://gist.github.com/vmartins/b7217b5db318b3fa3687e5074fa6ca34",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: vmartins/b7217b5db318b3fa3687e5074fa6ca34.",
+      "description": "MAME download all roms arcade (2/2). GitHub Gist: instantly share code, notes, and snippets.",
       "tags": [
         "desenvolvimento",
         "github"
@@ -2666,7 +2552,19 @@
       "title": "Manifesto Ludusavi",
       "url": "https://github.com/mtkennerly/ludusavi-manifest",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: mtkennerly/ludusavi-manifest.",
+      "description": "Backup info for PC game saves. Contribute to mtkennerly/ludusavi-manifest development by creating an account on GitHub.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "MorpheApp · GitHub",
+      "url": "https://github.com/MorpheApp",
+      "category": "desenvolvimento",
+      "description": "MorpheApp has 26 repositories available. Follow their code on GitHub.",
       "tags": [
         "desenvolvimento",
         "github"
@@ -2677,7 +2575,7 @@
       "title": "MPC-HC",
       "url": "https://github.com/clsid2/mpc-hc",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: clsid2/mpc-hc.",
+      "description": "Media Player Classic. Contribute to clsid2/mpc-hc development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -2702,7 +2600,7 @@
       "title": "Nile",
       "url": "https://github.com/imLinguin/nile",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: imLinguin/nile.",
+      "description": "Unofficial Amazon Games client. Contribute to imLinguin/nile development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "design",
@@ -2714,13 +2612,14 @@
       "title": "OpenRCT2",
       "url": "https://github.com/OpenRCT2/OpenRCT2",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: OpenRCT2/OpenRCT2.",
+      "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢 - OpenRCT2/OpenRCT2",
       "tags": [
         "desenvolvimento",
         "github",
         "jogos",
         "linux",
         "mod",
+        "open-source",
         "windows"
       ],
       "added_at": "2026-12-22"
@@ -2729,11 +2628,12 @@
       "title": "OpenTrack",
       "url": "https://github.com/opentrack/opentrack",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: opentrack/opentrack.",
+      "description": "Head tracking software for MS Windows, Linux, and Apple OSX - opentrack/opentrack",
       "tags": [
         "desenvolvimento",
         "github",
         "jogos",
+        "linux",
         "mod",
         "software",
         "windows"
@@ -2744,7 +2644,7 @@
       "title": "OpenTTD JGR's Patchpack",
       "url": "https://github.com/JGRennison/OpenTTD-patches",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: JGRennison/OpenTTD-patches.",
+      "description": "OpenTTD - http://www.openttd.org/ - with additional patches - JGRennison/OpenTTD-patches",
       "tags": [
         "desenvolvimento",
         "github",
@@ -2758,7 +2658,7 @@
       "title": "PilotsDeck",
       "url": "https://github.com/Fragtality/PilotsDeck",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Fragtality/PilotsDeck.",
+      "description": "Directly control the FlightSim from your StreamDeck! - Fragtality/PilotsDeck",
       "tags": [
         "desenvolvimento",
         "github",
@@ -2768,14 +2668,14 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Qwen",
-      "url": "https://github.com/QwenLM",
+      "title": "Pip",
+      "url": "https://pypi.org/",
       "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento: Qwen (github.com).",
+      "description": "The Python Package Index (PyPI) is a repository of software for the Python programming language.",
       "tags": [
         "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
+        "geral",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -2783,7 +2683,7 @@
       "title": "Single Player Tarkov",
       "url": "https://github.com/sp-tarkov",
       "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento: Single Player Tarkov (github.com).",
+      "description": "SPT has 21 repositories available. Follow their code on GitHub.",
       "tags": [
         "desenvolvimento",
         "github"
@@ -2794,7 +2694,7 @@
       "title": "StreamDeckSimHubPlugin",
       "url": "https://github.com/pre-martin/StreamDeckSimHubPlugin",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: pre-martin/StreamDeckSimHubPlugin.",
+      "description": "Keep your Stream Deck buttons in sync with SimHub (and your simulation) - pre-martin/StreamDeckSimHubPlugin",
       "tags": [
         "desenvolvimento",
         "extensao",
@@ -2806,7 +2706,7 @@
       "title": "StreamDock Plugins",
       "url": "https://github.com/MiraboxSpace/StreamDock-Plugins",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: MiraboxSpace/StreamDock-Plugins.",
+      "description": "Contribute to MiraboxSpace/StreamDock-Plugins development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "extensao",
@@ -2820,9 +2720,10 @@
       "title": "Switch Ultrawide Mods",
       "url": "https://github.com/Fl4sh9174/Switch-Ultrawide-Mods",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Fl4sh9174/Switch-Ultrawide-Mods.",
+      "description": "Contribute to Fl4sh9174/Switch-Emulator-Ultrawide-FPS-Mods development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
+        "emulador",
         "github",
         "jogos",
         "mod",
@@ -2834,7 +2735,7 @@
       "title": "UniGetUI",
       "url": "https://github.com/Devolutions/UniGetUI",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: Devolutions/UniGetUI.",
+      "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers - Devolutions/UniGetUI",
       "tags": [
         "desenvolvimento",
         "design",
@@ -2851,7 +2752,7 @@
       "title": "Vite",
       "url": "https://github.com/vitejs/vite",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: vitejs/vite.",
+      "description": "Next generation frontend tooling. It's fast! Contribute to vitejs/vite development by creating an account on GitHub.",
       "tags": [
         "desenvolvimento",
         "github"
@@ -2859,10 +2760,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "votv.dev",
+      "title": "Voices of the Void",
       "url": "https://votv.dev/",
       "category": "desenvolvimento",
-      "description": "Ferramenta ou recurso para desenvolvimento disponível em votv.dev.",
+      "description": "Official page for Voices of the Void!",
       "tags": [
         "desenvolvimento"
       ],
@@ -2872,8 +2773,9 @@
       "title": "YTMdesktop",
       "url": "https://github.com/ytmdesktop/ytmdesktop",
       "category": "desenvolvimento",
-      "description": "Projeto no GitHub: ytmdesktop/ytmdesktop.",
+      "description": "A Desktop App for YouTube Music. Contribute to ytmdesktop/ytmdesktop development by creating an account on GitHub.",
       "tags": [
+        "audio",
         "desenvolvimento",
         "github",
         "linux",

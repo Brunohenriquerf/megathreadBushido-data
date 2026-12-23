@@ -42,6 +42,18 @@
         "produtividade"
       ],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "Nazi Zombies: Portable",
+      "url": "https://nzp.gay/",
+      "category": "produtividade",
+      "description": "Call of Duty: Zombies reimplementation targetting several platforms. https://docs.nzp.gay/",
+      "tags": [
+        "geral",
+        "produtividade",
+        "web"
+      ],
+      "added_at": "2026-12-22"
     }
   ]
 }

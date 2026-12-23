@@ -3,12 +3,61 @@
   "name": "Ferramentas e Utilidades",
   "items": [
     {
-      "title": "Ferramenta. net",
-      "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-tool-install",
+      "title": "Chocolatey",
+      "url": "https://chocolatey.org/",
       "category": "ferramentas-e-utilidades",
-      "description": "Ferramenta online ou utilitário: Ferramenta. net (learn.microsoft.com).",
+      "description": "Chocolatey is software management automation for Windows that wraps installers, executables, zips, and scripts into compiled packages. Chocolatey integrates w/SCCM, Puppet, Chef, etc. Chocolatey is trusted by businesses to manage softwar...",
       "tags": [
         "ferramentas-e-utilidades",
+        "geral",
+        "web",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "cobalt",
+      "url": "https://cobalt.tools/",
+      "category": "ferramentas-e-utilidades",
+      "description": "cobalt lets you save what you love without ads, tracking, paywalls or other nonsense. just paste the link and you",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Colher",
+      "url": "https://scoop.sh/",
+      "category": "ferramentas-e-utilidades",
+      "description": "A command-line installer for Windows",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "web",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Colors free tools",
+      "url": "https://pinetools.com/c-colors/",
+      "category": "ferramentas-e-utilidades",
+      "description": "Color picker, tools for modifying or generating colors",
+      "tags": [
+        "ferramentas-e-utilidades"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "FenixFlix - Stremio Addons",
+      "url": "https://stremio-addons.net/addons/fenixflix",
+      "category": "ferramentas-e-utilidades",
+      "description": "Addon de filmes, séries, novelas, doramas e animes dublados e legendados em português (PT-BR), com conteúdos em qualidade HD e 4K",
+      "tags": [
+        "extensao",
+        "ferramentas-e-utilidades",
+        "geral",
         "web"
       ],
       "added_at": "2026-12-22"
@@ -20,17 +69,6 @@
       "description": "Monitor tester",
       "tags": [
         "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://cobalt.tools/",
-      "url": "https://cobalt.tools/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Ferramenta online ou utilitário disponível em cobalt.tools.",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -51,27 +89,6 @@
       "description": "Multi ferramenta para artistas",
       "tags": [
         "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://pinetools.com/c-colors/",
-      "url": "https://pinetools.com/c-colors/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Ferramenta artisticas genericas",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://rea.tools",
-      "url": "https://rea.tools",
-      "category": "ferramentas-e-utilidades",
-      "description": "Ferramenta online ou utilitário disponível em rea.tools.",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -128,10 +145,74 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.wordhippo.com/",
+      "title": "ILoveIMG | ferramentas online para edição de imagens",
+      "url": "https://www.iloveimg.com/pt",
+      "category": "ferramentas-e-utilidades",
+      "description": "iLoveIMG é um serviço online totalmente gratuito e fácil de usar para trabalhar com imagens. Comprimir imagens, redimensionar, cortar, converter e muito mais!",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Infinite Chef - R74n",
+      "url": "https://r74n.com/cook/",
+      "category": "ferramentas-e-utilidades",
+      "description": "Cooking simulator playable in your browser with hundreds of ingredients and a smart dish name generator.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Kryoto",
+      "url": "https://kryo.to/",
+      "category": "ferramentas-e-utilidades",
+      "description": "Free PC games. Browse the catalog, download what you want, play.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "RECOMP LAUNCHER",
+      "url": "https://recomplauncher.com/",
+      "category": "ferramentas-e-utilidades",
+      "description": "RecompLauncher (Recomp Launcher) is a free, open-source launcher for PC recomps: console games rebuilt to run natively on Windows, Linux and Mac. Install them in one click and keep them up to date.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "linux",
+        "open-source",
+        "web",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "RETROBAT",
+      "url": "https://www.retrobat.org/",
+      "category": "ferramentas-e-utilidades",
+      "description": "RetroBat est une distribution de logiciels conçue pour l’émulation et pour être la plus simple façon de profiter de votre collection de jeux sur Windows.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "web",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Thesaurus and Word Tools | WordHippo",
       "url": "https://www.wordhippo.com/",
       "category": "ferramentas-e-utilidades",
-      "description": "Ferramenta de palavras, sinonimos etc",
+      "description": "Thesaurus and word tools for your creative needs. Find the word you",
       "tags": [
         "ferramentas-e-utilidades"
       ],
@@ -141,7 +222,7 @@
       "title": "WinGet",
       "url": "https://learn.microsoft.com/en-us/windows/package-manager/",
       "category": "ferramentas-e-utilidades",
-      "description": "Ferramenta online ou utilitário: WinGet (learn.microsoft.com).",
+      "description": "WinGet (Windows Package Manager) is a comprehensive package manager solution that consists of a command line tool and set of services for installing, managing, and configuring applications on Windows.",
       "tags": [
         "ferramentas-e-utilidades",
         "web",
