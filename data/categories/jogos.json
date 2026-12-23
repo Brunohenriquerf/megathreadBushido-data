@@ -3,15 +3,13 @@
   "name": "Jogos",
   "items": [
     {
-      "title": "**EMULADORES PARA TODOS OS VIDEO-GAMES EXISTENTES (FONTE)**",
-      "url": "https://emulation.gametechwiki.com/index.php/Main_Page",
+      "title": "AnkerGames",
+      "url": "https://ankergames.net/",
       "category": "jogos",
       "description": "",
       "tags": [
-        "emulador",
-        "ia",
-        "jogos",
-        "video"
+        "geral",
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -58,6 +56,17 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "DLPSGAMES",
+      "url": "https://dlpsgame.com/category/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "EMULADORES SWITCH",
       "url": "https://emulation.gametechwiki.com/index.php/Nintendo_Switch_emulators",
       "category": "jogos",
@@ -96,18 +105,6 @@
       "description": "",
       "tags": [
         "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "FBNEO ROMS",
-      "url": "https://archive.org/details/fbneo_1003_bestset",
-      "category": "jogos",
-      "description": "",
-      "tags": [
-        "ia",
-        "jogos",
-        "linux"
       ],
       "added_at": "2026-12-22"
     },
@@ -162,8 +159,28 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "game.play-cs.com",
+      "url": "https://game.play-cs.com/pt/de_inferno/27036/br",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "GameBounty",
       "url": "https://gamebounty.world/pt",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "gamedle.wtf",
+      "url": "https://www.gamedle.wtf/classic?lang=pt",
       "category": "jogos",
       "description": "",
       "tags": [
@@ -182,25 +199,42 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://allrecomps.com/",
-      "url": "https://allrecomps.com/",
+      "title": "globle-game.com",
+      "url": "https://globle-game.com/",
       "category": "jogos",
-      "description": "Catálogo interativo e curadoria de recompilações estáticas, projetos de descompilação e ports nativos de jogos clássicos de consoles (N64, PS1, PS2, etc.) para PC.",
+      "description": "",
       "tags": [
-        "ia",
         "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://archive.org/details/tiny-best-set-go",
-      "url": "https://archive.org/details/tiny-best-set-go",
+      "title": "greatest.games",
+      "url": "https://greatest.games/g/chroma?utm_source=listdle",
       "category": "jogos",
-      "description": "Acervo curado e definitivo de ROMs, BIOS e capas (box art) otimizado para consoles portáteis retrô (Miyoo Mini, RG35XX, OnionOS, GarlicOS) em pacotes de 32GB, 64GB e 128GB.",
+      "description": "",
       "tags": [
-        "ia",
-        "jogos",
-        "linux"
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "guessthe.game",
+      "url": "https://guessthe.game/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "headlines.games",
+      "url": "https://www.headlines.games/?utm_source=listdle",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -213,40 +247,6 @@
         "android",
         "jogos",
         "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://decompbuddy.com/games",
-      "url": "https://decompbuddy.com/games",
-      "category": "jogos",
-      "description": "Catálogo completo com mais de 1000 projetos de descompilação, recompilação e ports nativos de jogos para PC com status de completude e plataformas suportadas.",
-      "tags": [
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://dlpsgame.com/",
-      "url": "https://dlpsgame.com/",
-      "category": "jogos",
-      "description": "Portal especializado em catálogo e download de jogos e dumps de PlayStation (PS5, PS4, PS3, PS2, PSX) e emuladores (RPCS3/PC) com updates e DLCs.",
-      "tags": [
-        "emulador",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://docs.google.com/spreadsheets/d/1f8wm0424N4QsZUYwY41kalaax0K2Lb_GZgfjxY07jkg/edit?gid=737179558#gid=737179558",
-      "url": "https://docs.google.com/spreadsheets/d/1f8wm0424N4QsZUYwY41kalaax0K2Lb_GZgfjxY07jkg/edit?gid=737179558#gid=737179558",
-      "category": "jogos",
-      "description": "Planilha oficial e banco de dados mantido pela comunidade r/CrackWatch com lista completa de status de DRM/Denuvo em jogos de PC.",
-      "tags": [
-        "ia",
-        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -268,20 +268,6 @@
       "description": "Site para pegar jogos",
       "tags": [
         "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://getartcraft.com/apps/soundcraft",
-      "url": "https://getartcraft.com/apps/soundcraft",
-      "category": "jogos",
-      "description": "Página oficial do SoundCraft, uma Digital Audio Workstation (DAW) moderna e open-source construída em Rust puro para gravação, edição e mixagem de áudio profissional.",
-      "tags": [
-        "audio",
-        "desenvolvimento",
-        "ia",
-        "jogos",
-        "open-source"
       ],
       "added_at": "2026-12-22"
     },
@@ -317,49 +303,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://minerva-archive.org/browse/",
-      "url": "https://minerva-archive.org/browse/",
-      "category": "jogos",
-      "description": "Acervo aberto e diretório de preservação de jogos retrô, coleções de ROMs, sets de emuladores (MAME, FBNeo, eXo, No-Intro) e mídias de preservação histórica.",
-      "tags": [
-        "emulador",
-        "ia",
-        "jogos",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://nintendoroms.xyz/",
       "url": "https://nintendoroms.xyz/",
       "category": "jogos",
       "description": "Portal e catálogo de downloads de ROMs de consoles Nintendo (incluindo Nintendo Switch NSP/XCI) para emulação e preservação.",
       "tags": [
         "design",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://nswgf.com/",
-      "url": "https://nswgf.com/",
-      "category": "jogos",
-      "description": "Portal especializado em downloads de jogos e ROMs Nintendo (Switch NSP/XCI/NSZ, Wii ISO/WBFS, Wii U Loadiine, 3DS CIA e DS).",
-      "tags": [
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://nswpedia.com/",
-      "url": "https://nswpedia.com/",
-      "category": "jogos",
-      "description": "Portal de download de ROMs de Nintendo Switch (NSP e XCI) voltado para emuladores como Yuzu, Ryujinx e Suyu, incluindo updates e DLCs.",
-      "tags": [
-        "design",
-        "emulador",
-        "ia",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -372,45 +321,6 @@
       "tags": [
         "design",
         "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://old.reddit.com/r/CrackWatch/comments/p9ak4n/crack_watch_games/",
-      "url": "https://old.reddit.com/r/CrackWatch/comments/p9ak4n/crack_watch_games/",
-      "category": "jogos",
-      "description": "Megathread oficial da comunidade r/CrackWatch sobre status de jogos com DRM e lançamentos.",
-      "tags": [
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://openmouse.app/landing",
-      "url": "https://openmouse.app/landing",
-      "category": "jogos",
-      "description": "Configurador de mouses gamer gratuito e open-source direto no navegador (sem software do fabricante, sem telemetria, ajustando DPI, polling rate e botões).",
-      "tags": [
-        "automacao",
-        "design",
-        "ia",
-        "jogos",
-        "open-source",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://pokebonk.com/",
-      "url": "https://pokebonk.com/",
-      "category": "jogos",
-      "description": "Jogo de sobrevivência roguelike 3D gratuito de Pokémon no navegador estilo Vampire Survivors com os 151 Pokémon de Kanto, evolução em tempo real e habilidades Ultimate.",
-      "tags": [
-        "design",
-        "ia",
-        "jogos",
-        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -429,51 +339,11 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://proengineer.app/",
-      "url": "https://proengineer.app/",
-      "category": "jogos",
-      "description": "Site oficial do Pro Engineer: aplicativo de telemetria em tempo real, engenheiro de corrida com análises inteligentes e overlay HUD para Assetto Corsa e ACC em Rust para Windows e Linux/Steam Deck.",
-      "tags": [
-        "design",
-        "ia",
-        "jogos",
-        "linux",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://recomphaven.com/",
       "url": "https://recomphaven.com/",
       "category": "jogos",
       "description": "Santuário e catálogo curado de recompilações estáticas e ports nativos de jogos de console para PC (lançados e em desenvolvimento), com filtros por console, gênero, qualidade e status.",
       "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://recomplauncher.com",
-      "url": "https://recomplauncher.com",
-      "category": "jogos",
-      "description": "Site oficial do RecompLauncher: inicializador e catálogo all-in-one de recompilações de jogos de console para PC (Windows, Linux e Mac), permitindo descobrir, instalar e atualizar ports nativos em um único aplicativo.",
-      "tags": [
-        "design",
-        "ia",
-        "jogos",
-        "linux",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://recompstore.com/?lang=pt-BR",
-      "url": "https://recompstore.com/?lang=pt-BR",
-      "category": "jogos",
-      "description": "Loja grátis de homebrew e jailbreak para PlayStation 5: jogos recompilados nativos, emuladores, apps e ferramentas instalados e atualizados direto do console.",
-      "tags": [
-        "emulador",
-        "ia",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -485,30 +355,6 @@
       "description": "Portal de downloads de jogos de Nintendo Switch (eShop, NSP, XCI, NSZ, NRO) além de emuladores e ROMs de Arcade, PlayStation, Dreamcast e N64.",
       "tags": [
         "emulador",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://steam.tools/emoticons/#/",
-      "url": "https://steam.tools/emoticons/#/",
-      "category": "jogos",
-      "description": "Galeria de emoticons Steam",
-      "tags": [
-        "design",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://steamcommunity.com/sharedfiles/filedetails/?id=1996323669",
-      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1996323669",
-      "category": "jogos",
-      "description": "Guia colecao de emoticons Steam",
-      "tags": [
-        "design",
-        "ia",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -536,54 +382,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://thegamingemporium.com/",
-      "url": "https://thegamingemporium.com/",
-      "category": "jogos",
-      "description": "Catálogo curado e explorador de jogos, projetos independentes e ferramentas de games organizados por gênero, tendências e hidden gems.",
-      "tags": [
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://thunderkeys.com/",
-      "url": "https://thunderkeys.com/",
-      "category": "jogos",
-      "description": "Loja brasileira de venda de jogos digitais e chaves de ativação (Steam, Epic, etc.) com entrega imediata e preços competitivos.",
-      "tags": [
-        "desenvolvimento",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://vimm.net/vault",
-      "url": "https://vimm.net/vault",
-      "category": "jogos",
-      "description": "Acervo clássico e histórico de preservação com catálogo completo de ROMs, manuais escaneados e emuladores para dezenas de consoles retrô.",
-      "tags": [
-        "emulador",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://virgil.samidy.com/",
-      "url": "https://virgil.samidy.com/",
-      "category": "jogos",
-      "description": "Mecanismo de busca online com curadoria atualizada para jogos de PC, APKs/jogos de Android e softwares.",
-      "tags": [
-        "android",
-        "ia",
-        "jogos",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.blueroms.ws/",
       "url": "https://www.blueroms.ws/",
       "category": "jogos",
@@ -595,13 +393,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.eneba.com/br/",
-      "url": "https://www.eneba.com/br/",
+      "title": "https://www.firegamesnetwork.com/servers",
+      "url": "https://www.firegamesnetwork.com/servers",
       "category": "jogos",
-      "description": "Marketplace global seguro de jogos digitais, gift cards, assinaturas (Game Pass, PS Plus) e chaves de ativação para PC e consoles.",
+      "description": "Servidores de PVP Cs2",
       "tags": [
-        "desenvolvimento",
-        "ia",
+        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -613,63 +410,6 @@
       "description": "Loja digital e revendedora de chaves de ativação de jogos para PC e consoles com descontos expressivos e entrega instantânea de códigos.",
       "tags": [
         "desenvolvimento",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.loaded.com/pt_pt/",
-      "url": "https://www.loaded.com/pt_pt/",
-      "category": "jogos",
-      "description": "Loja global de chaves digitais (rebrand oficial da CDKeys) com mais de 15.000 jogos, cartões pré-pagos e assinaturas para PC, Xbox, PlayStation e Nintendo.",
-      "tags": [
-        "desenvolvimento",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.nerdmaldito.com/",
-      "url": "https://www.nerdmaldito.com/",
-      "category": "jogos",
-      "description": "Portal e blog de cultura pop, cinema, notícias nerd, games, séries e curiosidades.",
-      "tags": [
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.nuuvem.com/br-pt",
-      "url": "https://www.nuuvem.com/br-pt",
-      "category": "jogos",
-      "description": "Maior revendedora oficial autorizada de jogos digitais da América Latina para PC e consoles, com cashback, parcelamento sem juros e ativação oficial.",
-      "tags": [
-        "desenvolvimento",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.pcgamingwiki.com/wiki/List_of_unofficial_ports",
-      "url": "https://www.pcgamingwiki.com/wiki/List_of_unofficial_ports",
-      "category": "jogos",
-      "description": "Lista colaborativa e catálogo da PCGamingWiki dedicado a ports não oficiais, source ports, decompilações e recompilações estáticas de jogos de console e retrô para PC.",
-      "tags": [
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.reddit.com/r/decomps/",
-      "url": "https://www.reddit.com/r/decomps/",
-      "category": "jogos",
-      "description": "Comunidade oficial no Reddit dedicada a decompilações, recompilações estáticas/dinâmicas, source ports e ports nativos de jogos de console para PC.",
-      "tags": [
-        "ia",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -705,13 +445,11 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.ziperto.com/",
-      "url": "https://www.ziperto.com/",
+      "title": "itch.io",
+      "url": "https://itch.io/games/free/platform-web",
       "category": "jogos",
-      "description": "Portal e catálogo de downloads de ROMs para consoles Nintendo e PlayStation (Switch NSP/XCI, 3DS CIA/Decrypted, Wii U, PS Vita VPK), incluindo updates, DLCs e traduções.",
+      "description": "",
       "tags": [
-        "design",
-        "ia",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -739,6 +477,36 @@
     {
       "title": "NEXUS MODS",
       "url": "https://www.nexusmods.com/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "nytimes.com",
+      "url": "https://www.nytimes.com/games/connections",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "nytimes.com",
+      "url": "https://www.nytimes.com/games/strands",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "nytimes.com",
+      "url": "https://www.nytimes.com/games/wordle/index.html",
       "category": "jogos",
       "description": "",
       "tags": [
@@ -787,6 +555,27 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "spellcheck.xyz",
+      "url": "https://spellcheck.xyz/mode_select",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "steam.tools",
+      "url": "https://steam.tools/emoticons/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "design",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "SteamRIP",
       "url": "https://steamrip.com/",
       "category": "jogos",
@@ -822,6 +611,17 @@
       "category": "jogos",
       "description": "",
       "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ZEIGAMES",
+      "url": "https://zeigames.com/",
+      "category": "jogos",
+      "description": "",
+      "tags": [
+        "geral",
         "jogos"
       ],
       "added_at": "2026-12-22"

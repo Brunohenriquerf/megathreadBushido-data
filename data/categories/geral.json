@@ -3,13 +3,22 @@
   "name": "Geral",
   "items": [
     {
-      "title": "AnkerGames",
-      "url": "https://ankergames.net/",
+      "title": "7a0.com.br",
+      "url": "https://7a0.com.br/",
       "category": "geral",
       "description": "",
       "tags": [
-        "geral",
-        "jogos"
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "anythinggrid.com",
+      "url": "https://anythinggrid.com/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
@@ -21,6 +30,59 @@
       "tags": [
         "design",
         "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "backofyourhand.com",
+      "url": "https://backofyourhand.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "bandle.app",
+      "url": "https://bandle.app/menu",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "boardgame-online.com",
+      "url": "https://www.boardgame-online.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "brokenpicturephone.com",
+      "url": "https://www.brokenpicturephone.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "cardsagainsthumanity.com",
+      "url": "https://www.cardsagainsthumanity.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -45,6 +107,47 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "consultas.anvisa.gov.br",
+      "url": "https://consultas.anvisa.gov.br/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "contexto.me",
+      "url": "https://contexto.me/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "costcodle.com",
+      "url": "https://costcodle.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "crazygames.com",
+      "url": "https://www.crazygames.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "CS.RIN.RU - Fórum",
       "url": "https://cs.rin.ru/forum/",
       "category": "geral",
@@ -55,19 +158,133 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "DLPSGAMES",
-      "url": "https://dlpsgame.com/category/",
+      "title": "dailydozentrivia.com",
+      "url": "https://dailydozentrivia.com/",
       "category": "geral",
       "description": "",
       "tags": [
         "geral",
-        "jogos"
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "dailyjig.com",
+      "url": "https://dailyjig.com/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "dailyunfold.com",
+      "url": "https://www.dailyunfold.com/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "deadshot.io",
+      "url": "https://deadshot.io/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "deductionary.com",
+      "url": "https://deductionary.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "dialed.gg",
+      "url": "https://dialed.gg/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "drawbattle.io",
+      "url": "https://drawbattle.io/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "drive.google.com",
+      "url": "https://drive.google.com/drive/folders/1--7SKq8hQrbIuo9CLta2zKr9ImAG6eiz",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "echerryart.itch.io",
+      "url": "https://echerryart.itch.io/burrilka",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "en.akinator.com",
+      "url": "https://en.akinator.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
     {
       "title": "ES-DE",
       "url": "https://es-de.org/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "estudantes.dentalcremer.com.br",
+      "url": "https://estudantes.dentalcremer.com.br/?utm_source=dentalcremer.com.br&utm_medium=referral&utm_campaign=site_varejo&utm_content=link_menu_dce",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "filmlink.io",
+      "url": "https://www.filmlink.io/?utm_source=listdle",
       "category": "geral",
       "description": "",
       "tags": [
@@ -86,14 +303,42 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Galeria Do PowerShell",
-      "url": "https://www.powershellgallery.com/",
+      "title": "floor796.com",
+      "url": "https://floor796.com/",
       "category": "geral",
       "description": "",
       "tags": [
-        "geral",
-        "ia",
-        "windows"
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "foodguessr.com",
+      "url": "https://www.foodguessr.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "framed.wtf",
+      "url": "https://framed.wtf/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "gta-geoguesser.com",
+      "url": "https://gta-geoguesser.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
@@ -169,66 +414,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://archive.org/details/@midwest_rave_flyers",
-      "url": "https://archive.org/details/@midwest_rave_flyers",
-      "category": "geral",
-      "description": "Imagens Referencia: Rave flyers",
-      "tags": [
-        "geral",
-        "ia",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://archive.org/details/david-rumsey-map-collection",
-      "url": "https://archive.org/details/david-rumsey-map-collection",
-      "category": "geral",
-      "description": "Imagens Referencia: Mapas antigos",
-      "tags": [
-        "geral",
-        "ia",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://archive.org/details/Fine-Art-History",
-      "url": "https://archive.org/details/Fine-Art-History",
-      "category": "geral",
-      "description": "Imagens Referencia: Pinturas",
-      "tags": [
-        "geral",
-        "ia",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://archive.org/details/manuals",
-      "url": "https://archive.org/details/manuals",
-      "category": "geral",
-      "description": "Imagens Referencia: LOGOS e Manuais",
-      "tags": [
-        "geral",
-        "ia",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://archive.org/details/ravezines",
-      "url": "https://archive.org/details/ravezines",
-      "category": "geral",
-      "description": "Imagens Referencia: Posters, Rave flyers",
-      "tags": [
-        "geral",
-        "ia",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://archive.org/web/",
       "url": "https://archive.org/web/",
       "category": "geral",
@@ -247,18 +432,6 @@
       "description": "Servidor gratuito de minecraft, remoto, gratuito",
       "tags": [
         "design",
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://autoeq.app/",
-      "url": "https://autoeq.app/",
-      "category": "geral",
-      "description": "Equalizador automatico para headphone",
-      "tags": [
-        "audio",
-        "automacao",
         "geral"
       ],
       "added_at": "2026-12-22"
@@ -302,17 +475,6 @@
       "tags": [
         "geral",
         "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://crosp.org.br/",
-      "url": "https://crosp.org.br/",
-      "category": "geral",
-      "description": "Conselho Regional de Odontologia, consultar cadastros",
-      "tags": [
-        "geral",
-        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -490,24 +652,14 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://opentrackers.org/",
-      "url": "https://opentrackers.org/",
+      "title": "https://nousresearch.com/",
+      "url": "https://nousresearch.com/",
       "category": "geral",
-      "description": "Site que verifica se tem inscrição aberta nos Trackers privados",
+      "description": "",
       "tags": [
         "geral",
-        "privacidade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://orbispatches.com/",
-      "url": "https://orbispatches.com/",
-      "category": "geral",
-      "description": "O maior banco de dados e rastreador de updates e patches (PKG) de PlayStation 4, com mais de 60.000 versões catalogadas, changelogs e links oficiais da Sony.",
-      "tags": [
-        "geral",
-        "ia"
+        "inteligencia-artificial",
+        "linux"
       ],
       "added_at": "2026-12-22"
     },
@@ -520,17 +672,6 @@
         "design",
         "geral",
         "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://pirataria.link/",
-      "url": "https://pirataria.link/",
-      "category": "geral",
-      "description": "Megathread de pirataria",
-      "tags": [
-        "geral",
-        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -585,28 +726,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://sellomaker.com/",
-      "url": "https://sellomaker.com/",
-      "category": "geral",
-      "description": "Criador de selo para impressora 3D",
-      "tags": [
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://t.me/joinchat/QTnayB0QCF0RrzjM6pj1qw",
-      "url": "https://t.me/joinchat/QTnayB0QCF0RrzjM6pj1qw",
-      "category": "geral",
-      "description": "Livros de graca da area da saude (odontologia)",
-      "tags": [
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://tarkov.help/en/",
       "url": "https://tarkov.help/en/",
       "category": "geral",
@@ -647,30 +766,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://whatfont.texs.org/",
-      "url": "https://whatfont.texs.org/",
-      "category": "geral",
-      "description": "Reverse search de fonte, por print, retorna a fonte mais próxima gratis (printe somente a fonte para melhor resultado)",
-      "tags": [
-        "geral",
-        "ia",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.adorkastock.com/sketch/",
-      "url": "https://www.adorkastock.com/sketch/",
-      "category": "geral",
-      "description": "Sketch de fotos stock/referencia com tempo, para aumentar a fluidez",
-      "tags": [
-        "design",
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.autentique.com.br/",
       "url": "https://www.autentique.com.br/",
       "category": "geral",
@@ -702,81 +797,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.canva.com/pt_br/",
-      "url": "https://www.canva.com/pt_br/",
-      "category": "geral",
-      "description": "Criador de slides e design",
-      "tags": [
-        "design",
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.characterdesigns.com/",
-      "url": "https://www.characterdesigns.com/",
-      "category": "geral",
-      "description": "Recursos para desenhar personagens, imagens referencia",
-      "tags": [
-        "design",
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.clubehd.com/",
       "url": "https://www.clubehd.com/",
       "category": "geral",
       "description": "Séries, Animes e Filmes.",
       "tags": [
         "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.dentalcremer.com.br/?utm_source=dentalcremer.com.br&utm_medium=referral&utm_campaign=site_varejo&utm_content=link_menu_dce",
-      "url": "https://www.dentalcremer.com.br/?utm_source=dentalcremer.com.br&utm_medium=referral&utm_campaign=site_varejo&utm_content=link_menu_dce",
-      "category": "geral",
-      "description": "Site de compra de produtos medico odontologicos",
-      "tags": [
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.dicasdotecnico.net/",
-      "url": "https://www.dicasdotecnico.net/",
-      "category": "geral",
-      "description": "How to fix relacionado a odontologia",
-      "tags": [
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.endo-e.com/",
-      "url": "https://www.endo-e.com/",
-      "category": "geral",
-      "description": "Guia endodontico",
-      "tags": [
-        "design",
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.firegamesnetwork.com/servers",
-      "url": "https://www.firegamesnetwork.com/servers",
-      "category": "geral",
-      "description": "Servidores de PVP Cs2",
-      "tags": [
-        "geral",
-        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -801,45 +827,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.kenhub.com/pt/dashboard",
-      "url": "https://www.kenhub.com/pt/dashboard",
-      "category": "geral",
-      "description": "Anatomia Geral",
-      "tags": [
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.keybr.com/",
       "url": "https://www.keybr.com/",
       "category": "geral",
       "description": "Typing practice",
       "tags": [
         "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.medscape.com/",
-      "url": "https://www.medscape.com/",
-      "category": "geral",
-      "description": "Noticias relacionadas ao mundo da medicina",
-      "tags": [
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.memoriadatv.com/",
-      "url": "https://www.memoriadatv.com/",
-      "category": "geral",
-      "description": "Séries, Animes e Filmes clássicos",
-      "tags": [
-        "geral",
-        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -905,42 +898,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.serbyte.net/what-the-google-font",
-      "url": "https://www.serbyte.net/what-the-google-font",
-      "category": "geral",
-      "description": "Reverse search de fonte, por print, retorna a fonte mais próxima gratis (printe somente a fonte para melhor resultado)",
-      "tags": [
-        "geral",
-        "ia",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.sketchdaily.com/",
-      "url": "https://www.sketchdaily.com/",
-      "category": "geral",
-      "description": "Sketch com tempo, para aumentar a fluidez",
-      "tags": [
-        "design",
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.sketchdaily.net/",
-      "url": "https://www.sketchdaily.net/",
-      "category": "geral",
-      "description": "Sketch com tempo, para aumentar a fluidez",
-      "tags": [
-        "design",
-        "geral",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.worldmonitor.app/",
       "url": "https://www.worldmonitor.app/",
       "category": "geral",
@@ -958,6 +915,47 @@
       "tags": [
         "geral",
         "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "instagram.com",
+      "url": "https://www.instagram.com/atleticaodontomogi/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "instagram.com",
+      "url": "https://www.instagram.com/ligaortodontiaumc/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "itch.io",
+      "url": "https://itch.io/c/2544353/marcbuttercheeses-collection",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "jklm.fun",
+      "url": "https://jklm.fun/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
@@ -982,8 +980,134 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "kenforest.itch.io",
+      "url": "https://kenforest.itch.io/liminal-gallery",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Kryoto",
       "url": "https://kryo.to/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "lessgames.com",
+      "url": "https://lessgames.com/moreless?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "lockbuilder.io",
+      "url": "https://lockbuilder.io/?c=%5B%27MWd6DWsr5qsr5U%5fW%28JApointsJI%5B%5B0-bTLTL1b1b15L1cb2b2cc999-Y956CPFPY086V45jV6Y894CQFQFfY832CfjCRFR%2a0SS%2a1SSGRlCRBO68CfGfGQBO06CQlV6ZO4V45GPZ044CPZC2999N2X2X2N2N1X1X1N1NT-GT-%2a1--%5DKJApinHeightJI6%29atA%29%27%5fk5Eg7agA%29%27~Mk5Es6Dtm5DWd8qd9U%5D%2aK%5B-%2C0A%5C%27B%2a0.C-.DU~MEA%2CAF%2a0CG%2a1CI%5C%21J%5C%5CK%5D%2CL-B1CM%5BAN-ZCO91P8009Q8834R9565S%2C1T0501UA%5D%27VC84Wk6EX5-GYB0ZB9%5f~%28ApIMaAKAmIAb-Fc5L2fOOjY925lZ075qDk7E%01qljfcba%5fZYXWVUTSRQPONMLKJIGFEDCBA-%2a%5f",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "geral",
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "loldle.net",
+      "url": "https://loldle.net/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "lordz.io",
+      "url": "https://lordz.io/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "lostgamer.io",
+      "url": "https://lostgamer.io/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "magnitudle.com",
+      "url": "https://magnitudle.com/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "maptap.gg",
+      "url": "https://maptap.gg/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "midomi.com",
+      "url": "https://www.midomi.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "monkepo.online",
+      "url": "https://monkepo.online/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "moviegrid.io",
+      "url": "https://moviegrid.io/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "murdle.com",
+      "url": "https://murdle.com/index.html",
       "category": "geral",
       "description": "",
       "tags": [
@@ -999,6 +1123,28 @@
       "tags": [
         "geral",
         "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "nerdlegame.com",
+      "url": "https://nerdlegame.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "noclip.website",
+      "url": "https://noclip.website/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "automacao",
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
@@ -1023,6 +1169,16 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "nzp.gay",
+      "url": "https://nzp.gay/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Online Fix",
       "url": "https://online-fix.me/",
       "category": "geral",
@@ -1030,6 +1186,17 @@
       "tags": [
         "geral",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "painel.autentique.com.br",
+      "url": "https://painel.autentique.com.br/entrar?redirect=%2Fdocumentos%2Ftodos",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -1046,6 +1213,107 @@
     {
       "title": "PKG TRADUÇÕES",
       "url": "https://pkgtraducoes.com.br/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "play-cs.com",
+      "url": "https://play-cs.com/play/27049/br",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "play.gidd.io",
+      "url": "https://play.gidd.io/r?u=M8GT5G",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "playdaily.org",
+      "url": "https://playdaily.org/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "playhopconnect.com",
+      "url": "https://playhopconnect.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "plot-hole.com",
+      "url": "https://www.plot-hole.com/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "pokedle.com",
+      "url": "https://pokedle.com/classic",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "pokelike.xyz",
+      "url": "https://pokelike.xyz/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "r74n.com",
+      "url": "https://r74n.com/cook/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "radio.garden",
+      "url": "https://radio.garden/visit/mogi-das-cruzes-sp/KXtGCGHA",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "rankdle.com",
+      "url": "https://rankdle.com/",
       "category": "geral",
       "description": "",
       "tags": [
@@ -1084,6 +1352,216 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "rustltd.itch.io",
+      "url": "https://rustltd.itch.io/dunderbeck",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "sampledle.com",
+      "url": "https://www.sampledle.com/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "sandboxels.r74n.com",
+      "url": "https://sandboxels.r74n.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "scaleofuniverse.com",
+      "url": "https://scaleofuniverse.com/en",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "shooterspool.net",
+      "url": "https://www.shooterspool.net/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "simulator.electude.com",
+      "url": "https://simulator.electude.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "sketchful.io",
+      "url": "https://sketchful.io/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "slowroads.io",
+      "url": "https://slowroads.io/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "songtosong.app",
+      "url": "https://songtosong.app/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "spotle.io",
+      "url": "https://spotle.io/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "spotle.movie",
+      "url": "https://spotle.movie/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "statt-land-song.ch",
+      "url": "https://statt-land-song.ch/songdle?utm_source=listdle&date=2026-06-17",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "sudoku.com",
+      "url": "https://sudoku.com/pt",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "tagpro.koalabeast.com",
+      "url": "https://tagpro.koalabeast.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "term.ooo",
+      "url": "https://term.ooo/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "tetr.io",
+      "url": "https://tetr.io/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "thingdle.app",
+      "url": "https://thingdle.app/en/thingdle?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "timeguessr.com",
+      "url": "https://timeguessr.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "toughlovearena.com",
+      "url": "https://toughlovearena.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "travle.earth",
+      "url": "https://travle.earth/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "unlimited-tiles.com",
+      "url": "https://www.unlimited-tiles.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "VuePress",
       "url": "https://vuepress.vuejs.org/",
       "category": "geral",
@@ -1094,13 +1572,103 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "ZEIGAMES",
-      "url": "https://zeigames.com/",
+      "title": "wallhaven.cc",
+      "url": "https://wallhaven.cc/w/k83xvq",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "wasthatbefore.com",
+      "url": "https://www.wasthatbefore.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "wigglypaint.net",
+      "url": "https://wigglypaint.net/",
       "category": "geral",
       "description": "",
       "tags": [
         "geral",
-        "jogos"
+        "ia"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "withdiode.com",
+      "url": "https://www.withdiode.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "wordscoach.com",
+      "url": "https://www.wordscoach.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "worldguessr.com",
+      "url": "https://www.worldguessr.com/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "worldle.teuteuf.fr",
+      "url": "https://worldle.teuteuf.fr/?utm_source=listdle",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "ynoproject.net",
+      "url": "https://ynoproject.net/",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=7fP-QLtWQZs",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=Lk_v6Q0YsNo&ab_channel=jdh",
+      "category": "geral",
+      "description": "",
+      "tags": [
+        "geral"
       ],
       "added_at": "2026-12-22"
     }

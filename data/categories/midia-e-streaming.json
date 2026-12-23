@@ -3,6 +3,16 @@
   "name": "Mídia e Streaming",
   "items": [
     {
+      "title": "29a.ch",
+      "url": "https://29a.ch/photo-forensics/",
+      "category": "midia-e-streaming",
+      "description": "",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://29a.ch/photo-forensics/#forensic-magnifier",
       "url": "https://29a.ch/photo-forensics/#forensic-magnifier",
       "category": "midia-e-streaming",
@@ -20,6 +30,19 @@
       "tags": [
         "midia-e-streaming",
         "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://autoeq.app/",
+      "url": "https://autoeq.app/",
+      "category": "midia-e-streaming",
+      "description": "Equalizador automatico para headphone",
+      "tags": [
+        "audio",
+        "automacao",
+        "geral",
+        "midia-e-streaming"
       ],
       "added_at": "2026-12-22"
     },
@@ -43,42 +66,6 @@
         "audio",
         "midia-e-streaming",
         "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://everynoise.com/",
-      "url": "https://everynoise.com/",
-      "category": "midia-e-streaming",
-      "description": "Lista de todos os Gêneros, Bandas, Musicas (Em ordem. Mais para baixo, mais antigo)",
-      "tags": [
-        "audio",
-        "ia",
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://getartcraft.com/apps",
-      "url": "https://getartcraft.com/apps",
-      "category": "midia-e-streaming",
-      "description": "Suíte criativa de aplicativos nativos, profissionais e open-source desenvolvidos em Rust, recriando do zero os softwares da Adobe (Photoshop, Illustrator, Premiere, Lightroom, Acrobat, After Effects e InDesign).",
-      "tags": [
-        "design",
-        "ia",
-        "midia-e-streaming",
-        "open-source"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://grainrad.com/",
-      "url": "https://grainrad.com/",
-      "category": "midia-e-streaming",
-      "description": "Criador de imagem com efeito",
-      "tags": [
-        "ia",
-        "midia-e-streaming"
       ],
       "added_at": "2026-12-22"
     },
@@ -159,19 +146,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://vhs.texs.org/en/jcard?id=a.1586476451&musicArtist=Queens+of+the+Stone+Age&musicAlbum=...Like+Clockwork&mp=0.1.62.0.0.0&qr=8.16_93.9_72_0_vhs.texs.org%252Fx%252Fduiwv&bg=f30342...0&opacity=0.3&musicA=Keep+Your+Eyes+Peeled+%285%3A04%29%7CI+Sat+by+the+Ocean+%283%3A55%29%7CThe+Vampyre+of+Time+and+Memory+%283%3A34%29%7CIf+I+Had+a+Tail+%284%3A55%29%7CMy+God+Is+the+Sun+%283%3A55%29&musicB=Kalopsia+%284%3A38%29%7CFairweather+Friends+%283%3A43%29%7CSmooth+Sailing+%284%3A51%29%7CI+Appear+Missing+%286%3A00%29%7C...Like+Clockwork+%285%3A24%29&cid=1586476451&qcz=1&bcz=1&color=ffea80&mpr=jcard.0&s2l=1&sep=2&fb=1f.2q.7.2s.0&f2=1f.4r.4.2s.2.-50&slh=0.8&fi=1f.5e.4.2s.0",
-      "url": "https://vhs.texs.org/en/jcard?id=a.1586476451&musicArtist=Queens+of+the+Stone+Age&musicAlbum=...Like+Clockwork&mp=0.1.62.0.0.0&qr=8.16_93.9_72_0_vhs.texs.org%252Fx%252Fduiwv&bg=f30342...0&opacity=0.3&musicA=Keep+Your+Eyes+Peeled+%285%3A04%29%7CI+Sat+by+the+Ocean+%283%3A55%29%7CThe+Vampyre+of+Time+and+Memory+%283%3A34%29%7CIf+I+Had+a+Tail+%284%3A55%29%7CMy+God+Is+the+Sun+%283%3A55%29&musicB=Kalopsia+%284%3A38%29%7CFairweather+Friends+%283%3A43%29%7CSmooth+Sailing+%284%3A51%29%7CI+Appear+Missing+%286%3A00%29%7C...Like+Clockwork+%285%3A24%29&cid=1586476451&qcz=1&bcz=1&color=ffea80&mpr=jcard.0&s2l=1&sep=2&fb=1f.2q.7.2s.0&f2=1f.4r.4.2s.2.-50&slh=0.8&fi=1f.5e.4.2s.0",
-      "category": "midia-e-streaming",
-      "description": "Gerador de cartão de fita cassete (Cassette J-card)",
-      "tags": [
-        "audio",
-        "design",
-        "ia",
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://www.dustfreesolutions.com/CT/CT.html",
       "url": "https://www.dustfreesolutions.com/CT/CT.html",
       "category": "midia-e-streaming",
@@ -210,19 +184,6 @@
       "description": "Editor de cor da imagem, pago mas com versão teste gratuita",
       "tags": [
         "design",
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.veloplay.rest/#download",
-      "url": "https://www.veloplay.rest/#download",
-      "category": "midia-e-streaming",
-      "description": "Aplicativo e plataforma de IPTV gratuita e sem cadastro para Android, TV Box e Smart TV com transmissão de canais de futebol ao vivo, filmes, séries e VOD em HD e 4K.",
-      "tags": [
-        "android",
-        "design",
-        "ia",
         "midia-e-streaming"
       ],
       "added_at": "2026-12-22"

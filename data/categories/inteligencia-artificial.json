@@ -3,6 +3,20 @@
   "name": "Inteligência Artificial",
   "items": [
     {
+      "title": "**EMULADORES PARA TODOS OS VIDEO-GAMES EXISTENTES (FONTE)**",
+      "url": "https://emulation.gametechwiki.com/index.php/Main_Page",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "emulador",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "`DeepSeek`",
       "url": "https://lmstudio.ai/models/deepseek-r1",
       "category": "inteligencia-artificial",
@@ -69,6 +83,97 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "aimtrainer.io",
+      "url": "https://aimtrainer.io/",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "CS.RIN.RU GUIDE",
+      "url": "https://gitlab.com/ZediAlreadyTaken/guides/-/blob/main/rin-guide.md",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "tutorial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "DevilutionX",
+      "url": "https://github.com/diasurgical/devilutionx",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "mod",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "FBNEO ROMS",
+      "url": "https://archive.org/details/fbneo_1003_bestset",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Galeria Do PowerShell",
+      "url": "https://www.powershellgallery.com/",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://1024teradl.com/",
+      "url": "https://1024teradl.com/",
+      "category": "inteligencia-artificial",
+      "description": "Outro site Bypass para baixar coisas do site de download Terabox.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://allrecomps.com/",
+      "url": "https://allrecomps.com/",
+      "category": "inteligencia-artificial",
+      "description": "Catálogo interativo e curadoria de recompilações estáticas, projetos de descompilação e ports nativos de jogos clássicos de consoles (N64, PS1, PS2, etc.) para PC.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://app.tinkered.ai/",
       "url": "https://app.tinkered.ai/",
       "category": "inteligencia-artificial",
@@ -76,6 +181,188 @@
       "tags": [
         "ia",
         "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://archive.org/details/@midwest_rave_flyers",
+      "url": "https://archive.org/details/@midwest_rave_flyers",
+      "category": "inteligencia-artificial",
+      "description": "Imagens Referencia: Rave flyers",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://archive.org/details/david-rumsey-map-collection",
+      "url": "https://archive.org/details/david-rumsey-map-collection",
+      "category": "inteligencia-artificial",
+      "description": "Imagens Referencia: Mapas antigos",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://archive.org/details/Fine-Art-History",
+      "url": "https://archive.org/details/Fine-Art-History",
+      "category": "inteligencia-artificial",
+      "description": "Imagens Referencia: Pinturas",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://archive.org/details/manuals",
+      "url": "https://archive.org/details/manuals",
+      "category": "inteligencia-artificial",
+      "description": "Imagens Referencia: LOGOS e Manuais",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://archive.org/details/ravezines",
+      "url": "https://archive.org/details/ravezines",
+      "category": "inteligencia-artificial",
+      "description": "Imagens Referencia: Posters, Rave flyers",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://archive.org/details/tiny-best-set-go",
+      "url": "https://archive.org/details/tiny-best-set-go",
+      "category": "inteligencia-artificial",
+      "description": "Acervo curado e definitivo de ROMs, BIOS e capas (box art) otimizado para consoles portáteis retrô (Miyoo Mini, RG35XX, OnionOS, GarlicOS) em pacotes de 32GB, 64GB e 128GB.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://controlhub.top/AttackShark/",
+      "url": "https://controlhub.top/AttackShark/",
+      "category": "inteligencia-artificial",
+      "description": "Driver web oficial e configurador online via WebHID para mouses Attack Shark (X3, X6, R1, R3, R6), permitindo ajustar DPI, polling rate, LOD, macros e debounce direto pelo navegador.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "ia",
+        "inteligencia-artificial",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://crosp.org.br/",
+      "url": "https://crosp.org.br/",
+      "category": "inteligencia-artificial",
+      "description": "Conselho Regional de Odontologia, consultar cadastros",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://decompbuddy.com/games",
+      "url": "https://decompbuddy.com/games",
+      "category": "inteligencia-artificial",
+      "description": "Catálogo completo com mais de 1000 projetos de descompilação, recompilação e ports nativos de jogos para PC com status de completude e plataformas suportadas.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://dlpsgame.com/",
+      "url": "https://dlpsgame.com/",
+      "category": "inteligencia-artificial",
+      "description": "Portal especializado em catálogo e download de jogos e dumps de PlayStation (PS5, PS4, PS3, PS2, PSX) e emuladores (RPCS3/PC) com updates e DLCs.",
+      "tags": [
+        "emulador",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://docs.google.com/spreadsheets/d/1f8wm0424N4QsZUYwY41kalaax0K2Lb_GZgfjxY07jkg/edit?gid=737179558#gid=737179558",
+      "url": "https://docs.google.com/spreadsheets/d/1f8wm0424N4QsZUYwY41kalaax0K2Lb_GZgfjxY07jkg/edit?gid=737179558#gid=737179558",
+      "category": "inteligencia-artificial",
+      "description": "Planilha oficial e banco de dados mantido pela comunidade r/CrackWatch com lista completa de status de DRM/Denuvo em jogos de PC.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://everynoise.com/",
+      "url": "https://everynoise.com/",
+      "category": "inteligencia-artificial",
+      "description": "Lista de todos os Gêneros, Bandas, Musicas (Em ordem. Mais para baixo, mais antigo)",
+      "tags": [
+        "audio",
+        "ia",
+        "inteligencia-artificial",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://getartcraft.com/apps",
+      "url": "https://getartcraft.com/apps",
+      "category": "inteligencia-artificial",
+      "description": "Suíte criativa de aplicativos nativos, profissionais e open-source desenvolvidos em Rust, recriando do zero os softwares da Adobe (Photoshop, Illustrator, Premiere, Lightroom, Acrobat, After Effects e InDesign).",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "midia-e-streaming",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://getartcraft.com/apps/soundcraft",
+      "url": "https://getartcraft.com/apps/soundcraft",
+      "category": "inteligencia-artificial",
+      "description": "Página oficial do SoundCraft, uma Digital Audio Workstation (DAW) moderna e open-source construída em Rust puro para gravação, edição e mixagem de áudio profissional.",
+      "tags": [
+        "audio",
+        "desenvolvimento",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "open-source"
       ],
       "added_at": "2026-12-22"
     },
@@ -88,18 +375,6 @@
         "desenvolvimento",
         "github",
         "ia",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/alazter/screenpipe",
-      "url": "https://github.com/alazter/screenpipe",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
@@ -118,32 +393,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/blakeblackshear/frigate",
-      "url": "https://github.com/blakeblackshear/frigate",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/browser-use/video-use",
-      "url": "https://github.com/browser-use/video-use",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial",
-        "video",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/chidiwilliams/buzz",
       "url": "https://github.com/chidiwilliams/buzz",
       "category": "inteligencia-artificial",
@@ -157,51 +406,14 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/codexu/note-gen",
-      "url": "https://github.com/codexu/note-gen",
+      "title": "https://github.com/dani-garcia/vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/cranebeaker/coop-anything",
-      "url": "https://github.com/cranebeaker/coop-anything",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/DaniilSokolyuk/video2dlssnr",
-      "url": "https://github.com/DaniilSokolyuk/video2dlssnr",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial",
-        "jogos",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
@@ -247,62 +459,43 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/github/spec-kit",
-      "url": "https://github.com/github/spec-kit",
+      "title": "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
+      "url": "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/h4ckf0r0day/obscura",
-      "url": "https://github.com/h4ckf0r0day/obscura",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
+        "ia",
         "inteligencia-artificial",
-        "video"
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/hugohe3/ppt-master",
-      "url": "https://github.com/hugohe3/ppt-master",
+      "title": "https://github.com/faisalkindi/DLSS5oneclick",
+      "url": "https://github.com/faisalkindi/DLSS5oneclick",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "automacao",
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/henriquesebastiao/downtify",
+      "url": "https://github.com/henriquesebastiao/downtify",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/jamiepine/voicebox",
-      "url": "https://github.com/jamiepine/voicebox",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/janhq/jan",
-      "url": "https://github.com/janhq/jan",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
@@ -321,13 +514,14 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/jub0t/concat",
-      "url": "https://github.com/jub0t/concat",
+      "title": "https://github.com/KenshiReclaimer/KenshiLib",
+      "url": "https://github.com/KenshiReclaimer/KenshiLib",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
@@ -374,18 +568,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "category": "inteligencia-artificial",
@@ -399,14 +581,27 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/open-webui/open-webui",
-      "url": "https://github.com/open-webui/open-webui",
+      "title": "https://github.com/NuvioMedia/NuvioDesktop",
+      "url": "https://github.com/NuvioMedia/NuvioDesktop",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
-        "design",
         "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/NuvioMedia/NuvioTV",
+      "url": "https://github.com/NuvioMedia/NuvioTV",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
@@ -425,50 +620,45 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/openclaw/openclaw",
-      "url": "https://github.com/openclaw/openclaw",
+      "title": "https://github.com/Orbmu2k/nvidiaProfileInspector",
+      "url": "https://github.com/Orbmu2k/nvidiaProfileInspector",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/openinterpreter/openinterpreter",
-      "url": "https://github.com/openinterpreter/openinterpreter",
+      "title": "https://github.com/piratarialink/megathread_pirata",
+      "url": "https://github.com/piratarialink/megathread_pirata",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/PaddlePaddle/PaddleOCR",
-      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "title": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
+      "url": "https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
+        "extensao",
         "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/pinokiocomputer/pinokio",
-      "url": "https://github.com/pinokiocomputer/pinokio",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
+        "ia",
+        "inteligencia-artificial",
+        "linux",
+        "plugin",
+        "seguranca-e-privacidade"
       ],
       "added_at": "2026-12-22"
     },
@@ -485,97 +675,67 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/QwenLM/Qwen-Image",
-      "url": "https://github.com/QwenLM/Qwen-Image",
+      "title": "https://github.com/saimuelbr/saimuel-nuvio-repo",
+      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/QwenLM/Qwen3-Coder",
-      "url": "https://github.com/QwenLM/Qwen3-Coder",
+      "title": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
+      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/QwenLM/Qwen3-Omni",
-      "url": "https://github.com/QwenLM/Qwen3-Omni",
+      "title": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
+      "url": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/QwenLM/Qwen3-VL",
-      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "title": "https://github.com/siamekanto19/rivlet",
+      "url": "https://github.com/siamekanto19/rivlet",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/QwenLM/Qwen3.6",
-      "url": "https://github.com/QwenLM/Qwen3.6",
+      "title": "https://github.com/tgeorgiadis/quiver-launcher",
+      "url": "https://github.com/tgeorgiadis/quiver-launcher",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
+        "design",
         "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/artcraft",
-      "url": "https://github.com/storytold/artcraft",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/storytold/craft-anything",
-      "url": "https://github.com/storytold/craft-anything",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/transmute-app/transmute",
-      "url": "https://github.com/transmute-app/transmute",
-      "category": "inteligencia-artificial",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
+        "ia",
         "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
@@ -607,14 +767,17 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/Zagitta/gpu-unlock",
-      "url": "https://github.com/Zagitta/gpu-unlock",
+      "title": "https://gmt-max.info/",
+      "url": "https://gmt-max.info/",
       "category": "inteligencia-artificial",
-      "description": "",
+      "description": "Portal russo e tracker de torrents especializado em repacks de jogos para PC, releases da scene, versões portáteis e emuladores.",
       "tags": [
-        "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
+        "emulador",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "privacidade",
+        "seguranca-e-privacidade"
       ],
       "added_at": "2026-12-22"
     },
@@ -626,6 +789,18 @@
       "tags": [
         "ia",
         "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://grainrad.com/",
+      "url": "https://grainrad.com/",
+      "category": "inteligencia-artificial",
+      "description": "Criador de imagem com efeito",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "midia-e-streaming"
       ],
       "added_at": "2026-12-22"
     },
@@ -659,6 +834,22 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://kytyps5.github.io/",
+      "url": "https://kytyps5.github.io/",
+      "category": "inteligencia-artificial",
+      "description": "Site oficial do KytyPS5 com documentação, notas de versão e download das builds mais recentes do emulador open-source de PlayStation 5.",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "emulador",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "open-source"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://leonardo.ai/",
       "url": "https://leonardo.ai/",
       "category": "inteligencia-artificial",
@@ -681,6 +872,47 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://magnetbr.flixbr.online/",
+      "url": "https://magnetbr.flixbr.online/",
+      "category": "inteligencia-artificial",
+      "description": "Indexador brasileiro de torrents e links magnet de filmes e séries com integração Prowlarr/Radarr/Sonarr e agregação de múltiplos scrapers nacionais.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "seguranca-e-privacidade",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://minerva-archive.org/browse/",
+      "url": "https://minerva-archive.org/browse/",
+      "category": "inteligencia-artificial",
+      "description": "Acervo aberto e diretório de preservação de jogos retrô, coleções de ROMs, sets de emuladores (MAME, FBNeo, eXo, No-Intro) e mídias de preservação histórica.",
+      "tags": [
+        "emulador",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://nathanael540.github.io/nuvio-fontes-ptbr-plugin/",
+      "url": "https://nathanael540.github.io/nuvio-fontes-ptbr-plugin/",
+      "category": "inteligencia-artificial",
+      "description": "Gerador de manifest e catálogo oficial de plugins PT-BR para o Nuvio, permitindo selecionar provedores estáveis de filmes e séries dublados e legendados.",
+      "tags": [
+        "desenvolvimento",
+        "extensao",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://nobg.space/",
       "url": "https://nobg.space/",
       "category": "inteligencia-artificial",
@@ -695,13 +927,40 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://nousresearch.com/",
-      "url": "https://nousresearch.com/",
+      "title": "https://nswgf.com/",
+      "url": "https://nswgf.com/",
       "category": "inteligencia-artificial",
-      "description": "",
+      "description": "Portal especializado em downloads de jogos e ROMs Nintendo (Switch NSP/XCI/NSZ, Wii ISO/WBFS, Wii U Loadiine, 3DS CIA e DS).",
       "tags": [
+        "ia",
         "inteligencia-artificial",
-        "linux"
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://nswpedia.com/",
+      "url": "https://nswpedia.com/",
+      "category": "inteligencia-artificial",
+      "description": "Portal de download de ROMs de Nintendo Switch (NSP e XCI) voltado para emuladores como Yuzu, Ryujinx e Suyu, incluindo updates e DLCs.",
+      "tags": [
+        "design",
+        "emulador",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://old.reddit.com/r/CrackWatch/comments/p9ak4n/crack_watch_games/",
+      "url": "https://old.reddit.com/r/CrackWatch/comments/p9ak4n/crack_watch_games/",
+      "category": "inteligencia-artificial",
+      "description": "Megathread oficial da comunidade r/CrackWatch sobre status de jogos com DRM e lançamentos.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -713,6 +972,75 @@
       "tags": [
         "ia",
         "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://openmouse.app/landing",
+      "url": "https://openmouse.app/landing",
+      "category": "inteligencia-artificial",
+      "description": "Configurador de mouses gamer gratuito e open-source direto no navegador (sem software do fabricante, sem telemetria, ajustando DPI, polling rate e botões).",
+      "tags": [
+        "automacao",
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "open-source",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://orbispatches.com/",
+      "url": "https://orbispatches.com/",
+      "category": "inteligencia-artificial",
+      "description": "O maior banco de dados e rastreador de updates e patches (PKG) de PlayStation 4, com mais de 60.000 versões catalogadas, changelogs e links oficiais da Sony.",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://pirataria.link/",
+      "url": "https://pirataria.link/",
+      "category": "inteligencia-artificial",
+      "description": "Megathread de pirataria",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://pokebonk.com/",
+      "url": "https://pokebonk.com/",
+      "category": "inteligencia-artificial",
+      "description": "Jogo de sobrevivência roguelike 3D gratuito de Pokémon no navegador estilo Vampire Survivors com os 151 Pokémon de Kanto, evolução em tempo real e habilidades Ultimate.",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://proengineer.app/",
+      "url": "https://proengineer.app/",
+      "category": "inteligencia-artificial",
+      "description": "Site oficial do Pro Engineer: aplicativo de telemetria em tempo real, engenheiro de corrida com análises inteligentes e overlay HUD para Assetto Corsa e ACC em Rust para Windows e Linux/Steam Deck.",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "linux",
+        "windows"
       ],
       "added_at": "2026-12-22"
     },
@@ -730,6 +1058,20 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://quiverlauncher.com/",
+      "url": "https://quiverlauncher.com/",
+      "category": "inteligencia-artificial",
+      "description": "Hub web oficial e catálogo comunitário do Quiver Launcher com listagem de ports nativos de PC, recompilações de consoles, ratings de jogadores e verificações de segurança por hash.",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "seguranca",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://rea.tools RAE",
       "url": "https://rea.tools RAE",
       "category": "inteligencia-artificial",
@@ -742,6 +1084,538 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://recomplauncher.com",
+      "url": "https://recomplauncher.com",
+      "category": "inteligencia-artificial",
+      "description": "Site oficial do RecompLauncher: inicializador e catálogo all-in-one de recompilações de jogos de console para PC (Windows, Linux e Mac), permitindo descobrir, instalar e atualizar ports nativos em um único aplicativo.",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "linux",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://recompstore.com/?lang=pt-BR",
+      "url": "https://recompstore.com/?lang=pt-BR",
+      "category": "inteligencia-artificial",
+      "description": "Loja grátis de homebrew e jailbreak para PlayStation 5: jogos recompilados nativos, emuladores, apps e ferramentas instalados e atualizados direto do console.",
+      "tags": [
+        "emulador",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://safing.io/",
+      "url": "https://safing.io/",
+      "category": "inteligencia-artificial",
+      "description": "Site oficial do Portmaster e da Safing, fornecendo instaladores (Windows/Linux), documentação da arquitetura SPN (Safing Privacy Network) e firewall.",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "linux",
+        "privacidade",
+        "seguranca",
+        "seguranca-e-privacidade",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://saimo-tv.pages.dev/",
+      "url": "https://saimo-tv.pages.dev/",
+      "category": "inteligencia-artificial",
+      "description": "Plataforma web de streaming gratuita para reprodução direta no navegador de canais de TV ao vivo, filmes, séries e rádios, com suporte a favoritos, upscaling e histórico.",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://sellomaker.com/",
+      "url": "https://sellomaker.com/",
+      "category": "inteligencia-artificial",
+      "description": "Criador de selo para impressora 3D",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://siex.siiu.unifesp.br/catalogo-siex/25043/mais-info",
+      "url": "https://siex.siiu.unifesp.br/catalogo-siex/25043/mais-info",
+      "category": "inteligencia-artificial",
+      "description": "Cursos de extensao Generico",
+      "tags": [
+        "extensao",
+        "ferramentas-e-utilidades",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://steam.tools/emoticons/#/",
+      "url": "https://steam.tools/emoticons/#/",
+      "category": "inteligencia-artificial",
+      "description": "Galeria de emoticons Steam",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://steamcommunity.com/sharedfiles/filedetails/?id=1996323669",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1996323669",
+      "category": "inteligencia-artificial",
+      "description": "Guia colecao de emoticons Steam",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://submitgame.github.io/awesome-decomp-games/",
+      "url": "https://submitgame.github.io/awesome-decomp-games/",
+      "category": "inteligencia-artificial",
+      "description": "Portal e catálogo interativo com busca e filtros para mais de 2800 projetos de decompilação, recompilação estática, source ports, remakes de motores e jogos clássicos jogáveis diretamente no navegador.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://t.me/joinchat/QTnayB0QCF0RrzjM6pj1qw",
+      "url": "https://t.me/joinchat/QTnayB0QCF0RrzjM6pj1qw",
+      "category": "inteligencia-artificial",
+      "description": "Livros de graca da area da saude (odontologia)",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://teraboxdl.site/",
+      "url": "https://teraboxdl.site/",
+      "category": "inteligencia-artificial",
+      "description": "Bypass para baixar coisas do site de download Terabox.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://thegamingemporium.com/",
+      "url": "https://thegamingemporium.com/",
+      "category": "inteligencia-artificial",
+      "description": "Catálogo curado e explorador de jogos, projetos independentes e ferramentas de games organizados por gênero, tendências e hidden gems.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://thunderkeys.com/",
+      "url": "https://thunderkeys.com/",
+      "category": "inteligencia-artificial",
+      "description": "Loja brasileira de venda de jogos digitais e chaves de ativação (Steam, Epic, etc.) com entrega imediata e preços competitivos.",
+      "tags": [
+        "desenvolvimento",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://torbox.app/",
+      "url": "https://torbox.app/",
+      "category": "inteligencia-artificial",
+      "description": "Serviço pago multi-hoster, permitindo baixar e transmitir arquivos com alta velocidade.",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://trendshift.io/",
+      "url": "https://trendshift.io/",
+      "category": "inteligencia-artificial",
+      "description": "Hub de monitoramento e ranking em tempo real dos repositórios em alta no GitHub com detecção precoce de momentum e tendências.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://vhs.texs.org/en/jcard?id=a.1586476451&musicArtist=Queens+of+the+Stone+Age&musicAlbum=...Like+Clockwork&mp=0.1.62.0.0.0&qr=8.16_93.9_72_0_vhs.texs.org%252Fx%252Fduiwv&bg=f30342...0&opacity=0.3&musicA=Keep+Your+Eyes+Peeled+%285%3A04%29%7CI+Sat+by+the+Ocean+%283%3A55%29%7CThe+Vampyre+of+Time+and+Memory+%283%3A34%29%7CIf+I+Had+a+Tail+%284%3A55%29%7CMy+God+Is+the+Sun+%283%3A55%29&musicB=Kalopsia+%284%3A38%29%7CFairweather+Friends+%283%3A43%29%7CSmooth+Sailing+%284%3A51%29%7CI+Appear+Missing+%286%3A00%29%7C...Like+Clockwork+%285%3A24%29&cid=1586476451&qcz=1&bcz=1&color=ffea80&mpr=jcard.0&s2l=1&sep=2&fb=1f.2q.7.2s.0&f2=1f.4r.4.2s.2.-50&slh=0.8&fi=1f.5e.4.2s.0",
+      "url": "https://vhs.texs.org/en/jcard?id=a.1586476451&musicArtist=Queens+of+the+Stone+Age&musicAlbum=...Like+Clockwork&mp=0.1.62.0.0.0&qr=8.16_93.9_72_0_vhs.texs.org%252Fx%252Fduiwv&bg=f30342...0&opacity=0.3&musicA=Keep+Your+Eyes+Peeled+%285%3A04%29%7CI+Sat+by+the+Ocean+%283%3A55%29%7CThe+Vampyre+of+Time+and+Memory+%283%3A34%29%7CIf+I+Had+a+Tail+%284%3A55%29%7CMy+God+Is+the+Sun+%283%3A55%29&musicB=Kalopsia+%284%3A38%29%7CFairweather+Friends+%283%3A43%29%7CSmooth+Sailing+%284%3A51%29%7CI+Appear+Missing+%286%3A00%29%7C...Like+Clockwork+%285%3A24%29&cid=1586476451&qcz=1&bcz=1&color=ffea80&mpr=jcard.0&s2l=1&sep=2&fb=1f.2q.7.2s.0&f2=1f.4r.4.2s.2.-50&slh=0.8&fi=1f.5e.4.2s.0",
+      "category": "inteligencia-artificial",
+      "description": "Gerador de cartão de fita cassete (Cassette J-card)",
+      "tags": [
+        "audio",
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://vimm.net/vault",
+      "url": "https://vimm.net/vault",
+      "category": "inteligencia-artificial",
+      "description": "Acervo clássico e histórico de preservação com catálogo completo de ROMs, manuais escaneados e emuladores para dezenas de consoles retrô.",
+      "tags": [
+        "emulador",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://vinnyoliveira.github.io/epg-br/",
+      "url": "https://vinnyoliveira.github.io/epg-br/",
+      "category": "inteligencia-artificial",
+      "description": "Guia eletrônico de programação (EPG) dos canais de TV brasileiros em XMLTV curado diariamente via GitHub Actions com logos 16:9, sinopses, classificação indicativa e 3 dias de grade para TiviMate, IPTV Smarters, Kodi e Sparkle TV.",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://virgil.samidy.com/",
+      "url": "https://virgil.samidy.com/",
+      "category": "inteligencia-artificial",
+      "description": "Mecanismo de busca online com curadoria atualizada para jogos de PC, APKs/jogos de Android e softwares.",
+      "tags": [
+        "android",
+        "ia",
+        "inteligencia-artificial",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://whatfont.texs.org/",
+      "url": "https://whatfont.texs.org/",
+      "category": "inteligencia-artificial",
+      "description": "Reverse search de fonte, por print, retorna a fonte mais próxima gratis (printe somente a fonte para melhor resultado)",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.adorkastock.com/sketch/",
+      "url": "https://www.adorkastock.com/sketch/",
+      "category": "inteligencia-artificial",
+      "description": "Sketch de fotos stock/referencia com tempo, para aumentar a fluidez",
+      "tags": [
+        "design",
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.canva.com/pt_br/",
+      "url": "https://www.canva.com/pt_br/",
+      "category": "inteligencia-artificial",
+      "description": "Criador de slides e design",
+      "tags": [
+        "design",
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.characterdesigns.com/",
+      "url": "https://www.characterdesigns.com/",
+      "category": "inteligencia-artificial",
+      "description": "Recursos para desenhar personagens, imagens referencia",
+      "tags": [
+        "design",
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.dentalcremer.com.br/?utm_source=dentalcremer.com.br&utm_medium=referral&utm_campaign=site_varejo&utm_content=link_menu_dce",
+      "url": "https://www.dentalcremer.com.br/?utm_source=dentalcremer.com.br&utm_medium=referral&utm_campaign=site_varejo&utm_content=link_menu_dce",
+      "category": "inteligencia-artificial",
+      "description": "Site de compra de produtos medico odontologicos",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.dicasdotecnico.net/",
+      "url": "https://www.dicasdotecnico.net/",
+      "category": "inteligencia-artificial",
+      "description": "How to fix relacionado a odontologia",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.endo-e.com/",
+      "url": "https://www.endo-e.com/",
+      "category": "inteligencia-artificial",
+      "description": "Guia endodontico",
+      "tags": [
+        "design",
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.eneba.com/br/",
+      "url": "https://www.eneba.com/br/",
+      "category": "inteligencia-artificial",
+      "description": "Marketplace global seguro de jogos digitais, gift cards, assinaturas (Game Pass, PS Plus) e chaves de ativação para PC e consoles.",
+      "tags": [
+        "desenvolvimento",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.iloveimg.com/",
+      "url": "https://www.iloveimg.com/",
+      "category": "inteligencia-artificial",
+      "description": "Todas as ferramentas necessárias para editar imagens em lote.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.kenhub.com/pt/dashboard",
+      "url": "https://www.kenhub.com/pt/dashboard",
+      "category": "inteligencia-artificial",
+      "description": "Anatomia Geral",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.loaded.com/pt_pt/",
+      "url": "https://www.loaded.com/pt_pt/",
+      "category": "inteligencia-artificial",
+      "description": "Loja global de chaves digitais (rebrand oficial da CDKeys) com mais de 15.000 jogos, cartões pré-pagos e assinaturas para PC, Xbox, PlayStation e Nintendo.",
+      "tags": [
+        "desenvolvimento",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.medscape.com/",
+      "url": "https://www.medscape.com/",
+      "category": "inteligencia-artificial",
+      "description": "Noticias relacionadas ao mundo da medicina",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.memoriadatv.com/",
+      "url": "https://www.memoriadatv.com/",
+      "category": "inteligencia-artificial",
+      "description": "Séries, Animes e Filmes clássicos",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.nerdmaldito.com/",
+      "url": "https://www.nerdmaldito.com/",
+      "category": "inteligencia-artificial",
+      "description": "Portal e blog de cultura pop, cinema, notícias nerd, games, séries e curiosidades.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.nuuvem.com/br-pt",
+      "url": "https://www.nuuvem.com/br-pt",
+      "category": "inteligencia-artificial",
+      "description": "Maior revendedora oficial autorizada de jogos digitais da América Latina para PC e consoles, com cashback, parcelamento sem juros e ativação oficial.",
+      "tags": [
+        "desenvolvimento",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.passmark.com/",
+      "url": "https://www.passmark.com/",
+      "category": "inteligencia-artificial",
+      "description": "Benchmark e diagnostico de PC",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.pcgamingwiki.com/wiki/List_of_unofficial_ports",
+      "url": "https://www.pcgamingwiki.com/wiki/List_of_unofficial_ports",
+      "category": "inteligencia-artificial",
+      "description": "Lista colaborativa e catálogo da PCGamingWiki dedicado a ports não oficiais, source ports, decompilações e recompilações estáticas de jogos de console e retrô para PC.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.reddit.com/r/decomps/",
+      "url": "https://www.reddit.com/r/decomps/",
+      "category": "inteligencia-artificial",
+      "description": "Comunidade oficial no Reddit dedicada a decompilações, recompilações estáticas/dinâmicas, source ports e ports nativos de jogos de console para PC.",
+      "tags": [
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.serbyte.net/what-the-google-font",
+      "url": "https://www.serbyte.net/what-the-google-font",
+      "category": "inteligencia-artificial",
+      "description": "Reverse search de fonte, por print, retorna a fonte mais próxima gratis (printe somente a fonte para melhor resultado)",
+      "tags": [
+        "geral",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.sketchdaily.com/",
+      "url": "https://www.sketchdaily.com/",
+      "category": "inteligencia-artificial",
+      "description": "Sketch com tempo, para aumentar a fluidez",
+      "tags": [
+        "design",
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.sketchdaily.net/",
+      "url": "https://www.sketchdaily.net/",
+      "category": "inteligencia-artificial",
+      "description": "Sketch com tempo, para aumentar a fluidez",
+      "tags": [
+        "design",
+        "geral",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.veloplay.rest/#download",
+      "url": "https://www.veloplay.rest/#download",
+      "category": "inteligencia-artificial",
+      "description": "Aplicativo e plataforma de IPTV gratuita e sem cadastro para Android, TV Box e Smart TV com transmissão de canais de futebol ao vivo, filmes, séries e VOD em HD e 4K.",
+      "tags": [
+        "android",
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://www.zerogpt.com/pt/",
       "url": "https://www.zerogpt.com/pt/",
       "category": "inteligencia-artificial",
@@ -749,6 +1623,48 @@
       "tags": [
         "ia",
         "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://www.ziperto.com/",
+      "url": "https://www.ziperto.com/",
+      "category": "inteligencia-artificial",
+      "description": "Portal e catálogo de downloads de ROMs para consoles Nintendo e PlayStation (Switch NSP/XCI, 3DS CIA/Decrypted, Wii U, PS Vita VPK), incluindo updates, DLCs e traduções.",
+      "tags": [
+        "design",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://x6ud.github.io/pose-search/#/",
+      "url": "https://x6ud.github.io/pose-search/#/",
+      "category": "inteligencia-artificial",
+      "description": "Pesquisa de poses para referencia de imagem",
+      "tags": [
+        "desenvolvimento",
+        "design",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "MODS PARA ROMS DE SWITCH",
+      "url": "https://github.com/theboy181/switch-ptchtxt-mods/tree/main/ARMS",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -765,14 +1681,27 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Qwen",
-      "url": "https://github.com/QwenLM",
+      "title": "Plataforma Espacial",
+      "url": "https://space.key123.vip/",
+      "category": "inteligencia-artificial",
+      "description": "",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "ia",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "RETRO REVERSING",
+      "url": "https://www.retroreversing.com/source-code/decompiled-retail-console-games",
       "category": "inteligencia-artificial",
       "description": "",
       "tags": [
         "desenvolvimento",
-        "github",
-        "inteligencia-artificial"
+        "ia",
+        "inteligencia-artificial",
+        "jogos"
       ],
       "added_at": "2026-12-22"
     }

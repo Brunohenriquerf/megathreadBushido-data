@@ -49,6 +49,17 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "codenames.game",
+      "url": "https://codenames.game/",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "CorsixTH",
       "url": "https://github.com/CorsixTH/CorsixTH",
       "category": "desenvolvimento",
@@ -64,40 +75,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "CS.RIN.RU GUIDE",
-      "url": "https://gitlab.com/ZediAlreadyTaken/guides/-/blob/main/rin-guide.md",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "ia",
-        "tutorial"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "Database",
       "url": "https://1drv.ms/x/c/97cf2aa046f55bf4/IQA-85Q9aoGHRpQK4Y2A0EIQAbZssfyHXgbZASzvuhwKafg?e=jDS1Ee",
       "category": "desenvolvimento",
       "description": "",
       "tags": [
         "desenvolvimento"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "DevilutionX",
-      "url": "https://github.com/diasurgical/devilutionx",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "jogos",
-        "mod",
-        "windows"
       ],
       "added_at": "2026-12-22"
     },
@@ -125,6 +108,17 @@
         "launcher",
         "software",
         "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/mgth/littlebigmouse",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github"
       ],
       "added_at": "2026-12-22"
     },
@@ -476,6 +470,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/alazter/screenpipe",
+      "url": "https://github.com/alazter/screenpipe",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://github.com/alazter/server-csharp-SPT",
       "url": "https://github.com/alazter/server-csharp-SPT",
       "category": "desenvolvimento",
@@ -621,6 +627,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/blakeblackshear/frigate",
+      "url": "https://github.com/blakeblackshear/frigate",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://github.com/bottlesdevs/bottles",
       "url": "https://github.com/bottlesdevs/bottles",
       "category": "desenvolvimento",
@@ -662,6 +680,20 @@
       "tags": [
         "desenvolvimento",
         "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "video",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -713,6 +745,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/codexu/note-gen",
+      "url": "https://github.com/codexu/note-gen",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://github.com/codiren/KServerMod",
       "url": "https://github.com/codiren/KServerMod",
       "category": "desenvolvimento",
@@ -721,6 +765,18 @@
         "desenvolvimento",
         "github",
         "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/cranebeaker/coop-anything",
+      "url": "https://github.com/cranebeaker/coop-anything",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -764,14 +820,16 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/dani-garcia/vaultwarden",
-      "url": "https://github.com/dani-garcia/vaultwarden",
+      "title": "https://github.com/DaniilSokolyuk/video2dlssnr",
+      "url": "https://github.com/DaniilSokolyuk/video2dlssnr",
       "category": "desenvolvimento",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
-        "ia"
+        "inteligencia-artificial",
+        "jogos",
+        "video"
       ],
       "added_at": "2026-12-22"
     },
@@ -783,6 +841,18 @@
       "tags": [
         "desenvolvimento",
         "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -876,33 +946,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
-      "url": "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/faisalkindi/DLSS5oneclick",
-      "url": "https://github.com/faisalkindi/DLSS5oneclick",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "automacao",
-        "desenvolvimento",
-        "github",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/File-New-Project/EarTrumpet",
       "url": "https://github.com/File-New-Project/EarTrumpet",
       "category": "desenvolvimento",
@@ -972,6 +1015,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://github.com/go-forgejo/forgejo",
       "url": "https://github.com/go-forgejo/forgejo",
       "category": "desenvolvimento",
@@ -1027,6 +1082,19 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/h4ckf0r0day/obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://github.com/HDInnovations/UNIT3D",
       "url": "https://github.com/HDInnovations/UNIT3D",
       "category": "desenvolvimento",
@@ -1045,18 +1113,6 @@
       "tags": [
         "desenvolvimento",
         "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/henriquesebastiao/downtify",
-      "url": "https://github.com/henriquesebastiao/downtify",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -1091,6 +1147,18 @@
       "tags": [
         "desenvolvimento",
         "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -1140,6 +1208,30 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/janhq/jan",
+      "url": "https://github.com/janhq/jan",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://github.com/jdsgnrinfo/OpenShark",
       "url": "https://github.com/jdsgnrinfo/OpenShark",
       "category": "desenvolvimento",
@@ -1173,6 +1265,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/jub0t/concat",
+      "url": "https://github.com/jub0t/concat",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://github.com/JunkFood02/Seal",
       "url": "https://github.com/JunkFood02/Seal",
       "category": "desenvolvimento",
@@ -1202,18 +1306,6 @@
       "tags": [
         "desenvolvimento",
         "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/KenshiReclaimer/KenshiLib",
-      "url": "https://github.com/KenshiReclaimer/KenshiLib",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -1498,6 +1590,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://github.com/MorpheApp",
       "url": "https://github.com/MorpheApp",
       "category": "desenvolvimento",
@@ -1554,18 +1658,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/NationalSecurityAgency/ghidra",
-      "url": "https://github.com/NationalSecurityAgency/ghidra",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "seguranca"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/Ndragomirov/twitch-now/pull/267",
       "url": "https://github.com/Ndragomirov/twitch-now/pull/267",
       "category": "desenvolvimento",
@@ -1577,26 +1669,39 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/NuvioMedia/NuvioDesktop",
-      "url": "https://github.com/NuvioMedia/NuvioDesktop",
+      "title": "https://github.com/open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
       "category": "desenvolvimento",
       "description": "",
       "tags": [
         "desenvolvimento",
+        "design",
         "github",
-        "ia"
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/NuvioMedia/NuvioTV",
-      "url": "https://github.com/NuvioMedia/NuvioTV",
+      "title": "https://github.com/openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
       "category": "desenvolvimento",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
-        "ia"
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/openinterpreter/openinterpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -1638,18 +1743,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/Orbmu2k/nvidiaProfileInspector",
-      "url": "https://github.com/Orbmu2k/nvidiaProfileInspector",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/OuterTune/OuterTune",
       "url": "https://github.com/OuterTune/OuterTune",
       "category": "desenvolvimento",
@@ -1668,6 +1761,18 @@
       "tags": [
         "desenvolvimento",
         "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -1706,14 +1811,14 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/piratarialink/megathread_pirata",
-      "url": "https://github.com/piratarialink/megathread_pirata",
+      "title": "https://github.com/pinokiocomputer/pinokio",
+      "url": "https://github.com/pinokiocomputer/pinokio",
       "category": "desenvolvimento",
       "description": "",
       "tags": [
         "desenvolvimento",
         "github",
-        "ia"
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -1791,6 +1896,66 @@
       "tags": [
         "desenvolvimento",
         "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen-Image",
+      "url": "https://github.com/QwenLM/Qwen-Image",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen3-Coder",
+      "url": "https://github.com/QwenLM/Qwen3-Coder",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen3-Omni",
+      "url": "https://github.com/QwenLM/Qwen3-Omni",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen3-VL",
+      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/QwenLM/Qwen3.6",
+      "url": "https://github.com/QwenLM/Qwen3.6",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -1907,30 +2072,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/saimuelbr/saimuel-nuvio-repo",
-      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
-      "url": "https://github.com/saimuelbr/saimuel-nuvio-repo?tab=readme-ov-file",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/SamidyFR/Virgil",
       "url": "https://github.com/SamidyFR/Virgil",
       "category": "desenvolvimento",
@@ -1953,18 +2094,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
-      "url": "https://github.com/Sebastrion/awesome-unofficial-pc-ports",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/ShareX/ShareX",
       "url": "https://github.com/ShareX/ShareX",
       "category": "desenvolvimento",
@@ -1972,18 +2101,6 @@
       "tags": [
         "desenvolvimento",
         "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://github.com/siamekanto19/rivlet",
-      "url": "https://github.com/siamekanto19/rivlet",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -2063,6 +2180,30 @@
         "desenvolvimento",
         "github",
         "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/artcraft",
+      "url": "https://github.com/storytold/artcraft",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -2203,19 +2344,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://github.com/tgeorgiadis/quiver-launcher",
-      "url": "https://github.com/tgeorgiadis/quiver-launcher",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://github.com/tkashkin/GameHub",
       "url": "https://github.com/tkashkin/GameHub",
       "category": "desenvolvimento",
@@ -2224,6 +2352,18 @@
         "desenvolvimento",
         "github",
         "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "https://github.com/transmute-app/transmute",
+      "url": "https://github.com/transmute-app/transmute",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -2374,6 +2514,18 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "https://github.com/Zagitta/gpu-unlock",
+      "url": "https://github.com/Zagitta/gpu-unlock",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "inteligencia-artificial"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://gitlab.com/es-de",
       "url": "https://gitlab.com/es-de",
       "category": "desenvolvimento",
@@ -2418,34 +2570,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://kytyps5.github.io/",
-      "url": "https://kytyps5.github.io/",
-      "category": "desenvolvimento",
-      "description": "Site oficial do KytyPS5 com documentação, notas de versão e download das builds mais recentes do emulador open-source de PlayStation 5.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "emulador",
-        "github",
-        "ia",
-        "open-source"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://nathanael540.github.io/nuvio-fontes-ptbr-plugin/",
-      "url": "https://nathanael540.github.io/nuvio-fontes-ptbr-plugin/",
-      "category": "desenvolvimento",
-      "description": "Gerador de manifest e catálogo oficial de plugins PT-BR para o Nuvio, permitindo selecionar provedores estáveis de filmes e séries dublados e legendados.",
-      "tags": [
-        "desenvolvimento",
-        "extensao",
-        "github",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://portintegration.pages.dev/",
       "url": "https://portintegration.pages.dev/",
       "category": "desenvolvimento",
@@ -2453,19 +2577,6 @@
       "tags": [
         "desenvolvimento",
         "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://saimo-tv.pages.dev/",
-      "url": "https://saimo-tv.pages.dev/",
-      "category": "desenvolvimento",
-      "description": "Plataforma web de streaming gratuita para reprodução direta no navegador de canais de TV ao vivo, filmes, séries e rádios, com suporte a favoritos, upscaling e histórico.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "ia",
-        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -2481,20 +2592,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://submitgame.github.io/awesome-decomp-games/",
-      "url": "https://submitgame.github.io/awesome-decomp-games/",
-      "category": "desenvolvimento",
-      "description": "Portal e catálogo interativo com busca e filtros para mais de 2800 projetos de decompilação, recompilação estática, source ports, remakes de motores e jogos clássicos jogáveis diretamente no navegador.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "jogos",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "https://techgaun.github.io/active-forks/index.html",
       "url": "https://techgaun.github.io/active-forks/index.html",
       "category": "desenvolvimento",
@@ -2502,31 +2599,6 @@
       "tags": [
         "desenvolvimento",
         "github"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://trendshift.io/",
-      "url": "https://trendshift.io/",
-      "category": "desenvolvimento",
-      "description": "Hub de monitoramento e ranking em tempo real dos repositórios em alta no GitHub com detecção precoce de momentum e tendências.",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://vinnyoliveira.github.io/epg-br/",
-      "url": "https://vinnyoliveira.github.io/epg-br/",
-      "category": "desenvolvimento",
-      "description": "Guia eletrônico de programação (EPG) dos canais de TV brasileiros em XMLTV curado diariamente via GitHub Actions com logos 16:9, sinopses, classificação indicativa e 3 dias de grade para TiviMate, IPTV Smarters, Kodi e Sparkle TV.",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github",
-        "ia"
       ],
       "added_at": "2026-12-22"
     },
@@ -2547,20 +2619,6 @@
       "description": "Gerador de QR code nao expiravel",
       "tags": [
         "desenvolvimento"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://x6ud.github.io/pose-search/#/",
-      "url": "https://x6ud.github.io/pose-search/#/",
-      "category": "desenvolvimento",
-      "description": "Pesquisa de poses para referencia de imagem",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github",
-        "ia",
-        "linux"
       ],
       "added_at": "2026-12-22"
     },
@@ -2668,19 +2726,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "MODS PARA ROMS DE SWITCH",
-      "url": "https://github.com/theboy181/switch-ptchtxt-mods/tree/main/ARMS",
-      "category": "desenvolvimento",
-      "description": "",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "ia",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "MPC-HC",
       "url": "https://github.com/clsid2/mpc-hc",
       "category": "desenvolvimento",
@@ -2775,14 +2820,14 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "RETRO REVERSING",
-      "url": "https://www.retroreversing.com/source-code/decompiled-retail-console-games",
+      "title": "Qwen",
+      "url": "https://github.com/QwenLM",
       "category": "desenvolvimento",
       "description": "",
       "tags": [
         "desenvolvimento",
-        "ia",
-        "jogos"
+        "github",
+        "inteligencia-artificial"
       ],
       "added_at": "2026-12-22"
     },
@@ -2862,6 +2907,16 @@
       "tags": [
         "desenvolvimento",
         "github"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "votv.dev",
+      "url": "https://votv.dev/",
+      "category": "desenvolvimento",
+      "description": "",
+      "tags": [
+        "desenvolvimento"
       ],
       "added_at": "2026-12-22"
     },

@@ -1,55 +1,55 @@
 {
   "updated_at": "2026-12-22",
   "total_categories": 8,
-  "total_items": 554,
+  "total_items": 661,
   "categories": [
     {
       "category": "desenvolvimento",
       "name": "Desenvolvimento",
       "file": "data/categories/desenvolvimento.json",
-      "count": 247
+      "count": 253
     },
     {
       "category": "ferramentas-e-utilidades",
       "name": "Ferramentas e Utilidades",
       "file": "data/categories/ferramentas-e-utilidades.json",
-      "count": 30
+      "count": 24
     },
     {
       "category": "geral",
       "name": "Geral",
       "file": "data/categories/geral.json",
-      "count": 104
+      "count": 163
     },
     {
       "category": "inteligencia-artificial",
       "name": "Inteligência Artificial",
       "file": "data/categories/inteligencia-artificial.json",
-      "count": 62
+      "count": 130
     },
     {
       "category": "jogos",
       "name": "Jogos",
       "file": "data/categories/jogos.json",
-      "count": 74
+      "count": 60
     },
     {
       "category": "midia-e-streaming",
       "name": "Mídia e Streaming",
       "file": "data/categories/midia-e-streaming.json",
-      "count": 20
+      "count": 17
     },
     {
       "category": "produtividade",
       "name": "Produtividade",
       "file": "data/categories/produtividade.json",
-      "count": 6
+      "count": 7
     },
     {
       "category": "seguranca-e-privacidade",
       "name": "Segurança e Privacidade",
       "file": "data/categories/seguranca-e-privacidade.json",
-      "count": 11
+      "count": 7
     }
   ]
 }

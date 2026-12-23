@@ -3,6 +3,16 @@
   "name": "Produtividade",
   "items": [
     {
+      "title": "docs.google.com",
+      "url": "https://docs.google.com/presentation/d/1k7OLu6ornnMdPC6WHHwZ-TzcvjFCLgC7gb4h0ta9aQw/pub?start=false&loop=false&delayms=600000",
+      "category": "produtividade",
+      "description": "",
+      "tags": [
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "https://crashatlas.com/",
       "url": "https://crashatlas.com/",
       "category": "produtividade",
