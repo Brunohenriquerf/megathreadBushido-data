@@ -6,22 +6,9 @@
       "title": "aqui",
       "url": "https://marketplace.elgato.com/",
       "category": "midia-e-streaming",
-      "description": "Marketplace makes it easy to express yourself in a virtual world. Find what you need to record, stream, or share.",
+      "description": "O Marketplace facilita a expressão em um mundo virtual. Encontre o que você precisa para gravar, transmitir ou compartilhar.",
       "tags": [
         "design",
-        "geral",
-        "midia-e-streaming",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "Floor796",
-      "url": "https://floor796.com/",
-      "category": "midia-e-streaming",
-      "description": "A huge animation scene with many references to memes, games, films, series, anime, music groups",
-      "tags": [
-        "audio",
         "geral",
         "midia-e-streaming",
         "web"
@@ -32,7 +19,7 @@
       "title": "Forensically, free online photo forensics tools - 29a.ch",
       "url": "https://29a.ch/photo-forensics/",
       "category": "midia-e-streaming",
-      "description": "Forensically is a set of free tools for digital image forensics. It includes clone detection, error level analysis, meta data extraction and more.",
+      "description": "Forensically é um conjunto de ferramentas gratuitas para análise forense de imagens digitais. Inclui detecção de clones, análise de nível de erro, extração de metadados e muito mais.",
       "tags": [
         "audio",
         "midia-e-streaming",
@@ -45,7 +32,7 @@
       "title": "g33kphr33k / MusicGrabber · GitLab",
       "url": "https://gitlab.com/g33kphr33k/musicgrabber",
       "category": "midia-e-streaming",
-      "description": "It started as the \"I want one song, not a commitment\" tool: Lidarr's great for albums, but grabbing a single track you heard on the radio shouldn't require...",
+      "description": "Tudo começou como a ferramenta \"Eu quero uma música, não um compromisso\": Lidarr é ótimo para álbuns, mas pegar uma única faixa que você ouviu no rádio não deveria exigir...",
       "tags": [
         "audio",
         "desenvolvimento",
@@ -138,7 +125,7 @@
       "title": "https://pimeyes.com/en",
       "url": "https://pimeyes.com/en",
       "category": "midia-e-streaming",
-      "description": "Reverse search de face e imagem no geral",
+      "description": "Busca reversa de face e imagem no geral",
       "tags": [
         "linux",
         "midia-e-streaming"
@@ -160,7 +147,7 @@
       "title": "https://songguesser.com/",
       "url": "https://songguesser.com/",
       "category": "midia-e-streaming",
-      "description": "Identificador de musica por ritmo",
+      "description": "Identificador de música por ritmo",
       "tags": [
         "audio",
         "midia-e-streaming"
@@ -181,7 +168,7 @@
       "title": "https://thenounproject.com/",
       "url": "https://thenounproject.com/",
       "category": "midia-e-streaming",
-      "description": "Stock photos",
+      "description": "Banco de fotos",
       "tags": [
         "midia-e-streaming"
       ],
@@ -234,7 +221,7 @@
       "title": "Identify songs and play music with the SoundHound app",
       "url": "https://www.midomi.com/",
       "category": "midia-e-streaming",
-      "description": "Identify songs playing around you! Get artist and album information, listen to your favorite tracks, and get karaoke-style song lyrics in real-time.",
+      "description": "Identifique músicas tocando ao seu redor! Obtenha informações sobre artistas e álbuns, ouça suas faixas favoritas e obtenha letras de músicas no estilo karaokê em tempo real.",
       "tags": [
         "audio",
         "geral",
@@ -247,7 +234,7 @@
       "title": "Songdle - guess the song of the day | Statt Land, Song",
       "url": "https://statt-land-song.ch/songdle?utm_source=listdle&date=2026-06-17",
       "category": "midia-e-streaming",
-      "description": "One mystery song a day, the same for everyone: name its artist, title and year from a short clip. Free, no login needed. Like Wordle, but for music.",
+      "description": "Uma música misteriosa por dia, igual para todos: diga o artista, o título e o ano a partir de um pequeno clipe. Gratuito, não é necessário fazer login. Como Wordle, mas para música.",
       "tags": [
         "audio",
         "geral",

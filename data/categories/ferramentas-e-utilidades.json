@@ -6,7 +6,7 @@
       "title": "Chocolatey",
       "url": "https://chocolatey.org/",
       "category": "ferramentas-e-utilidades",
-      "description": "Chocolatey is software management automation for Windows that wraps installers, executables, zips, and scripts into compiled packages. Chocolatey integrates w/SCCM, Puppet, Chef, etc. Chocolatey is trusted by businesses to manage softwar...",
+      "description": "Chocolatey é uma automação de gerenciamento de software para Windows que agrupa instaladores, executáveis, zips e scripts em pacotes compilados. Chocolatey se integra com SCCM, Puppet, Chef, etc. Chocolatey tem a confiança das empresas para gerenciar software...",
       "tags": [
         "ferramentas-e-utilidades",
         "geral",
@@ -19,7 +19,7 @@
       "title": "cobalt",
       "url": "https://cobalt.tools/",
       "category": "ferramentas-e-utilidades",
-      "description": "cobalt lets you save what you love without ads, tracking, paywalls or other nonsense. just paste the link and you",
+      "description": "O cobalt permite que você salve o que você ama sem anúncios, rastreamento, acesso pago ou outras bobagens. basta colar o link e você",
       "tags": [
         "ferramentas-e-utilidades",
         "web"
@@ -30,7 +30,7 @@
       "title": "Colher",
       "url": "https://scoop.sh/",
       "category": "ferramentas-e-utilidades",
-      "description": "A command-line installer for Windows",
+      "description": "Um instalador de linha de comando para Windows",
       "tags": [
         "ferramentas-e-utilidades",
         "geral",
@@ -43,7 +43,7 @@
       "title": "Colors free tools",
       "url": "https://pinetools.com/c-colors/",
       "category": "ferramentas-e-utilidades",
-      "description": "Color picker, tools for modifying or generating colors",
+      "description": "Seletor de cores, ferramentas para modificar ou gerar cores",
       "tags": [
         "ferramentas-e-utilidades"
       ],
@@ -66,7 +66,7 @@
       "title": "http://www.lagom.nl/lcd-test/",
       "url": "http://www.lagom.nl/lcd-test/",
       "category": "ferramentas-e-utilidades",
-      "description": "Monitor tester",
+      "description": "Testador de monitor",
       "tags": [
         "ferramentas-e-utilidades"
       ],
@@ -76,7 +76,7 @@
       "title": "https://cpu.userbenchmark.com/",
       "url": "https://cpu.userbenchmark.com/",
       "category": "ferramentas-e-utilidades",
-      "description": "Benchmark de usuarios e comparacao de pecas de PC",
+      "description": "Benchmark de usuário e comparação de benchmark de PC",
       "tags": [
         "ferramentas-e-utilidades"
       ],
@@ -117,7 +117,7 @@
       "title": "https://world-monitor.com/",
       "url": "https://world-monitor.com/",
       "category": "ferramentas-e-utilidades",
-      "description": "Intelligence dashboard",
+      "description": "Painel de inteligência",
       "tags": [
         "ferramentas-e-utilidades"
       ],
@@ -127,7 +127,7 @@
       "title": "https://www.cpuid.com/softwares/hwmonitor.html",
       "url": "https://www.cpuid.com/softwares/hwmonitor.html",
       "category": "ferramentas-e-utilidades",
-      "description": "Hardware monitor",
+      "description": "Monitor de hardware",
       "tags": [
         "design",
         "ferramentas-e-utilidades"
@@ -157,45 +157,6 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Infinite Chef - R74n",
-      "url": "https://r74n.com/cook/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Cooking simulator playable in your browser with hundreds of ingredients and a smart dish name generator.",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "Kryoto",
-      "url": "https://kryo.to/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Free PC games. Browse the catalog, download what you want, play.",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "RECOMP LAUNCHER",
-      "url": "https://recomplauncher.com/",
-      "category": "ferramentas-e-utilidades",
-      "description": "RecompLauncher (Recomp Launcher) is a free, open-source launcher for PC recomps: console games rebuilt to run natively on Windows, Linux and Mac. Install them in one click and keep them up to date.",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "geral",
-        "linux",
-        "open-source",
-        "web",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "RETROBAT",
       "url": "https://www.retrobat.org/",
       "category": "ferramentas-e-utilidades",
@@ -212,7 +173,7 @@
       "title": "Thesaurus and Word Tools | WordHippo",
       "url": "https://www.wordhippo.com/",
       "category": "ferramentas-e-utilidades",
-      "description": "Thesaurus and word tools for your creative needs. Find the word you",
+      "description": "Dicionário de sinônimos e ferramentas de palavras para suas necessidades criativas. Encontre a palavra que você",
       "tags": [
         "ferramentas-e-utilidades"
       ],
@@ -222,7 +183,7 @@
       "title": "WinGet",
       "url": "https://learn.microsoft.com/en-us/windows/package-manager/",
       "category": "ferramentas-e-utilidades",
-      "description": "WinGet (Windows Package Manager) is a comprehensive package manager solution that consists of a command line tool and set of services for installing, managing, and configuring applications on Windows.",
+      "description": "WinGet (Windows Package Manager) é uma solução abrangente de gerenciamento de pacotes que consiste em uma ferramenta de linha de comando e um conjunto de serviços para instalar, gerenciar e configurar aplicativos no Windows.",
       "tags": [
         "ferramentas-e-utilidades",
         "web",

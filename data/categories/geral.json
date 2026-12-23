@@ -6,7 +6,7 @@
       "title": "Back Of Your Hand",
       "url": "https://backofyourhand.com/",
       "category": "geral",
-      "description": "How well do you know your area? Test your knowledge by locating streets on a map.",
+      "description": "Você conhece bem sua área? Teste seus conhecimentos localizando ruas em um mapa.",
       "tags": [
         "geral",
         "web"
@@ -17,7 +17,7 @@
       "title": "confira O projeto Crowdin",
       "url": "https://crowdin.com/project/ludusavi",
       "category": "geral",
-      "description": "Help us translate Ludusavi and bring it to the world!",
+      "description": "Ajude-nos a traduzir Ludusavi e trazê-lo para o mundo!",
       "tags": [
         "ferramentas-e-utilidades",
         "geral",
@@ -30,17 +30,6 @@
       "url": "https://cs.rin.ru/forum/",
       "category": "geral",
       "description": "Recurso online: CS.RIN.RU - Fórum (cs.rin.ru).",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "DEADSHOT .io",
-      "url": "https://deadshot.io/",
-      "category": "geral",
-      "description": "DEADSHOT.io - Multiplayer online first-person shooter that",
       "tags": [
         "geral",
         "web"
@@ -62,7 +51,7 @@
       "title": "Electude Simulator Challenge",
       "url": "https://simulator.electude.com/",
       "category": "geral",
-      "description": "Test your automotive troubleshooting skills in this online engine management simulator and get a high score.",
+      "description": "Teste suas habilidades de solução de problemas automotivos neste simulador de gerenciamento de motor on-line e obtenha uma pontuação alta.",
       "tags": [
         "geral",
         "web"
@@ -85,7 +74,7 @@
       "title": "Explore live radio by rotating the globe – Radio Garden",
       "url": "https://radio.garden/visit/mogi-das-cruzes-sp/KXtGCGHA",
       "category": "geral",
-      "description": "Explore live radio by rotating the globe.",
+      "description": "Explore a rádio ao vivo girando o globo.",
       "tags": [
         "geral",
         "web"
@@ -96,7 +85,7 @@
       "title": "Ferrugem",
       "url": "https://www.rust-lang.org/",
       "category": "geral",
-      "description": "A language empowering everyone to build reliable and efficient software.",
+      "description": "Uma linguagem que capacita todos a construir software confiável e eficiente.",
       "tags": [
         "ferramentas-e-utilidades",
         "geral",
@@ -108,18 +97,7 @@
       "title": "FitGirl",
       "url": "https://fitgirl-repacks.site/",
       "category": "geral",
-      "description": "The ONLY official site for FitGirl Repacks. Every single FG repack installer has a link inside, which leads here. Do not fall for fake and scam sites, which are using my name.",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "FoodGuessr - Explore the world by food!",
-      "url": "https://www.foodguessr.com/",
-      "category": "geral",
-      "description": "Test your knowledge of geography, food, and culture with FoodGuessr. Challenge yourself and compete with friends to see who can guess where these world dishes are from! Play daily challenges or random games.",
+      "description": "O ÚNICO site oficial do FitGirl Repacks. Cada instalador do FG repack possui um link interno, que leva aqui. Não caia em sites falsos e fraudulentos, que usam meu nome.",
       "tags": [
         "geral",
         "web"
@@ -201,7 +179,7 @@
       "title": "https://archive.org/web/",
       "url": "https://archive.org/web/",
       "category": "geral",
-      "description": "Biblioteca digital da internet",
+      "description": "Biblioteca digital da Internet",
       "tags": [
         "desenvolvimento",
         "geral",
@@ -246,7 +224,7 @@
       "title": "https://cro-sp.implanta.net.br/servicosonline/",
       "url": "https://cro-sp.implanta.net.br/servicosonline/",
       "category": "geral",
-      "description": "Login",
+      "description": "Conecte-se",
       "tags": [
         "geral",
         "web"
@@ -257,7 +235,7 @@
       "title": "https://devicetests.com/",
       "url": "https://devicetests.com/",
       "category": "geral",
-      "description": "Testes genericos",
+      "description": "Testemunhas genéricas",
       "tags": [
         "desenvolvimento",
         "geral"
@@ -278,7 +256,7 @@
       "title": "https://escapefromtarkov.fandom.com/wiki/Loot",
       "url": "https://escapefromtarkov.fandom.com/wiki/Loot",
       "category": "geral",
-      "description": "Wiki de loot do E.F.T.",
+      "description": "Wiki de saque do E.F.T.",
       "tags": [
         "geral"
       ],
@@ -299,7 +277,7 @@
       "title": "https://fmhy.net/",
       "url": "https://fmhy.net/",
       "category": "geral",
-      "description": "A Megathread",
+      "description": "Um Megathread",
       "tags": [
         "geral"
       ],
@@ -340,7 +318,7 @@
       "title": "https://libraryofbabel.info/",
       "url": "https://libraryofbabel.info/",
       "category": "geral",
-      "description": "Simulador da biblioteca de Babel",
+      "description": "Simulador de Biblioteca Babel",
       "tags": [
         "geral"
       ],
@@ -371,7 +349,7 @@
       "title": "https://monkeytype.com/",
       "url": "https://monkeytype.com/",
       "category": "geral",
-      "description": "Typing practice",
+      "description": "Prática de digitação",
       "tags": [
         "geral"
       ],
@@ -411,7 +389,7 @@
       "title": "https://plutonium.pw/",
       "url": "https://plutonium.pw/",
       "category": "geral",
-      "description": "Call of Duty dedicated server",
+      "description": "Servidor dedicado Call of Duty",
       "tags": [
         "geral"
       ],
@@ -421,7 +399,7 @@
       "title": "https://pricempire.com/",
       "url": "https://pricempire.com/",
       "category": "geral",
-      "description": "Preco de skins CS2",
+      "description": "Preços de skins CS2",
       "tags": [
         "geral"
       ],
@@ -452,7 +430,7 @@
       "title": "https://scholar.google.com.br/schhp?hl=pt-BR&as_sdt=0,5",
       "url": "https://scholar.google.com.br/schhp?hl=pt-BR&as_sdt=0,5",
       "category": "geral",
-      "description": "Artigos cientificos genericos",
+      "description": "Artefatos científicos genéricos",
       "tags": [
         "geral"
       ],
@@ -473,7 +451,7 @@
       "title": "https://tarkov.help/en/",
       "url": "https://tarkov.help/en/",
       "category": "geral",
-      "description": "Quests, maps, keys, exits do E.F.T.",
+      "description": "Missões, mapas, chaves, saídas do E.F.T.",
       "tags": [
         "geral"
       ],
@@ -503,7 +481,7 @@
       "title": "https://wallhaven.cc/",
       "url": "https://wallhaven.cc/",
       "category": "geral",
-      "description": "Site de backgrounds, wallpapers",
+      "description": "Site de fundos, papéis de parede",
       "tags": [
         "geral"
       ],
@@ -544,7 +522,7 @@
       "title": "https://www.keybr.com/",
       "url": "https://www.keybr.com/",
       "category": "geral",
-      "description": "Typing practice",
+      "description": "Prática de digitação",
       "tags": [
         "geral"
       ],
@@ -585,7 +563,7 @@
       "title": "https://www.programapads.com.br/parceiros",
       "url": "https://www.programapads.com.br/parceiros",
       "category": "geral",
-      "description": "Programa para academicos",
+      "description": "Preparar programas acadêmicos",
       "tags": [
         "geral"
       ],
@@ -595,7 +573,7 @@
       "title": "https://www.supercalendario.com.br/2025",
       "url": "https://www.supercalendario.com.br/2025",
       "category": "geral",
-      "description": "Calendario",
+      "description": "Calendário",
       "tags": [
         "geral",
         "produtividade"
@@ -606,7 +584,7 @@
       "title": "https://www.worldmonitor.app/",
       "url": "https://www.worldmonitor.app/",
       "category": "geral",
-      "description": "Intelligence dashboard",
+      "description": "Painel de inteligência",
       "tags": [
         "geral"
       ],
@@ -616,7 +594,7 @@
       "title": "https://yandex.com/",
       "url": "https://yandex.com/",
       "category": "geral",
-      "description": "Image search",
+      "description": "Pesquisa de imagens",
       "tags": [
         "geral",
         "linux"
@@ -624,11 +602,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "JKLM.FUN Party games for PC & Smartphone. BombParty, Master of the Grid, PopSauce & co.",
-      "url": "https://jklm.fun/",
+      "title": "Infinite Chef - R74n",
+      "url": "https://r74n.com/cook/",
       "category": "geral",
-      "description": "Chill multiplayer minigames: trivia quiz, word, guessing, drawing games and more. Great for streams and hangouts!",
+      "description": "Simulador de culinária jogável em seu navegador com centenas de ingredientes e um gerador inteligente de nomes de pratos.",
       "tags": [
+        "ferramentas-e-utilidades",
         "geral",
         "web"
       ],
@@ -649,7 +628,7 @@
       "title": "logo, Neon Genesis Evangelion, Nerv, simple background, company, minimalism, black background, stars, centered, English,",
       "url": "https://wallhaven.cc/w/k83xvq",
       "category": "geral",
-      "description": "logo, Neon Genesis Evangelion, Nerv, simple background, company, minimalism, black background, stars, centered, English, text | 3840x2160 Wallpaper",
+      "description": "logotipo, Neon Genesis Evangelion, Nerv, fundo simples, empresa, minimalismo, fundo preto, estrelas, centralizado, inglês, texto | Papel de parede 3840x2160",
       "tags": [
         "geral",
         "web"
@@ -660,7 +639,7 @@
       "title": "LoLdle",
       "url": "https://loldle.net/",
       "category": "geral",
-      "description": "Daily guess League Of Legends champions with clues, random quotes, emojis, spell icons, ...",
+      "description": "Adivinhe diariamente os campeões de League Of Legends com pistas, citações aleatórias, emojis, ícones de feitiços, ...",
       "tags": [
         "geral",
         "web"
@@ -671,18 +650,7 @@
       "title": "Lordz.io",
       "url": "https://lordz.io/",
       "category": "geral",
-      "description": "Online Medieval Warfare",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "Magnitudle – Daily Estimation Games | Size It Up",
-      "url": "https://magnitudle.com/?utm_source=listdle",
-      "category": "geral",
-      "description": "Play Magnitudle's daily estimation games, including Size It Up, What If?, Pop Culture, Geography, Weigh It Up, Weekly 1K, Daily Question and Survival.",
+      "description": "Guerra Medieval Online",
       "tags": [
         "geral",
         "web"
@@ -693,7 +661,7 @@
       "title": "MURDLE: Daily mystery puzzles by G. T. Karber",
       "url": "https://murdle.com/index.html",
       "category": "geral",
-      "description": "Solve a new murder mystery every day!",
+      "description": "Resolva um novo mistério de assassinato todos os dias!",
       "tags": [
         "geral",
         "web"
@@ -737,7 +705,7 @@
       "title": "Play thingdle: One riddle, two hints, six tries.",
       "url": "https://thingdle.app/en/thingdle?utm_source=listdle",
       "category": "geral",
-      "description": "Read today's riddle and guess the everyday object using per-attribute feedback. One riddle, two hints, six tries. New every morning. Free, no sign-up.",
+      "description": "Leia o enigma de hoje e adivinhe o objeto do dia a dia usando feedback por atributo. Um enigma, duas dicas, seis tentativas. Novo todas as manhãs. Gratuito, sem inscrição.",
       "tags": [
         "geral",
         "web"
@@ -772,18 +740,7 @@
       "title": "Pokelike: Pokemon Roguelike",
       "url": "https://pokelike.xyz/",
       "category": "geral",
-      "description": "A fan-made Pokemon roguelike. Explore Kanto and Johto, battle gym leaders, and climb the Battle Tower.",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "RECOMP BOARD",
-      "url": "https://recomp.fyi/",
-      "category": "geral",
-      "description": "See which games are being recompiled, ported from source or decompiled, by whom and for which system, before you start one. One row per project, each backed by a public repo.",
+      "description": "Um Pokémon roguelike feito por fãs. Explore Kanto e Johto, lute contra líderes de ginásio e escale a Torre de Batalha.",
       "tags": [
         "geral",
         "web"
@@ -805,7 +762,7 @@
       "title": "Sandboxels - Experiment with Pixels",
       "url": "https://sandboxels.r74n.com/",
       "category": "geral",
-      "description": "Relax or experiment with over 500 materials in this falling sand simulator, featuring heat, chemical reactions, density, burning, explosions.",
+      "description": "Relaxe ou experimente mais de 500 materiais neste simulador de queda de areia, apresentando calor, reações químicas, densidade, queima e explosões.",
       "tags": [
         "geral",
         "web"
@@ -816,7 +773,7 @@
       "title": "Scale of the Universe",
       "url": "https://scaleofuniverse.com/en",
       "category": "geral",
-      "description": "Scale of Universe is an interactive experience to inspire people to learn about the vast ranges of the visible and invisible world.",
+      "description": "Scale of Universe é uma experiência interativa para inspirar as pessoas a aprender sobre as vastas extensões do mundo visível e invisível.",
       "tags": [
         "geral",
         "web"
@@ -827,7 +784,7 @@
       "title": "SimHub",
       "url": "https://www.simhubdash.com/",
       "category": "geral",
-      "description": "Bring your simulator to life with SimHub. Add motion, tactile feedback, and dashboards to your sim racing or flight setup.",
+      "description": "Dê vida ao seu simulador com o SimHub. Adicione movimento, feedback tátil e painéis à configuração do seu simulador de corrida ou voo.",
       "tags": [
         "ferramentas-e-utilidades",
         "geral",
@@ -839,7 +796,7 @@
       "title": "VuePress",
       "url": "https://vuepress.vuejs.org/",
       "category": "geral",
-      "description": "Vue-powered Static Site Generator",
+      "description": "Gerador de sites estáticos com tecnologia Vue",
       "tags": [
         "geral",
         "web"
@@ -861,7 +818,7 @@
       "title": "Word Coach – Build a Better Vocabulary in Minutes a Day.",
       "url": "https://www.wordscoach.com/",
       "category": "geral",
-      "description": "Word Coach is your smart vocabulary trainer—learn new English words daily with quizzes, meanings, examples, and pronunciation.",
+      "description": "Word Coach é o seu treinador de vocabulário inteligente - aprenda novas palavras em inglês diariamente com questionários, significados, exemplos e pronúncia.",
       "tags": [
         "geral",
         "web"
@@ -872,7 +829,7 @@
       "title": "Yume Nikki Online Project",
       "url": "https://ynoproject.net/",
       "category": "geral",
-      "description": "Play multiplayer Yume Nikki and Yume Nikki fangames for free! Ad-free and no registration required.",
+      "description": "Jogue fangames multijogador de Yume Nikki e Yume Nikki de graça! Sem anúncios e sem necessidade de registro.",
       "tags": [
         "geral",
         "web"
@@ -883,7 +840,7 @@
       "title": " s l o w  r o a d s",
       "url": "https://slowroads.io/",
       "category": "geral",
-      "description": "Endless driving zen",
+      "description": "Condução zen sem fim",
       "tags": [
         "geral",
         "web"
