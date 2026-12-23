@@ -6,7 +6,7 @@
       "title": "Chocolatey",
       "url": "https://chocolatey.org/",
       "category": "ferramentas-e-utilidades",
-      "description": "Chocolatey é uma automação de gerenciamento de software para Windows que agrupa instaladores, executáveis, zips e scripts em pacotes compilados. Chocolatey se integra com SCCM, Puppet, Chef, etc. Chocolatey tem a confiança das empresas para gerenciar software...",
+      "description": "Chocolatey é uma automação de gerenciamento de software para Windows que agrupa instaladores, executáveis, zips e scripts em pacotes compilados. Chocolatey se integra com SCCM, Puppet, Chef, etc.",
       "tags": [
         "ferramentas-e-utilidades",
         "geral",
@@ -27,25 +27,23 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Colher",
-      "url": "https://scoop.sh/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Um instalador de linha de comando para Windows",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "geral",
-        "web",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
       "title": "Colors free tools",
       "url": "https://pinetools.com/c-colors/",
       "category": "ferramentas-e-utilidades",
       "description": "Seletor de cores, ferramentas para modificar ou gerar cores",
       "tags": [
         "ferramentas-e-utilidades"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Delphi Tools",
+      "url": "https://delphi.tools/",
+      "category": "ferramentas-e-utilidades",
+      "description": "Coleção de ferramentas visuais online gratuitas para artistas digitais, incluindo paletas, referências e utilitários criativos.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -63,84 +61,14 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "http://www.lagom.nl/lcd-test/",
-      "url": "http://www.lagom.nl/lcd-test/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Testador de monitor",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://cpu.userbenchmark.com/",
-      "url": "https://cpu.userbenchmark.com/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Benchmark de usuário e comparação de benchmark de PC",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://delphi.tools/",
-      "url": "https://delphi.tools/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Multi ferramenta para artistas",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://tinywow.com/",
-      "url": "https://tinywow.com/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Site multi ferramenta generico",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://winaerotweaker.com/",
-      "url": "https://winaerotweaker.com/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Aplicativo para dar Tweaks no windows",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://world-monitor.com/",
-      "url": "https://world-monitor.com/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Painel de inteligência",
-      "tags": [
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.cpuid.com/softwares/hwmonitor.html",
+      "title": "HWMonitor (CPUID)",
       "url": "https://www.cpuid.com/softwares/hwmonitor.html",
       "category": "ferramentas-e-utilidades",
-      "description": "Monitor de hardware",
+      "description": "Software gratuito para Windows que monitora em tempo real temperaturas, voltagens, consumo de energia e rotação das fans do PC.",
       "tags": [
         "design",
-        "ferramentas-e-utilidades"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.wolframalpha.com/",
-      "url": "https://www.wolframalpha.com/",
-      "category": "ferramentas-e-utilidades",
-      "description": "Site multi ferramenta de diversas areas",
-      "tags": [
-        "ferramentas-e-utilidades"
+        "ferramentas-e-utilidades",
+        "windows"
       ],
       "added_at": "2026-12-22"
     },
@@ -157,10 +85,34 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Lagom LCD Monitor Test",
+      "url": "http://www.lagom.nl/lcd-test/",
+      "category": "ferramentas-e-utilidades",
+      "description": "Conjunto clássico de imagens de teste no navegador para calibrar contraste, nitidez, gama, tempo de resposta e cores do monitor.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "RETROBAT",
       "url": "https://www.retrobat.org/",
       "category": "ferramentas-e-utilidades",
       "description": "RetroBat est une distribution de logiciels conçue pour l’émulation et pour être la plus simple façon de profiter de votre collection de jeux sur Windows.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "web",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Scoop",
+      "url": "https://scoop.sh/",
+      "category": "ferramentas-e-utilidades",
+      "description": "Gerenciador de pacotes por linha de comando para instalar e atualizar programas no Windows de forma limpa e portátil.",
       "tags": [
         "ferramentas-e-utilidades",
         "geral",
@@ -188,6 +140,27 @@
         "ferramentas-e-utilidades",
         "web",
         "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "World Monitor",
+      "url": "https://world-monitor.com/",
+      "category": "ferramentas-e-utilidades",
+      "description": "Painel global em tempo real com monitoramento de notícias, eventos geopolíticos, voos, clima e indicadores mundiais.",
+      "tags": [
+        "ferramentas-e-utilidades"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "World Monitor App",
+      "url": "https://www.worldmonitor.app/",
+      "category": "ferramentas-e-utilidades",
+      "description": "Painel de inteligência global em tempo real reunindo mapas, notícias e monitoramento de eventos pelo mundo.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral"
       ],
       "added_at": "2026-12-22"
     }

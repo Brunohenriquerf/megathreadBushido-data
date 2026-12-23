@@ -3,6 +3,16 @@
   "name": "Mídia e Streaming",
   "items": [
     {
+      "title": "29a.ch",
+      "url": "https://29a.ch/photo-forensics/#forensic-magnifier",
+      "category": "midia-e-streaming",
+      "description": "Analise de imagens",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "aqui",
       "url": "https://marketplace.elgato.com/",
       "category": "midia-e-streaming",
@@ -12,6 +22,63 @@
         "geral",
         "midia-e-streaming",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "atlascomex.observatoriopb.com.br",
+      "url": "https://atlascomex.observatoriopb.com.br/",
+      "category": "midia-e-streaming",
+      "description": "Plataforma interativa e visualização 3D em globo do comércio exterior da Paraíba (FIEPB), com dados históricos de importações e exportações (Comex Stat) de 1997 ao presente por produto e país.",
+      "tags": [
+        "midia-e-streaming",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "autoeq.app",
+      "url": "https://autoeq.app/",
+      "category": "midia-e-streaming",
+      "description": "Equalizador automatico para headphone",
+      "tags": [
+        "audio",
+        "automacao",
+        "geral",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "cloud.google.com",
+      "url": "https://cloud.google.com/vision",
+      "category": "midia-e-streaming",
+      "description": "Gera insights apartir de uma imagem ou video",
+      "tags": [
+        "midia-e-streaming",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "cobalt.meowing.de",
+      "url": "https://cobalt.meowing.de/",
+      "category": "midia-e-streaming",
+      "description": "Download de video ou audio",
+      "tags": [
+        "audio",
+        "midia-e-streaming",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "dustfreesolutions.com",
+      "url": "https://www.dustfreesolutions.com/CT/CT.html",
+      "category": "midia-e-streaming",
+      "description": "Trasfere a cor de uma paleta para a imagem",
+      "tags": [
+        "midia-e-streaming"
       ],
       "added_at": "2026-12-22"
     },
@@ -32,188 +99,12 @@
       "title": "g33kphr33k / MusicGrabber · GitLab",
       "url": "https://gitlab.com/g33kphr33k/musicgrabber",
       "category": "midia-e-streaming",
-      "description": "Tudo começou como a ferramenta \"Eu quero uma música, não um compromisso\": Lidarr é ótimo para álbuns, mas pegar uma única faixa que você ouviu no rádio não deveria exigir...",
+      "description": "Tudo começou como a ferramenta \"Eu quero uma música, não um compromisso\": Lidarr é ótimo para álbuns, mas pegar uma única faixa que você ouviu no rádio não deveria.",
       "tags": [
         "audio",
         "desenvolvimento",
         "midia-e-streaming",
         "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://29a.ch/photo-forensics/#forensic-magnifier",
-      "url": "https://29a.ch/photo-forensics/#forensic-magnifier",
-      "category": "midia-e-streaming",
-      "description": "Analise de imagens",
-      "tags": [
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://atlascomex.observatoriopb.com.br/",
-      "url": "https://atlascomex.observatoriopb.com.br/",
-      "category": "midia-e-streaming",
-      "description": "Plataforma interativa e visualização 3D em globo do comércio exterior da Paraíba (FIEPB), com dados históricos de importações e exportações (Comex Stat) de 1997 ao presente por produto e país.",
-      "tags": [
-        "midia-e-streaming",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://autoeq.app/",
-      "url": "https://autoeq.app/",
-      "category": "midia-e-streaming",
-      "description": "Equalizador automatico para headphone",
-      "tags": [
-        "audio",
-        "automacao",
-        "geral",
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://cloud.google.com/vision",
-      "url": "https://cloud.google.com/vision",
-      "category": "midia-e-streaming",
-      "description": "Gera insights apartir de uma imagem ou video",
-      "tags": [
-        "midia-e-streaming",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://cobalt.meowing.de/",
-      "url": "https://cobalt.meowing.de/",
-      "category": "midia-e-streaming",
-      "description": "Download de video ou audio",
-      "tags": [
-        "audio",
-        "midia-e-streaming",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://ok.ru/video/showcase",
-      "url": "https://ok.ru/video/showcase",
-      "category": "midia-e-streaming",
-      "description": "Site de video russo",
-      "tags": [
-        "midia-e-streaming",
-        "video"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://online-audio-converter.com/pt/",
-      "url": "https://online-audio-converter.com/pt/",
-      "category": "midia-e-streaming",
-      "description": "Conversor de audio",
-      "tags": [
-        "audio",
-        "midia-e-streaming",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://pimeyes.com/en",
-      "url": "https://pimeyes.com/en",
-      "category": "midia-e-streaming",
-      "description": "Busca reversa de face e imagem no geral",
-      "tags": [
-        "linux",
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://same.energy/",
-      "url": "https://same.energy/",
-      "category": "midia-e-streaming",
-      "description": "Reverse search de imagem",
-      "tags": [
-        "linux",
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://songguesser.com/",
-      "url": "https://songguesser.com/",
-      "category": "midia-e-streaming",
-      "description": "Identificador de música por ritmo",
-      "tags": [
-        "audio",
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://squoosh.app/",
-      "url": "https://squoosh.app/",
-      "category": "midia-e-streaming",
-      "description": "Compactador de imagem",
-      "tags": [
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://thenounproject.com/",
-      "url": "https://thenounproject.com/",
-      "category": "midia-e-streaming",
-      "description": "Banco de fotos",
-      "tags": [
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.dustfreesolutions.com/CT/CT.html",
-      "url": "https://www.dustfreesolutions.com/CT/CT.html",
-      "category": "midia-e-streaming",
-      "description": "Trasfere a cor de uma paleta para a imagem",
-      "tags": [
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.photopea.com/",
-      "url": "https://www.photopea.com/",
-      "category": "midia-e-streaming",
-      "description": "Editor de fotos online gratuito",
-      "tags": [
-        "design",
-        "midia-e-streaming",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.remove.bg/pt-br",
-      "url": "https://www.remove.bg/pt-br",
-      "category": "midia-e-streaming",
-      "description": "Remova o fundo da imagem",
-      "tags": [
-        "midia-e-streaming"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.tonecaliper.com/",
-      "url": "https://www.tonecaliper.com/",
-      "category": "midia-e-streaming",
-      "description": "Editor de cor da imagem, pago mas com versão teste gratuita",
-      "tags": [
-        "design",
-        "midia-e-streaming"
       ],
       "added_at": "2026-12-22"
     },
@@ -231,6 +122,73 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "OK.ru Vídeos",
+      "url": "https://ok.ru/video/showcase",
+      "category": "midia-e-streaming",
+      "description": "Plataforma de vídeos e rede social russa onde usuários publicam filmes, séries, clipes e transmissões completas.",
+      "tags": [
+        "midia-e-streaming",
+        "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "online-audio-converter.com",
+      "url": "https://online-audio-converter.com/pt/",
+      "category": "midia-e-streaming",
+      "description": "Conversor de audio",
+      "tags": [
+        "audio",
+        "midia-e-streaming",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "photopea.com",
+      "url": "https://www.photopea.com/",
+      "category": "midia-e-streaming",
+      "description": "Editor de fotos online gratuito",
+      "tags": [
+        "design",
+        "midia-e-streaming",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "pimeyes.com",
+      "url": "https://pimeyes.com/en",
+      "category": "midia-e-streaming",
+      "description": "Busca reversa de face e imagem no geral",
+      "tags": [
+        "linux",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "remove.bg",
+      "url": "https://www.remove.bg/pt-br",
+      "category": "midia-e-streaming",
+      "description": "Remova o fundo da imagem",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "same.energy",
+      "url": "https://same.energy/",
+      "category": "midia-e-streaming",
+      "description": "Reverse search de imagem",
+      "tags": [
+        "linux",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Songdle - guess the song of the day | Statt Land, Song",
       "url": "https://statt-land-song.ch/songdle?utm_source=listdle&date=2026-06-17",
       "category": "midia-e-streaming",
@@ -239,6 +197,61 @@
         "audio",
         "geral",
         "midia-e-streaming",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "songguesser.com",
+      "url": "https://songguesser.com/",
+      "category": "midia-e-streaming",
+      "description": "Identificador de música por ritmo",
+      "tags": [
+        "audio",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "squoosh.app",
+      "url": "https://squoosh.app/",
+      "category": "midia-e-streaming",
+      "description": "Compactador de imagem",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "thenounproject.com",
+      "url": "https://thenounproject.com/",
+      "category": "midia-e-streaming",
+      "description": "Banco de fotos",
+      "tags": [
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "tonecaliper.com",
+      "url": "https://www.tonecaliper.com/",
+      "category": "midia-e-streaming",
+      "description": "Editor de cor da imagem, pago mas com versão teste gratuita",
+      "tags": [
+        "design",
+        "midia-e-streaming"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "UserBenchmark CPU",
+      "url": "https://cpu.userbenchmark.com/",
+      "category": "midia-e-streaming",
+      "description": "Ferramenta online de benchmark e comparação rápida de processadores, placas de vídeo e SSDs baseada em testes de usuários.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "midia-e-streaming",
+        "video",
         "web"
       ],
       "added_at": "2026-12-22"

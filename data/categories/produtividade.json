@@ -13,7 +13,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://docs.google.com/presentation/d/1k7OLu6ornnMdPC6WHHwZ-TzcvjFCLgC7gb4h0ta9aQw/pub?start=false&loop=false&delayms=600000#slide=id.g81019570e5_0_545",
+      "title": "docs.google.com",
       "url": "https://docs.google.com/presentation/d/1k7OLu6ornnMdPC6WHHwZ-TzcvjFCLgC7gb4h0ta9aQw/pub?start=false&loop=false&delayms=600000#slide=id.g81019570e5_0_545",
       "category": "produtividade",
       "description": "Megathread genérico",
@@ -23,22 +23,11 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.ilovepdf.com/pt",
+      "title": "ilovepdf.com",
       "url": "https://www.ilovepdf.com/pt",
       "category": "produtividade",
       "description": "PDF multi ferramenta",
       "tags": [
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=DB161AD8D79608CE6422F224305C3234",
-      "url": "https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=DB161AD8D79608CE6422F224305C3234",
-      "category": "produtividade",
-      "description": "Curriculo de pesquisadores",
-      "tags": [
-        "design",
         "produtividade"
       ],
       "added_at": "2026-12-22"
@@ -52,6 +41,29 @@
         "geral",
         "produtividade",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "TinyWow",
+      "url": "https://tinywow.com/",
+      "category": "produtividade",
+      "description": "Suíte online gratuita com dezenas de ferramentas para editar PDF, comprimir vídeos, remover fundos de imagens e converter arquivos.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "produtividade",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "wwws.cnpq.br",
+      "url": "https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=DB161AD8D79608CE6422F224305C3234",
+      "category": "produtividade",
+      "description": "Curriculo de pesquisadores",
+      "tags": [
+        "design",
+        "produtividade"
       ],
       "added_at": "2026-12-22"
     }

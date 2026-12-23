@@ -83,6 +83,17 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "blueroms.ws",
+      "url": "https://www.blueroms.ws/",
+      "category": "jogos",
+      "description": "Portal de download gratuito de ROMs e ISOs para emulação em múltiplos consoles, incluindo Nintendo Switch, PS3, PS4, 3DS e Wii U.",
+      "tags": [
+        "design",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Board Game Online",
       "url": "https://www.boardgame-online.com/",
       "category": "jogos",
@@ -190,6 +201,30 @@
       "url": "https://costcodle.com/",
       "category": "jogos",
       "description": "Jogo diário no navegador onde você tenta adivinhar o preço de produtos da Costco.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "cracksurl.com",
+      "url": "https://cracksurl.com/",
+      "category": "jogos",
+      "description": "Portal e hub de downloads com repositório de softwares para Windows e Android, ativadores, patches e ferramentas modificadas.",
+      "tags": [
+        "android",
+        "jogos",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "CS.RIN.RU - Fórum",
+      "url": "https://cs.rin.ru/forum/",
+      "category": "jogos",
+      "description": "Fórum internacional focado em discussões técnicas, compatibilidade, ferramentas e informações sobre jogos de PC na Steam.",
       "tags": [
         "geral",
         "jogos",
@@ -359,6 +394,28 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "firegamesnetwork.com",
+      "url": "https://www.firegamesnetwork.com/servers",
+      "category": "jogos",
+      "description": "Servidores PVP Cs2",
+      "tags": [
+        "geral",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "flashpointarchive.org",
+      "url": "https://flashpointarchive.org/",
+      "category": "jogos",
+      "description": "Archive de jogos flash",
+      "tags": [
+        "jogos",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Floor796",
       "url": "https://floor796.com/",
       "category": "jogos",
@@ -469,6 +526,16 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "game3rb.com",
+      "url": "https://game3rb.com/",
+      "category": "jogos",
+      "description": "Site para pegar jogos",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "GameBounty",
       "url": "https://gamebounty.world/pt",
       "category": "jogos",
@@ -518,6 +585,16 @@
       "tags": [
         "jogos",
         "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "hardwaretester.com",
+      "url": "https://hardwaretester.com/gamepad",
+      "category": "jogos",
+      "description": "Teste de controle e hardware",
+      "tags": [
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -593,50 +670,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://cracksurl.com/",
-      "url": "https://cracksurl.com/",
-      "category": "jogos",
-      "description": "Portal e hub de downloads com repositório de softwares para Windows e Android, ativadores, patches e ferramentas modificadas.",
-      "tags": [
-        "android",
-        "jogos",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://flashpointarchive.org/",
-      "url": "https://flashpointarchive.org/",
-      "category": "jogos",
-      "description": "Archive de jogos flash",
-      "tags": [
-        "jogos",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://game3rb.com/",
-      "url": "https://game3rb.com/",
-      "category": "jogos",
-      "description": "Site para pegar jogos",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://hardwaretester.com/gamepad",
-      "url": "https://hardwaretester.com/gamepad",
-      "category": "jogos",
-      "description": "Teste de controle e hardware",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://howlongtobeat.com/",
+      "title": "howlongtobeat.com",
       "url": "https://howlongtobeat.com/",
       "category": "jogos",
       "description": "Tempo para zerar o jogo",
@@ -646,7 +680,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://howmanyfps.com/",
+      "title": "howmanyfps.com",
       "url": "https://howmanyfps.com/",
       "category": "jogos",
       "description": "Plataforma e calculadora de FPS e análise de gargalo (bottleneck) para estimar o desempenho de jogos em diferentes CPUs, GPUs e resoluções.",
@@ -657,108 +691,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://nintendoroms.xyz/",
-      "url": "https://nintendoroms.xyz/",
-      "category": "jogos",
-      "description": "Portal e catálogo de downloads de ROMs de consoles Nintendo (incluindo Nintendo Switch NSP/XCI) para emulação e preservação.",
-      "tags": [
-        "design",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://nswvault.com/nintendo-switch-2",
-      "url": "https://nswvault.com/nintendo-switch-2",
-      "category": "jogos",
-      "description": "Catálogo e repositório de downloads de ROMs de Nintendo Switch 2 (formato NUP) para emulação no PC, incluindo atualizações (updates), DLCs e metadados de tamanho e versão.",
-      "tags": [
-        "design",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://portsdr.com/",
-      "url": "https://portsdr.com/",
-      "category": "jogos",
-      "description": "Coleção e catálogo de ports descompilados e recompilados de jogos clássicos e modernos para Windows, macOS, Linux, Android e iOS.",
-      "tags": [
-        "android",
-        "design",
-        "jogos",
-        "linux",
-        "windows"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://recomphaven.com/",
-      "url": "https://recomphaven.com/",
-      "category": "jogos",
-      "description": "Santuário e catálogo curado de recompilações estáticas e ports nativos de jogos de console para PC (lançados e em desenvolvimento), com filtros por console, gênero, qualidade e status.",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://romslab.com/",
-      "url": "https://romslab.com/",
-      "category": "jogos",
-      "description": "Portal de downloads de jogos de Nintendo Switch (eShop, NSP, XCI, NSZ, NRO) além de emuladores e ROMs de Arcade, PlayStation, Dreamcast e N64.",
-      "tags": [
-        "emulador",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://switch2homebrew.com/",
-      "url": "https://switch2homebrew.com/",
-      "category": "jogos",
-      "description": "Biblioteca e catálogo interativo de homebrews, emuladores, ports de jogos, ferramentas e utilitários para Nintendo Switch 2, com status de desenvolvimento e notas de testes em hardware.",
-      "tags": [
-        "emulador",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://switchroms.vip/",
-      "url": "https://switchroms.vip/",
-      "category": "jogos",
-      "description": "Portal e catálogo de downloads de ROMs para Nintendo Switch nos formatos NSP e XCI, incluindo atualizações (updates) e DLCs para emulação e consoles.",
-      "tags": [
-        "design",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.blueroms.ws/",
-      "url": "https://www.blueroms.ws/",
-      "category": "jogos",
-      "description": "Portal de download gratuito de ROMs e ISOs para emulação em múltiplos consoles, incluindo Nintendo Switch, PS3, PS4, 3DS e Wii U.",
-      "tags": [
-        "design",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.firegamesnetwork.com/servers",
-      "url": "https://www.firegamesnetwork.com/servers",
-      "category": "jogos",
-      "description": "Servidores PVP Cs2",
-      "tags": [
-        "geral",
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.instant-gaming.com/pt/",
+      "title": "instant-gaming.com",
       "url": "https://www.instant-gaming.com/pt/",
       "category": "jogos",
       "description": "Loja digital e revendedora de chaves de ativação de jogos para PC e consoles com descontos expressivos e entrega instantânea de códigos.",
@@ -769,40 +702,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.releases.com/",
-      "url": "https://www.releases.com/",
-      "category": "jogos",
-      "description": "Site que mostra vários releases de filmes, jogos, séries entre outros.",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.skidrowreloaded.com/",
-      "url": "https://www.skidrowreloaded.com/",
-      "category": "jogos",
-      "description": "Site para pegar jogos",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.youtube.com/watch?v=st_pZHmmHxY",
-      "url": "https://www.youtube.com/watch?v=st_pZHmmHxY",
-      "category": "jogos",
-      "description": "Jogo ou recurso relacionado a jogos disponível em youtube.com.",
-      "tags": [
-        "jogos"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "JKLM.FUN Party games for PC & Smartphone. BombParty, Master of the Grid, PopSauce & co.",
+      "title": "JKLM.FUN",
       "url": "https://jklm.fun/",
       "category": "jogos",
-      "description": "Minijogos multijogador descontraídos: quiz de perguntas e respostas, jogos de palavras, adivinhação, desenho e muito mais. Ótimo para streams e hangouts!",
+      "description": "Plataforma gratuita de party games multiplayer no navegador (como BombParty e PopSauce) para jogar em grupo com amigos.",
       "tags": [
         "geral",
         "jogos",
@@ -877,6 +780,20 @@
         "geral",
         "jogos",
         "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Ludusavi (Tradução no Crowdin)",
+      "url": "https://crowdin.com/project/ludusavi",
+      "category": "jogos",
+      "description": "Projeto colaborativo no Crowdin para tradução do Ludusavi, ferramenta open-source de backup de saves de jogos de PC.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral",
+        "jogos",
+        "open-source",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -984,6 +901,17 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "nintendoroms.xyz",
+      "url": "https://nintendoroms.xyz/",
+      "category": "jogos",
+      "description": "Portal e catálogo de downloads de ROMs de consoles Nintendo (incluindo Nintendo Switch NSP/XCI) para emulação e preservação.",
+      "tags": [
+        "design",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "noclip",
       "url": "https://noclip.website/",
       "category": "jogos",
@@ -994,6 +922,17 @@
         "jogos",
         "video",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "nswvault.com",
+      "url": "https://nswvault.com/nintendo-switch-2",
+      "category": "jogos",
+      "description": "Catálogo e repositório de downloads de ROMs de Nintendo Switch 2 (formato NUP) para emulação no PC, incluindo atualizações (updates), DLCs e metadados de tamanho e versão.",
+      "tags": [
+        "design",
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },
@@ -1071,6 +1010,20 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "portsdr.com",
+      "url": "https://portsdr.com/",
+      "category": "jogos",
+      "description": "Coleção e catálogo de ports descompilados e recompilados de jogos clássicos e modernos para Windows, macOS, Linux, Android e iOS.",
+      "tags": [
+        "android",
+        "design",
+        "jogos",
+        "linux",
+        "windows"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Rankdle - The daily Guess the Rank Game",
       "url": "https://rankdle.com/",
       "category": "jogos",
@@ -1121,11 +1074,42 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "recomphaven.com",
+      "url": "https://recomphaven.com/",
+      "category": "jogos",
+      "description": "Santuário e catálogo curado de recompilações estáticas e ports nativos de jogos de console para PC (lançados e em desenvolvimento), com filtros por console, gênero, qualidade e status.",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "releases.com",
+      "url": "https://www.releases.com/",
+      "category": "jogos",
+      "description": "Site que mostra vários releases de filmes, jogos, séries entre outros.",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "RomHackingBR",
       "url": "https://www.romhacking.net.br/",
       "category": "jogos",
       "description": "Fórum Unificado de Romhacking e Tradução - Índice",
       "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "romslab.com",
+      "url": "https://romslab.com/",
+      "category": "jogos",
+      "description": "Portal de downloads de jogos de Nintendo Switch (eShop, NSP, XCI, NSZ, NRO) além de emuladores e ROMs de Arcade, PlayStation, Dreamcast e N64.",
+      "tags": [
+        "emulador",
         "jogos"
       ],
       "added_at": "2026-12-22"
@@ -1137,6 +1121,18 @@
       "description": "Adivinhe a música de sucesso a partir de seus samples. Um quebra-cabeça musical diário para escavadores de caixotes e fãs de música.",
       "tags": [
         "audio",
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Sandboxels",
+      "url": "https://sandboxels.r74n.com/",
+      "category": "jogos",
+      "description": "Jogo sandbox de física e química no navegador com mais de 500 elementos que interagem por calor, densidade, reações e explosões.",
+      "tags": [
         "geral",
         "jogos",
         "web"
@@ -1161,6 +1157,28 @@
       "url": "https://sketchful.io/",
       "category": "jogos",
       "description": "Sketchful.io é um jogo online gratuito de desenho e adivinhação. Jogue pictórico com qualquer pessoa no mundo! Seja o mais rápido em adivinhar e ganhe mais pontos para ganhar!",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "skidrowreloaded.com",
+      "url": "https://www.skidrowreloaded.com/",
+      "category": "jogos",
+      "description": "Site para pegar jogos",
+      "tags": [
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Slow Roads",
+      "url": "https://slowroads.io/",
+      "category": "jogos",
+      "description": "Jogo relaxante de direção infinita em estradas geradas proceduralmente direto no navegador, ideal para dirigir sem compromisso.",
       "tags": [
         "geral",
         "jogos",
@@ -1258,6 +1276,28 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "switch2homebrew.com",
+      "url": "https://switch2homebrew.com/",
+      "category": "jogos",
+      "description": "Biblioteca e catálogo interativo de homebrews, emuladores, ports de jogos, ferramentas e utilitários para Nintendo Switch 2, com status de desenvolvimento e notas de testes em hardware.",
+      "tags": [
+        "emulador",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "switchroms.vip",
+      "url": "https://switchroms.vip/",
+      "category": "jogos",
+      "description": "Portal e catálogo de downloads de ROMs para Nintendo Switch nos formatos NSP e XCI, incluindo atualizações (updates) e DLCs para emulação e consoles.",
+      "tags": [
+        "design",
+        "jogos"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "TagPro Capture the Flag",
       "url": "https://tagpro.koalabeast.com/",
       "category": "jogos",
@@ -1302,6 +1342,18 @@
       "tags": [
         "jogos",
         "video"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Thingdle",
+      "url": "https://thingdle.app/en/thingdle?utm_source=listdle",
+      "category": "jogos",
+      "description": "Jogo diário de adivinhação no navegador onde você descobre o objeto secreto do dia em até seis tentativas usando dicas de atributos.",
+      "tags": [
+        "geral",
+        "jogos",
+        "web"
       ],
       "added_at": "2026-12-22"
     },
@@ -1406,6 +1458,16 @@
         "geral",
         "jogos",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=st_pZHmmHxY",
+      "category": "jogos",
+      "description": "Jogo ou recurso relacionado a jogos disponível em youtube.com.",
+      "tags": [
+        "jogos"
       ],
       "added_at": "2026-12-22"
     },

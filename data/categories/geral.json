@@ -3,6 +3,80 @@
   "name": "Geral",
   "items": [
     {
+      "title": "3d.cs.money",
+      "url": "https://3d.cs.money/",
+      "category": "geral",
+      "description": "Visualizador de skins do cs2 + stickers",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "aggie.io",
+      "url": "https://aggie.io/",
+      "category": "geral",
+      "description": "Draw together, desenhar junto online",
+      "tags": [
+        "geral",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "alternativeto.net",
+      "url": "https://alternativeto.net/",
+      "category": "geral",
+      "description": "Encontre sites similares alternativos do serviço que você já usa",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "animagraffs.com",
+      "url": "https://animagraffs.com/",
+      "category": "geral",
+      "description": "Grafico de como as coisas funcionam",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "archive.org",
+      "url": "https://archive.org/web/",
+      "category": "geral",
+      "description": "Biblioteca digital da Internet",
+      "tags": [
+        "desenvolvimento",
+        "geral",
+        "linux"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "aternos.org",
+      "url": "https://aternos.org/:pt-BR/",
+      "category": "geral",
+      "description": "Servidor gratuito de minecraft, remoto, gratuito",
+      "tags": [
+        "design",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "autentique.com.br",
+      "url": "https://www.autentique.com.br/",
+      "category": "geral",
+      "description": "Assinatura de documentos",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Back Of Your Hand",
       "url": "https://backofyourhand.com/",
       "category": "geral",
@@ -14,23 +88,77 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "confira O projeto Crowdin",
-      "url": "https://crowdin.com/project/ludusavi",
+      "title": "buildcores.com",
+      "url": "https://buildcores.com/",
       "category": "geral",
-      "description": "Ajude-nos a traduzir Ludusavi e trazê-lo para o mundo!",
+      "description": "Site para montagem de PC em 3D",
       "tags": [
-        "ferramentas-e-utilidades",
+        "design",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "buildcores.com",
+      "url": "https://www.buildcores.com/",
+      "category": "geral",
+      "description": "Site de montagem de PC em 3D",
+      "tags": [
+        "design",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "clubehd.com",
+      "url": "https://www.clubehd.com/",
+      "category": "geral",
+      "description": "Séries, Animes e Filmes.",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "crashatlas.com",
+      "url": "https://crashatlas.com/",
+      "category": "geral",
+      "description": "Mostra todos os acidentes aéreos que já aocnteceram.",
+      "tags": [
+        "geral",
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "cro-sp.implanta.net.br",
+      "url": "https://cro-sp.implanta.net.br/servicosonline/",
+      "category": "geral",
+      "description": "Conecte-se",
+      "tags": [
         "geral",
         "web"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "CS.RIN.RU - Fórum",
-      "url": "https://cs.rin.ru/forum/",
+      "title": "CSGO Exchange",
+      "url": "https://csgo.exchange/",
       "category": "geral",
-      "description": "Recurso online: CS.RIN.RU - Fórum (cs.rin.ru).",
+      "description": "Banco de dados de itens e calculadora de valor de inventário e floats de skins de Counter-Strike (CS2/CS:GO).",
       "tags": [
+        "desenvolvimento",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "DeviceTests",
+      "url": "https://devicetests.com/",
+      "category": "geral",
+      "description": "Conjunto de testes online no navegador para verificar microfone, webcam, teclado, mouse, gamepad e tela.",
+      "tags": [
+        "desenvolvimento",
         "geral",
         "web"
       ],
@@ -44,6 +172,26 @@
       "tags": [
         "geral",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "diskanalyzer.com",
+      "url": "https://diskanalyzer.com/",
+      "category": "geral",
+      "description": "Liberacao de espaco",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "earth.nullschool.net",
+      "url": "http://earth.nullschool.net/",
+      "category": "geral",
+      "description": "Mapa global de vento, temperatura etc.",
+      "tags": [
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
@@ -71,10 +219,20 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Explore live radio by rotating the globe – Radio Garden",
-      "url": "https://radio.garden/visit/mogi-das-cruzes-sp/KXtGCGHA",
+      "title": "escapefromtarkov.fandom.com",
+      "url": "https://escapefromtarkov.fandom.com/wiki/Loot",
       "category": "geral",
-      "description": "Explore a rádio ao vivo girando o globo.",
+      "description": "Wiki de saque do E.F.T.",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "excalidraw.com",
+      "url": "https://excalidraw.com/",
+      "category": "geral",
+      "description": "Desenho compartilhado ao vivo, salvo por dados do navegador",
       "tags": [
         "geral",
         "web"
@@ -105,176 +263,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "http://earth.nullschool.net/",
-      "url": "http://earth.nullschool.net/",
-      "category": "geral",
-      "description": "Mapa global de vento, temperatura etc.",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "http://thetruesize.com/",
-      "url": "http://thetruesize.com/",
-      "category": "geral",
-      "description": "True to scale de países e continentes",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "http://www.tcocd.de/index.shtml",
-      "url": "http://www.tcocd.de/index.shtml",
-      "category": "geral",
-      "description": "Colecao de dispositivos antigos",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://3d.cs.money/",
-      "url": "https://3d.cs.money/",
-      "category": "geral",
-      "description": "Visualizador de skins do cs2 + stickers",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://aggie.io/",
-      "url": "https://aggie.io/",
-      "category": "geral",
-      "description": "Draw together, desenhar junto online",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://alternativeto.net/",
-      "url": "https://alternativeto.net/",
-      "category": "geral",
-      "description": "Encontre sites similares alternativos do serviço que você já usa",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://animagraffs.com/",
-      "url": "https://animagraffs.com/",
-      "category": "geral",
-      "description": "Grafico de como as coisas funcionam",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://archive.org/web/",
-      "url": "https://archive.org/web/",
-      "category": "geral",
-      "description": "Biblioteca digital da Internet",
-      "tags": [
-        "desenvolvimento",
-        "geral",
-        "linux"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://aternos.org/:pt-BR/",
-      "url": "https://aternos.org/:pt-BR/",
-      "category": "geral",
-      "description": "Servidor gratuito de minecraft, remoto, gratuito",
-      "tags": [
-        "design",
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://buildcores.com/",
-      "url": "https://buildcores.com/",
-      "category": "geral",
-      "description": "Site para montagem de PC em 3D",
-      "tags": [
-        "design",
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://crashatlas.com/",
-      "url": "https://crashatlas.com/",
-      "category": "geral",
-      "description": "Mostra todos os acidentes aéreos que já aocnteceram.",
-      "tags": [
-        "geral",
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://cro-sp.implanta.net.br/servicosonline/",
-      "url": "https://cro-sp.implanta.net.br/servicosonline/",
-      "category": "geral",
-      "description": "Conecte-se",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://devicetests.com/",
-      "url": "https://devicetests.com/",
-      "category": "geral",
-      "description": "Testemunhas genéricas",
-      "tags": [
-        "desenvolvimento",
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://diskanalyzer.com/",
-      "url": "https://diskanalyzer.com/",
-      "category": "geral",
-      "description": "Liberacao de espaco",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://escapefromtarkov.fandom.com/wiki/Loot",
-      "url": "https://escapefromtarkov.fandom.com/wiki/Loot",
-      "category": "geral",
-      "description": "Wiki de saque do E.F.T.",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://excalidraw.com/",
-      "url": "https://excalidraw.com/",
-      "category": "geral",
-      "description": "Desenho compartilhado ao vivo, salvo por dados do navegador",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://fmhy.net/",
+      "title": "fmhy.net",
       "url": "https://fmhy.net/",
       "category": "geral",
       "description": "Um Megathread",
@@ -284,7 +273,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://fonts.google.com/",
+      "title": "fonts.google.com",
       "url": "https://fonts.google.com/",
       "category": "geral",
       "description": "Pesquisa de fontes",
@@ -295,309 +284,12 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://haveibeenpwned.com/",
+      "title": "haveibeenpwned.com",
       "url": "https://haveibeenpwned.com/",
       "category": "geral",
       "description": "Verificador de leak/data breach de informacao pessoal",
       "tags": [
         "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://justdeleteme.xyz/",
-      "url": "https://justdeleteme.xyz/",
-      "category": "geral",
-      "description": "Delete a sua conta de serviços da internet dificeis",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://libraryofbabel.info/",
-      "url": "https://libraryofbabel.info/",
-      "category": "geral",
-      "description": "Simulador de Biblioteca Babel",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://line-of-action.com/",
-      "url": "https://line-of-action.com/",
-      "category": "geral",
-      "description": "Site para fazer speed sketch",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://logic.ly/",
-      "url": "https://logic.ly/",
-      "category": "geral",
-      "description": "Simulador de circuito logico",
-      "tags": [
-        "design",
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://monkeytype.com/",
-      "url": "https://monkeytype.com/",
-      "category": "geral",
-      "description": "Prática de digitação",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://mschf.com/",
-      "url": "https://mschf.com/",
-      "category": "geral",
-      "description": "Site dos produtos MSCHF",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://mynoise.net/",
-      "url": "https://mynoise.net/",
-      "category": "geral",
-      "description": "Gerador de white noise",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://neal.fun/",
-      "url": "https://neal.fun/",
-      "category": "geral",
-      "description": "Colecao de sites divertidos",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://plutonium.pw/",
-      "url": "https://plutonium.pw/",
-      "category": "geral",
-      "description": "Servidor dedicado Call of Duty",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://pricempire.com/",
-      "url": "https://pricempire.com/",
-      "category": "geral",
-      "description": "Preços de skins CS2",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://pt.savefrom.net/116/",
-      "url": "https://pt.savefrom.net/116/",
-      "category": "geral",
-      "description": "Youtube downloader (site nao funciona?)",
-      "tags": [
-        "ferramentas-e-utilidades",
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://radio.garden",
-      "url": "https://radio.garden",
-      "category": "geral",
-      "description": "Radios ao redor do mundo",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://scholar.google.com.br/schhp?hl=pt-BR&as_sdt=0,5",
-      "url": "https://scholar.google.com.br/schhp?hl=pt-BR&as_sdt=0,5",
-      "category": "geral",
-      "description": "Artefatos científicos genéricos",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://sci-hub.se/",
-      "url": "https://sci-hub.se/",
-      "category": "geral",
-      "description": "Projeto de todos artigos cientificos pagos",
-      "tags": [
-        "geral",
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://tarkov.help/en/",
-      "url": "https://tarkov.help/en/",
-      "category": "geral",
-      "description": "Missões, mapas, chaves, saídas do E.F.T.",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://thispersondoesnotexist.com/",
-      "url": "https://thispersondoesnotexist.com/",
-      "category": "geral",
-      "description": "Gerador de imagens de pessoas que \"nao existem\"",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://tosdr.org/en",
-      "url": "https://tosdr.org/en",
-      "category": "geral",
-      "description": "Resumos de termos de serviço",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://wallhaven.cc/",
-      "url": "https://wallhaven.cc/",
-      "category": "geral",
-      "description": "Site de fundos, papéis de parede",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.autentique.com.br/",
-      "url": "https://www.autentique.com.br/",
-      "category": "geral",
-      "description": "Assinatura de documentos",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.buildcores.com/",
-      "url": "https://www.buildcores.com/",
-      "category": "geral",
-      "description": "Site de montagem de PC em 3D",
-      "tags": [
-        "design",
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.clubehd.com/",
-      "url": "https://www.clubehd.com/",
-      "category": "geral",
-      "description": "Séries, Animes e Filmes.",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.keybr.com/",
-      "url": "https://www.keybr.com/",
-      "category": "geral",
-      "description": "Prática de digitação",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.namecheap.com",
-      "url": "https://www.namecheap.com",
-      "category": "geral",
-      "description": "Compra de domínios de site",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.nandomp4.com/letras",
-      "url": "https://www.nandomp4.com/letras",
-      "category": "geral",
-      "description": "Gerador de letras recortadas",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.periodicos.capes.gov.br/",
-      "url": "https://www.periodicos.capes.gov.br/",
-      "category": "geral",
-      "description": "Pesquisa  de palavras chaves para pesquisa de artigos cientificos",
-      "tags": [
-        "design",
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.programapads.com.br/parceiros",
-      "url": "https://www.programapads.com.br/parceiros",
-      "category": "geral",
-      "description": "Preparar programas acadêmicos",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.supercalendario.com.br/2025",
-      "url": "https://www.supercalendario.com.br/2025",
-      "category": "geral",
-      "description": "Calendário",
-      "tags": [
-        "geral",
-        "produtividade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.worldmonitor.app/",
-      "url": "https://www.worldmonitor.app/",
-      "category": "geral",
-      "description": "Painel de inteligência",
-      "tags": [
-        "geral"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://yandex.com/",
-      "url": "https://yandex.com/",
-      "category": "geral",
-      "description": "Pesquisa de imagens",
-      "tags": [
-        "geral",
-        "linux"
       ],
       "added_at": "2026-12-22"
     },
@@ -625,13 +317,53 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "logo, Neon Genesis Evangelion, Nerv, simple background, company, minimalism, black background, stars, centered, English,",
-      "url": "https://wallhaven.cc/w/k83xvq",
+      "title": "justdeleteme.xyz",
+      "url": "https://justdeleteme.xyz/",
       "category": "geral",
-      "description": "logotipo, Neon Genesis Evangelion, Nerv, fundo simples, empresa, minimalismo, fundo preto, estrelas, centralizado, inglês, texto | Papel de parede 3840x2160",
+      "description": "Delete a sua conta de serviços da internet dificeis",
       "tags": [
-        "geral",
-        "web"
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "keybr.com",
+      "url": "https://www.keybr.com/",
+      "category": "geral",
+      "description": "Prática de digitação",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "libraryofbabel.info",
+      "url": "https://libraryofbabel.info/",
+      "category": "geral",
+      "description": "Simulador de Biblioteca Babel",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "line-of-action.com",
+      "url": "https://line-of-action.com/",
+      "category": "geral",
+      "description": "Site para fazer speed sketch",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "logic.ly",
+      "url": "https://logic.ly/",
+      "category": "geral",
+      "description": "Simulador de circuito logico",
+      "tags": [
+        "design",
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
@@ -639,7 +371,7 @@
       "title": "LoLdle",
       "url": "https://loldle.net/",
       "category": "geral",
-      "description": "Adivinhe diariamente os campeões de League Of Legends com pistas, citações aleatórias, emojis, ícones de feitiços, ...",
+      "description": "Adivinhe diariamente os campeões de League Of Legends com pistas, citações aleatórias, emojis, ícones de.",
       "tags": [
         "geral",
         "web"
@@ -658,6 +390,26 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "monkeytype.com",
+      "url": "https://monkeytype.com/",
+      "category": "geral",
+      "description": "Prática de digitação",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "mschf.com",
+      "url": "https://mschf.com/",
+      "category": "geral",
+      "description": "Site dos produtos MSCHF",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "MURDLE: Daily mystery puzzles by G. T. Karber",
       "url": "https://murdle.com/index.html",
       "category": "geral",
@@ -665,6 +417,46 @@
       "tags": [
         "geral",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "mynoise.net",
+      "url": "https://mynoise.net/",
+      "category": "geral",
+      "description": "Gerador de white noise",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "namecheap.com",
+      "url": "https://www.namecheap.com",
+      "category": "geral",
+      "description": "Compra de domínios de site",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "nandomp4.com",
+      "url": "https://www.nandomp4.com/letras",
+      "category": "geral",
+      "description": "Gerador de letras recortadas",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "neal.fun",
+      "url": "https://neal.fun/",
+      "category": "geral",
+      "description": "Colecao de sites divertidos",
+      "tags": [
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
@@ -691,21 +483,21 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "PKG TRADUÇÕES",
-      "url": "https://pkgtraducoes.com.br/",
+      "title": "periodicos.capes.gov.br",
+      "url": "https://www.periodicos.capes.gov.br/",
       "category": "geral",
-      "description": "Recurso online: PKG TRADUÇÕES (pkgtraducoes.com.br).",
+      "description": "Pesquisa  de palavras chaves para pesquisa de artigos cientificos",
       "tags": [
-        "geral",
-        "web"
+        "design",
+        "geral"
       ],
       "added_at": "2026-12-22"
     },
     {
-      "title": "Play thingdle: One riddle, two hints, six tries.",
-      "url": "https://thingdle.app/en/thingdle?utm_source=listdle",
+      "title": "PKG TRADUÇÕES",
+      "url": "https://pkgtraducoes.com.br/",
       "category": "geral",
-      "description": "Leia o enigma de hoje e adivinhe o objeto do dia a dia usando feedback por atributo. Um enigma, duas dicas, seis tentativas. Novo todas as manhãs. Gratuito, sem inscrição.",
+      "description": "Recurso online: PKG TRADUÇÕES (pkgtraducoes.com.br).",
       "tags": [
         "geral",
         "web"
@@ -737,6 +529,16 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "plutonium.pw",
+      "url": "https://plutonium.pw/",
+      "category": "geral",
+      "description": "Servidor dedicado Call of Duty",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "Pokelike: Pokemon Roguelike",
       "url": "https://pokelike.xyz/",
       "category": "geral",
@@ -748,10 +550,41 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Reddit",
-      "url": "https://www.reddit.com/r/ARVIO/",
+      "title": "pricempire.com",
+      "url": "https://pricempire.com/",
       "category": "geral",
-      "description": "Recurso online disponível em reddit.com.",
+      "description": "Preços de skins CS2",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "programapads.com.br",
+      "url": "https://www.programapads.com.br/parceiros",
+      "category": "geral",
+      "description": "Preparar programas acadêmicos",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "pt.savefrom.net",
+      "url": "https://pt.savefrom.net/116/",
+      "category": "geral",
+      "description": "Youtube downloader (site nao funciona?)",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Radio Garden",
+      "url": "https://radio.garden/visit/mogi-das-cruzes-sp/KXtGCGHA",
+      "category": "geral",
+      "description": "Explore estações de rádio ao vivo do mundo inteiro girando um globo 3D interativo direto no navegador.",
       "tags": [
         "geral",
         "web"
@@ -759,10 +592,20 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Sandboxels - Experiment with Pixels",
-      "url": "https://sandboxels.r74n.com/",
+      "title": "radio.garden",
+      "url": "https://radio.garden",
       "category": "geral",
-      "description": "Relaxe ou experimente mais de 500 materiais neste simulador de queda de areia, apresentando calor, reações químicas, densidade, queima e explosões.",
+      "description": "Radios ao redor do mundo",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Reddit",
+      "url": "https://www.reddit.com/r/ARVIO/",
+      "category": "geral",
+      "description": "Recurso online disponível em reddit.com.",
       "tags": [
         "geral",
         "web"
@@ -781,6 +624,27 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "scholar.google.com.br",
+      "url": "https://scholar.google.com.br/schhp?hl=pt-BR&as_sdt=0,5",
+      "category": "geral",
+      "description": "Artefatos científicos genéricos",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "sci-hub.se",
+      "url": "https://sci-hub.se/",
+      "category": "geral",
+      "description": "Projeto de todos artigos cientificos pagos",
+      "tags": [
+        "geral",
+        "produtividade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "SimHub",
       "url": "https://www.simhubdash.com/",
       "category": "geral",
@@ -793,10 +657,93 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "SuperCalendário",
+      "url": "https://www.supercalendario.com.br/2025",
+      "category": "geral",
+      "description": "Calendário online gratuito com feriados nacionais do Brasil, fases da lua e planejamento anual.",
+      "tags": [
+        "geral",
+        "produtividade",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "tarkov.help",
+      "url": "https://tarkov.help/en/",
+      "category": "geral",
+      "description": "Missões, mapas, chaves, saídas do E.F.T.",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "tcocd.de",
+      "url": "http://www.tcocd.de/index.shtml",
+      "category": "geral",
+      "description": "Colecao de dispositivos antigos",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "thetruesize.com",
+      "url": "http://thetruesize.com/",
+      "category": "geral",
+      "description": "True to scale de países e continentes",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "thispersondoesnotexist.com",
+      "url": "https://thispersondoesnotexist.com/",
+      "category": "geral",
+      "description": "Gerador de imagens de pessoas que \"nao existem\"",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "tosdr.org",
+      "url": "https://tosdr.org/en",
+      "category": "geral",
+      "description": "Resumos de termos de serviço",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
       "title": "VuePress",
       "url": "https://vuepress.vuejs.org/",
       "category": "geral",
       "description": "Gerador de sites estáticos com tecnologia Vue",
+      "tags": [
+        "geral",
+        "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Wallhaven",
+      "url": "https://wallhaven.cc/",
+      "category": "geral",
+      "description": "Plataforma gratuita e comunidade com milhares de papéis de parede em alta resolução (Full HD, 4K e Ultrawide) para desktop.",
+      "tags": [
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Wallhaven (Wallpaper 4K Evangelion)",
+      "url": "https://wallhaven.cc/w/k83xvq",
+      "category": "geral",
+      "description": "Plataforma gratuita com milhares de papéis de parede em alta resolução (Full HD, 4K e Ultrawide) — link direto para wallpaper 4K minimalista.",
       "tags": [
         "geral",
         "web"
@@ -815,13 +762,35 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "Word Coach – Build a Better Vocabulary in Minutes a Day.",
+      "title": "Wolfram|Alpha",
+      "url": "https://www.wolframalpha.com/",
+      "category": "geral",
+      "description": "Motor de conhecimento computacional que resolve equações matemáticas, gráficos, estatísticas e perguntas técnicas passo a passo.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "geral"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Word Coach",
       "url": "https://www.wordscoach.com/",
       "category": "geral",
-      "description": "Word Coach é o seu treinador de vocabulário inteligente - aprenda novas palavras em inglês diariamente com questionários, significados, exemplos e pronúncia.",
+      "description": "Treinador diário de vocabulário em inglês no navegador com perguntas rápidas, definições e exemplos práticos.",
       "tags": [
         "geral",
         "web"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "yandex.com",
+      "url": "https://yandex.com/",
+      "category": "geral",
+      "description": "Pesquisa de imagens",
+      "tags": [
+        "geral",
+        "linux"
       ],
       "added_at": "2026-12-22"
     },
@@ -830,17 +799,6 @@
       "url": "https://ynoproject.net/",
       "category": "geral",
       "description": "Jogue fangames multijogador de Yume Nikki e Yume Nikki de graça! Sem anúncios e sem necessidade de registro.",
-      "tags": [
-        "geral",
-        "web"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": " s l o w  r o a d s",
-      "url": "https://slowroads.io/",
-      "category": "geral",
-      "description": "Condução zen sem fim",
       "tags": [
         "geral",
         "web"

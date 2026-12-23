@@ -3,10 +3,10 @@
   "name": "Segurança e Privacidade",
   "items": [
     {
-      "title": "GitHub - ActivityWatch/activitywatch: The best free and open-source automated time tracker. Cross-platform, extensible, ",
+      "title": "ActivityWatch/activitywatch",
       "url": "https://github.com/ActivityWatch/activitywatch",
       "category": "seguranca-e-privacidade",
-      "description": "O melhor rastreador de tempo automatizado gratuito e de código aberto. Multiplataforma, extensível e com foco na privacidade. - ActivityWatch/atividadewatch",
+      "description": "O melhor rastreador de tempo automatizado gratuito e de código aberto. Multiplataforma, extensível e com foco na privacidade.",
       "tags": [
         "desenvolvimento",
         "github",
@@ -17,7 +17,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "GitHub - AdguardTeam/AdGuardHome: Network-wide ads & trackers blocking DNS server · GitHub",
+      "title": "AdguardTeam/AdGuardHome",
       "url": "https://github.com/AdguardTeam/AdGuardHome",
       "category": "seguranca-e-privacidade",
       "description": "Anúncios e rastreadores em toda a rede bloqueando o servidor DNS. Contribua para o desenvolvimento do AdguardTeam/AdGuardHome criando uma conta no GitHub.",
@@ -30,10 +30,10 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "GitHub - gorhill/uBlock: uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. · GitHub",
+      "title": "gorhill/uBlock",
       "url": "https://github.com/gorhill/uBlock",
       "category": "seguranca-e-privacidade",
-      "description": "uBlock Origin – Um bloqueador eficiente para Chromium e Firefox. Rápido e enxuto. - gorhill/uBlock",
+      "description": "uBlock Origin – Um bloqueador eficiente para Chromium e Firefox. Rápido e enxuto.",
       "tags": [
         "desenvolvimento",
         "extensao",
@@ -44,7 +44,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "GitHub - HDInnovations/UNIT3D: UNIT3D is a private torrent tracker built using Laravel, Livewire and AlpineJS. · GitHub",
+      "title": "HDInnovations/UNIT3D",
       "url": "https://github.com/HDInnovations/UNIT3D",
       "category": "seguranca-e-privacidade",
       "description": "UNIT3D é um rastreador de torrent privado construído usando Laravel, Livewire e AlpineJS. - HDInovações/UNIT3D",
@@ -52,48 +52,6 @@
         "desenvolvimento",
         "github",
         "privacidade",
-        "seguranca-e-privacidade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "GitHub - KuroLabs/stegcloak: Hide secrets with invisible characters in plain text securely using passwords 🧙🏻‍♂️⭐ · GitH",
-      "url": "https://github.com/KuroLabs/stegcloak",
-      "category": "seguranca-e-privacidade",
-      "description": "Oculte segredos com caracteres invisíveis em texto simples com segurança usando senhas 🧙🏻‍♂️⭐ - KuroLabs/stegcloak",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "seguranca",
-        "seguranca-e-privacidade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "GitHub - NationalSecurityAgency/ghidra: Ghidra is a software reverse engineering (SRE) framework · GitHub",
-      "url": "https://github.com/NationalSecurityAgency/ghidra",
-      "category": "seguranca-e-privacidade",
-      "description": "Ghidra é uma estrutura de engenharia reversa de software (SRE) - NationalSecurityAgency/ghidra",
-      "tags": [
-        "desenvolvimento",
-        "github",
-        "seguranca",
-        "seguranca-e-privacidade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "GitHub - pterodactyl/panel: Pterodactyl® is a free, open-source game server management panel built with PHP, React, and ",
-      "url": "https://github.com/pterodactyl/panel",
-      "category": "seguranca-e-privacidade",
-      "description": "Pterodactyl® é um painel de gerenciamento de servidor de jogos gratuito e de código aberto desenvolvido com PHP, React e Go. Projetado com a segurança em mente, o Pterodactyl executa todos os servidores de jogos em contêineres Docker isolados, expondo uma interface de usuário bonita e intuitiva...",
-      "tags": [
-        "desenvolvimento",
-        "design",
-        "github",
-        "jogos",
-        "open-source",
-        "seguranca",
         "seguranca-e-privacidade"
       ],
       "added_at": "2026-12-22"
@@ -113,19 +71,7 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://opentrackers.org/",
-      "url": "https://opentrackers.org/",
-      "category": "seguranca-e-privacidade",
-      "description": "Site que verifica se tem inscrição aberta nos Trackers privados",
-      "tags": [
-        "geral",
-        "privacidade",
-        "seguranca-e-privacidade"
-      ],
-      "added_at": "2026-12-22"
-    },
-    {
-      "title": "https://www.hybrid-analysis.com/",
+      "title": "hybrid-analysis.com",
       "url": "https://www.hybrid-analysis.com/",
       "category": "seguranca-e-privacidade",
       "description": "Serviço gratuito de análise automatizada de malware e sandbox dinâmica mantido pela CrowdStrike Falcon Sandbox, permitindo submissão de arquivos e URLs para detecção avançada de ameaças.",
@@ -138,12 +84,54 @@
       "added_at": "2026-12-22"
     },
     {
-      "title": "https://www.virustotal.com/gui/home/upload",
-      "url": "https://www.virustotal.com/gui/home/upload",
+      "title": "KuroLabs/stegcloak",
+      "url": "https://github.com/KuroLabs/stegcloak",
       "category": "seguranca-e-privacidade",
-      "description": "Verificação de vírus virtual",
+      "description": "Oculte segredos com caracteres invisíveis em texto simples com segurança usando senhas 🧙🏻‍♂️⭐",
       "tags": [
+        "desenvolvimento",
+        "github",
+        "seguranca",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "NationalSecurityAgency/ghidra",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "category": "seguranca-e-privacidade",
+      "description": "Ghidra é uma estrutura de engenharia reversa de software (SRE)",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "seguranca",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "opentrackers.org",
+      "url": "https://opentrackers.org/",
+      "category": "seguranca-e-privacidade",
+      "description": "Site que verifica se tem inscrição aberta nos Trackers privados",
+      "tags": [
+        "geral",
+        "privacidade",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "pterodactyl/panel",
+      "url": "https://github.com/pterodactyl/panel",
+      "category": "seguranca-e-privacidade",
+      "description": "Pterodactyl® é um painel de gerenciamento de servidor de jogos gratuito e de código aberto desenvolvido com PHP, React e Go.",
+      "tags": [
+        "desenvolvimento",
         "design",
+        "github",
+        "jogos",
+        "open-source",
         "seguranca",
         "seguranca-e-privacidade"
       ],
@@ -158,6 +146,31 @@
         "privacidade",
         "seguranca",
         "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "virustotal.com",
+      "url": "https://www.virustotal.com/gui/home/upload",
+      "category": "seguranca-e-privacidade",
+      "description": "Verificação de vírus virtual",
+      "tags": [
+        "design",
+        "seguranca",
+        "seguranca-e-privacidade"
+      ],
+      "added_at": "2026-12-22"
+    },
+    {
+      "title": "Winaero Tweaker",
+      "url": "https://winaerotweaker.com/",
+      "category": "seguranca-e-privacidade",
+      "description": "Utilitário gratuito completo para personalizar ajustes avançados, interface, menus e privacidade no Windows 10 e 11.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "privacidade",
+        "seguranca-e-privacidade",
+        "windows"
       ],
       "added_at": "2026-12-22"
     }
