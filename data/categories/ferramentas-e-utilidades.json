@@ -172,6 +172,23 @@
       "added_at": "2026-12-31"
     },
     {
+      "title": "Plugged",
+      "url": "https://github.com/TriptoAfsin/plugged",
+      "category": "ferramentas-e-utilidades",
+      "description": "Inspetor de hardware nativo e rápido em Rust + GPUI que mostra tudo o que está conectado ao PC (USB, PCIe, NVMe, RAM, Bluetooth, monitores e rede) e identifica gargalos ou links abaixo da velocidade máxima.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "github",
+        "hardware",
+        "diagnostico",
+        "usb",
+        "pcie",
+        "rust",
+        "windows"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "RETROBAT",
       "url": "https://www.retrobat.org/",
       "category": "ferramentas-e-utilidades",
