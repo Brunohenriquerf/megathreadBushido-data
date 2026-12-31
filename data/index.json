@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-31",
   "total_categories": 9,
-  "total_items": 660,
+  "total_items": 661,
   "categories": [
     {
       "category": "desenvolvimento",
       "name": "Desenvolvimento",
       "file": "data/categories/desenvolvimento.json",
-      "count": 230
+      "count": 231
     },
     {
       "category": "ferramentas-e-utilidades",
