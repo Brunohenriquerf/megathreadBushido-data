@@ -50,6 +50,22 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "BookOrbit",
+      "url": "https://github.com/bookorbit/bookorbit",
+      "category": "midia-e-streaming",
+      "description": "Biblioteca digital e leitor self-hosted open-source para e-books (EPUB, PDF, MOBI), quadrinhos (CBZ/CBR) e audiolivros, com sincronização de progresso entre dispositivos e envio para Kindle.",
+      "tags": [
+        "midia-e-streaming",
+        "github",
+        "livros",
+        "ebooks",
+        "audiolivros",
+        "self-hosted",
+        "docker"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "cloud.google.com",
       "url": "https://cloud.google.com/vision",
       "category": "midia-e-streaming",
@@ -211,6 +227,21 @@
         "midia-e-streaming"
       ],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "Spotifast",
+      "url": "https://github.com/crmne/spotifast",
+      "category": "midia-e-streaming",
+      "description": "Cliente desktop nativo, ultraleve e rápido para Spotify escrito em Rust, com suporte à biblioteca completa, reprodução local e Spotify Connect no Windows, Linux e macOS.",
+      "tags": [
+        "midia-e-streaming",
+        "github",
+        "spotify",
+        "musica",
+        "rust",
+        "open-source"
+      ],
+      "added_at": "2026-12-31"
     },
     {
       "title": "squoosh.app",

@@ -3,6 +3,21 @@
   "name": "Ferramentas e Utilidades",
   "items": [
     {
+      "title": "Bulk Crap Uninstaller (BCUninstaller)",
+      "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller",
+      "category": "ferramentas-e-utilidades",
+      "description": "Desinstalador gratuito e open-source para Windows especializado em remover programas em lote, eliminar bloatware e limpar sobras de arquivos e chaves de registro automaticamente.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "github",
+        "windows",
+        "desinstalador",
+        "limpeza",
+        "debloat"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "Chocolatey",
       "url": "https://chocolatey.org/",
       "category": "ferramentas-e-utilidades",
@@ -14,6 +29,21 @@
         "windows"
       ],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "Chris Titus Tech's WinUtil",
+      "url": "https://github.com/ChrisTitusTech/winutil",
+      "category": "ferramentas-e-utilidades",
+      "description": "Utilitário em PowerShell para Windows que automatiza a instalação de programas, remoção de bloatware, ajustes de privacidade, otimizações de desempenho e correções do sistema.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "github",
+        "windows",
+        "otimizacao",
+        "powershell",
+        "debloat"
+      ],
+      "added_at": "2026-12-31"
     },
     {
       "title": "cobalt",
@@ -61,6 +91,21 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "FluentCleaner",
+      "url": "https://github.com/builtbybel/FluentCleaner",
+      "category": "ferramentas-e-utilidades",
+      "description": "Alternativa moderna e open-source ao CCleaner para Windows 10/11 construída em WinUI 3, com mais de 4.000 regras abertas de limpeza e visualização completa antes de apagar qualquer arquivo.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "github",
+        "windows",
+        "limpeza",
+        "winui3",
+        "open-source"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "HWMonitor (CPUID)",
       "url": "https://www.cpuid.com/softwares/hwmonitor.html",
       "category": "ferramentas-e-utilidades",
@@ -94,6 +139,37 @@
         "web"
       ],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "Mole",
+      "url": "https://github.com/tw93/Mole",
+      "category": "ferramentas-e-utilidades",
+      "description": "Limpador e otimizador open-source para macOS e Windows com CLI rápida e app nativo para remover arquivos inúteis, caches, aplicativos e liberar espaço em disco.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "github",
+        "limpeza",
+        "otimizacao",
+        "windows",
+        "macos",
+        "cli"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
+      "title": "Optimizer (hellzerg)",
+      "url": "https://github.com/hellzerg/optimizer",
+      "category": "ferramentas-e-utilidades",
+      "description": "Ferramenta avançada de otimização e privacidade para Windows que permite desativar telemetria, limpar arquivos desnecessários, gerenciar inicialização, editar hosts e aplicar ajustes no registro.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "github",
+        "windows",
+        "otimizacao",
+        "privacidade",
+        "tweaks"
+      ],
+      "added_at": "2026-12-31"
     },
     {
       "title": "RETROBAT",

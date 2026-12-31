@@ -45,6 +45,23 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Skykeep",
+      "url": "https://github.com/YashwanthKamireddi/Skykeep",
+      "category": "produtividade",
+      "description": "Suite open-source nativa em Rust que leva o ecossistema iCloud (Apple Notes, Lembretes, Calendário, Contatos, iCloud Drive e Fotos) com funcionamento offline-first para Windows, Linux e Android.",
+      "tags": [
+        "produtividade",
+        "github",
+        "icloud",
+        "apple",
+        "rust",
+        "windows",
+        "linux",
+        "android"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "TinyWow",
       "url": "https://tinywow.com/",
       "category": "produtividade",

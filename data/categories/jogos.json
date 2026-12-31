@@ -83,6 +83,22 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Bloodborne PC Launcher",
+      "url": "https://github.com/Supermedo/bloodborne_pc",
+      "category": "jogos",
+      "description": "Projeto para executar Bloodborne no Windows 10/11 com launcher em 13 idiomas, suporte a DLSS, FSR 3.1/4, FPS desbloqueado, mods e atualizações com um clique.",
+      "tags": [
+        "jogos",
+        "github",
+        "bloodborne",
+        "pc",
+        "mods",
+        "dlss",
+        "fsr"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "blueroms.ws",
       "url": "https://www.blueroms.ws/",
       "category": "jogos",
@@ -578,6 +594,36 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "God of War Collection PC (gowc-pc)",
+      "url": "https://github.com/Supermedo/gowc-pc",
+      "category": "jogos",
+      "description": "Port nativo para PC de God of War e God of War II (da versão de PS3) descompilado em C++ (requer cópia própria do jogo).",
+      "tags": [
+        "jogos",
+        "github",
+        "port-nativo",
+        "god-of-war",
+        "descompilacao",
+        "pc"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
+      "title": "GT4 Revisited",
+      "url": "https://github.com/matt-pulsipher/GT4-revisited",
+      "category": "jogos",
+      "description": "Reimplementação open-source em C++ da engine de Gran Turismo 4 baseada na engine do projeto GT3 Revisited (requer disco original do jogo).",
+      "tags": [
+        "jogos",
+        "github",
+        "gran-turismo",
+        "port-nativo",
+        "reimplementacao",
+        "pc"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "GuessThe.Game - Your daily video game guessing puzzle!",
       "url": "https://guessthe.game/",
       "category": "jogos",
@@ -1036,6 +1082,20 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Rat Scanner",
+      "url": "https://github.com/RatScanner/RatScanner",
+      "category": "jogos",
+      "description": "Ferramenta auxiliar open-source para Escape from Tarkov que escaneia itens na tela para exibir preços do Flea Market, demandas de missões e informações úteis em tempo real.",
+      "tags": [
+        "jogos",
+        "github",
+        "escape-from-tarkov",
+        "ferramenta",
+        "overlay"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "RECOMENDAÇÃO DE ROMS (FONTE)",
       "url": "https://fmhy.net/gaming#emulation-roms",
       "category": "jogos",
@@ -1113,6 +1173,21 @@
         "jogos"
       ],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "RyGT",
+      "url": "https://github.com/RyGT-Team/RyGT",
+      "category": "jogos",
+      "description": "Projeto open-source em C++ focado em viabilizar a execução de Gran Turismo Sport e Gran Turismo 7 no PC.",
+      "tags": [
+        "jogos",
+        "github",
+        "gran-turismo",
+        "pc",
+        "emulacao",
+        "corrida"
+      ],
+      "added_at": "2026-12-31"
     },
     {
       "title": "Sampledle - The Daily Sample Game",
@@ -1200,6 +1275,21 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "SpeedBreaker (NFS Most Wanted 2005 Native Port)",
+      "url": "https://github.com/SpeedBreakerProject/speedbreaker",
+      "category": "jogos",
+      "description": "Recompilação estática não oficial da versão de Xbox 360 de Need for Speed: Most Wanted (2005), trazendo port nativo com Vulkan/SDL3 para Windows, Linux, macOS, Steam Deck e Android (requer cópia original do jogo).",
+      "tags": [
+        "jogos",
+        "github",
+        "port-nativo",
+        "recompilacao",
+        "need-for-speed",
+        "vulkan"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "spellcheck.xyz",
       "url": "https://spellcheck.xyz/mode_select",
       "category": "jogos",
@@ -1274,6 +1364,22 @@
         "jogos"
       ],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "Stuttometer",
+      "url": "https://github.com/xdr0p/stuttometer",
+      "category": "jogos",
+      "description": "Utilitário de diagnóstico em tempo real para Windows baseado em ETW para identificar micro-stutters, problemas de frame pacing e falhas de áudio em jogos (incluindo DirectX 12).",
+      "tags": [
+        "jogos",
+        "github",
+        "benchmark",
+        "diagnostico",
+        "frame-pacing",
+        "stutter",
+        "windows"
+      ],
+      "added_at": "2026-12-31"
     },
     {
       "title": "switch2homebrew.com",
@@ -1392,6 +1498,21 @@
         "web"
       ],
       "added_at": "2026-12-22"
+    },
+    {
+      "title": "Uncharted: The Nathan Drake Collection PC",
+      "url": "https://github.com/Supermedo/uncharted_pc",
+      "category": "jogos",
+      "description": "Projeto de port nativo em C++ para rodar Uncharted: The Nathan Drake Collection no Windows.",
+      "tags": [
+        "jogos",
+        "github",
+        "port-nativo",
+        "uncharted",
+        "windows",
+        "pc"
+      ],
+      "added_at": "2026-12-31"
     },
     {
       "title": "Unlimited Tiles - Free Tiles Game",

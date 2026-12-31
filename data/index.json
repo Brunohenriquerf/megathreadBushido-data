@@ -1,19 +1,19 @@
 {
   "updated_at": "2026-12-31",
   "total_categories": 9,
-  "total_items": 661,
+  "total_items": 680,
   "categories": [
     {
       "category": "desenvolvimento",
       "name": "Desenvolvimento",
       "file": "data/categories/desenvolvimento.json",
-      "count": 231
+      "count": 232
     },
     {
       "category": "ferramentas-e-utilidades",
       "name": "Ferramentas e Utilidades",
       "file": "data/categories/ferramentas-e-utilidades.json",
-      "count": 14
+      "count": 19
     },
     {
       "category": "geral",
@@ -25,30 +25,30 @@
       "category": "inteligencia-artificial",
       "name": "Inteligência Artificial",
       "file": "data/categories/inteligencia-artificial.json",
-      "count": 153
+      "count": 155
     },
     {
       "category": "jogos",
       "name": "Jogos",
       "file": "data/categories/jogos.json",
-      "count": 129
+      "count": 137
     },
     {
       "category": "midia-e-streaming",
       "name": "Mídia e Streaming",
       "file": "data/categories/midia-e-streaming.json",
-      "count": 23
+      "count": 25
     },
     {
       "category": "produtividade",
       "name": "Produtividade",
       "file": "data/categories/produtividade.json",
-      "count": 6
+      "count": 7
     },
     {
-      "category": "saude-e-odontologia",
-      "name": "Saúde e Odontologia",
-      "file": "data/categories/saude-e-odontologia.json",
+      "category": "saude",
+      "name": "Saúde",
+      "file": "data/categories/saude.json",
       "count": 17
     },
     {

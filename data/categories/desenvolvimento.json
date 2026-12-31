@@ -1810,6 +1810,22 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "NVIDIA Streamline",
+      "url": "https://github.com/NVIDIA-RTX/Streamline",
+      "category": "desenvolvimento",
+      "description": "Framework open-source da NVIDIA que simplifica a integração de múltiplas tecnologias de super-resolução e renderização (como DLSS, FSR e XeSS) em motores gráficos e jogos.",
+      "tags": [
+        "desenvolvimento",
+        "github",
+        "nvidia",
+        "dlss",
+        "graficos",
+        "gamedev",
+        "sdk"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "openinterpreter/openinterpreter",
       "url": "https://github.com/openinterpreter/openinterpreter",
       "category": "desenvolvimento",
