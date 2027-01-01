@@ -1013,6 +1013,20 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "OpenPak",
+      "url": "https://openpak.org/",
+      "category": "jogos",
+      "description": "OpenPak é uma rede comunitária que permite conectar consoles Nintendo (Switch, Wii U, Wii, 3DS, DS), Xbox (Xbox, Xbox 360), PlayStation (PS3, PS4) e jogar títulos suportados como Mario Kart 8 Deluxe, Super Smash Bros. Ultimate, Super Mario Maker 2, Animal Crossing: New Horizons, Bayonetta 3, Minecraft Switch Edition e The Legend of Zelda: Breath of the Wild.",
+      "tags": [
+        "contas-compartilhadas",
+        "console",
+        "jogos-online",
+        "rede-comunitaria",
+        "acesso-gratis"
+      ],
+      "added_at": "2026-12-31"
+    },
+    {
       "title": "OpenTTD",
       "url": "http://www.openttd.org/",
       "category": "jogos",
