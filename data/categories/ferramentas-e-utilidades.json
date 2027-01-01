@@ -157,6 +157,22 @@
       "added_at": "2026-12-31"
     },
     {
+      "title": "MossDL",
+      "url": "https://github.com/alecvs3/MossDL",
+      "category": "ferramentas-e-utilidades",
+      "description": "Gerenciador e acelerador de downloads open-source (GPL-3.0) em Rust com suporte a mais de 87 servidores de arquivos, yt-dlp e gallery-dl integrados, extração automática de ZIP/RAR/7z, bloqueio de anúncios via listas do uBlock e roteamento por proxy/WireGuard.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "github",
+        "downloads",
+        "gerenciador-de-downloads",
+        "rust",
+        "yt-dlp",
+        "open-source"
+      ],
+      "added_at": "2027-01-01"
+    },
+    {
       "title": "Optimizer (hellzerg)",
       "url": "https://github.com/hellzerg/optimizer",
       "category": "ferramentas-e-utilidades",
