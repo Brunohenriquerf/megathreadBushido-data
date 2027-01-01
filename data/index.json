@@ -19,7 +19,7 @@
       "category": "geral",
       "name": "Geral",
       "file": "data/categories/geral.json",
-      "count": 76
+      "count": 75
     },
     {
       "category": "inteligencia-artificial",
@@ -55,7 +55,7 @@
       "category": "seguranca-e-privacidade",
       "name": "Segurança e Privacidade",
       "file": "data/categories/seguranca-e-privacidade.json",
-      "count": 13
+      "count": 14
     }
   ]
 }
