@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-12-31",
   "total_categories": 9,
-  "total_items": 681,
+  "total_items": 682,
   "categories": [
     {
       "category": "desenvolvimento",
@@ -31,7 +31,7 @@
       "category": "jogos",
       "name": "Jogos",
       "file": "data/categories/jogos.json",
-      "count": 137
+      "count": 138
     },
     {
       "category": "midia-e-streaming",
