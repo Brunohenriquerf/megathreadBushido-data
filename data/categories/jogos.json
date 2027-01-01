@@ -1219,6 +1219,21 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "Rustendo Network",
+      "url": "https://rustendo.network/games",
+      "category": "jogos",
+      "description": "Rustendo Network é uma alternativa gratuita e de código aberto ao Nintendo Switch Online, oferecendo jogos online, amigos, salvamentos na nuvem e API sem cobranças.",
+      "tags": [
+        "nintendo-switch",
+        "online",
+        "open-source",
+        "free",
+        "agpl-3-0",
+        "self-hosted"
+      ],
+      "added_at": "2027-01-01"
+    },
+    {
       "title": "RyGT",
       "url": "https://github.com/RyGT-Team/RyGT",
       "category": "jogos",
