@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "total_categories": 9,
-  "total_items": 684,
+  "total_items": 685,
   "categories": [
     {
       "category": "desenvolvimento",
@@ -19,7 +19,7 @@
       "category": "geral",
       "name": "Geral",
       "file": "data/categories/geral.json",
-      "count": 75
+      "count": 76
     },
     {
       "category": "inteligencia-artificial",
