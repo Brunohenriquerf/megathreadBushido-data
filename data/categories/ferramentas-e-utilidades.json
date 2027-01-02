@@ -231,6 +231,23 @@
       "added_at": "2026-12-22"
     },
     {
+      "title": "SpaceTide",
+      "url": "https://github.com/zitahdev/SpaceTide",
+      "category": "ferramentas-e-utilidades",
+      "description": "Suite completa e open-source (GPL-3.0) de gerenciamento de disco e arquivos para Windows com análise visual de espaço em 15 gráficos, busca instantânea, gerenciador lado a lado, limpeza de lixo, busca de duplicatas, renomeação em lote, saúde SMART e recuperação de arquivos.",
+      "tags": [
+        "ferramentas-e-utilidades",
+        "github",
+        "windows",
+        "disco",
+        "gerenciador-de-arquivos",
+        "limpeza",
+        "duplicatas",
+        "recuperacao"
+      ],
+      "added_at": "2027-01-01"
+    },
+    {
       "title": "Thesaurus and Word Tools | WordHippo",
       "url": "https://www.wordhippo.com/",
       "category": "ferramentas-e-utilidades",
